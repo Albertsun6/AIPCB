@@ -1,0 +1,65 @@
+TARGET 0x5 joint download
+QEMU emulator version 9.0.0 (esp_develop_9.0.0_20240606)
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+1 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+2 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+3 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+4 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+5 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+6 SYNC
+7 SYNC
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+8 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+9 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+10 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+11 SYNC
+12 SYNC
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+13 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+14 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+15 SYNC
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+16 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+17 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+18 SYNC
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+19 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+uru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004c092  RA      : 0x40001e2c  SP      : 0x3fcde610  GP      : 0x00000000
+MSTATUS : 0x00001880  MCAUSE  : 0x00000005  MTVAL   : 0x5ffe0000  INTLEVEL: 0x00000002
+20 FAIL Invalid head of packet (0x47): Possible serial noise or corruption.
+SYNC 6 / 20

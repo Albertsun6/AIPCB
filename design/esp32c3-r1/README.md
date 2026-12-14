@@ -13,3 +13,15 @@
 [ERC](reports/erc.txt) · [DRC 和图板一致性](reports/drc.json) · [映像核验](reports/images.txt) · [重新导出](export.sh) · [离线恢复检查](firmware/check.py) · [命令测试](firmware/test.cpp)
 
 **未放行，禁止直接送厂。** 48 × 41 mm，天线向上伸出板外 5.42 mm。5 V 受控输入。J2 按外部串口侧命名，V 为同一桥的 3.3 V 电源输入，RX 对接桥 RX，TX 对接桥 TX，G 接地。共地，禁止带电插拔。未实测启动、通信、下载和射频。
+
+## 验收与复用
+
+[分项证据、失败样本和最小解除条件](evidence.md) · [复跑指南](replay.md) · [装配及电气接口](assembly/README.md) · [选型与回退](../../docs/adr/0019-C3接口与工艺.md) · [来源版本](sources.csv) · [版本清单](SHA256SUMS) · [经验候选](../../docs/讨论记录.md)
+
+|路径|当前证据|
+|---|---|
+|闪存冷启与 UART0|[模拟器实跑](reports/rom.txt)到 READY，回读命令、错误和恢复后的应答。|
+|应用损坏后 ROM 恢复|完整写回有成功样本。[目标绑带](reports/sync-target.txt)同步 13/20，[UART 控制组](reports/sync-control.txt) 20/20。稳定性未通过。|
+|制造文件|[独立解析和断线注入](reports/readback.txt)通过设计名义几何，未包含制造误差与实物射频。|
+|供电和信号|[边界与 ngspice](reports/electrical.txt)按限定条件成立。具体瞬态、热和掉电参数未齐。|
+|协作与发布|[PR #1](https://github.com/Albertsun6/AIPCB/pull/1) 未合并。自动测试和跨模型意见分开记录。|

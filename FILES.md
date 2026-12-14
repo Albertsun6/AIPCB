@@ -1,6 +1,6 @@
 # 各版制品与记录
 
-[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions)
+[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/1)
 
 C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于目标板。版本以 Git 提交与 [SHA-256 清单](SHA256SUMS) 为准。
 
@@ -42,7 +42,10 @@ C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于�
 
 ## design/esp32c3-r1
 
+- [design/esp32c3-r1/.gitignore](design/esp32c3-r1/.gitignore)
 - [design/esp32c3-r1/README.md](design/esp32c3-r1/README.md)
+- [design/esp32c3-r1/SHA256SUMS](design/esp32c3-r1/SHA256SUMS)
+- [design/esp32c3-r1/assembly/README.md](design/esp32c3-r1/assembly/README.md)
 - [design/esp32c3-r1/assembly/all.csv](design/esp32c3-r1/assembly/all.csv)
 - [design/esp32c3-r1/assembly/assembly.pdf](design/esp32c3-r1/assembly/assembly.pdf)
 - [design/esp32c3-r1/assembly/copper.pdf](design/esp32c3-r1/assembly/copper.pdf)
@@ -67,6 +70,8 @@ C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于�
 - [design/esp32c3-r1/cad/c3.xml](design/esp32c3-r1/cad/c3.xml)
 - [design/esp32c3-r1/cad/fp-lib-table](design/esp32c3-r1/cad/fp-lib-table)
 - [design/esp32c3-r1/cad/sym-lib-table](design/esp32c3-r1/cad/sym-lib-table)
+- [design/esp32c3-r1/electrical.py](design/esp32c3-r1/electrical.py)
+- [design/esp32c3-r1/evidence.md](design/esp32c3-r1/evidence.md)
 - [design/esp32c3-r1/export.sh](design/esp32c3-r1/export.sh)
 - [design/esp32c3-r1/fab/c3-B_Cu.gbr](design/esp32c3-r1/fab/c3-B_Cu.gbr)
 - [design/esp32c3-r1/fab/c3-B_Mask.gbr](design/esp32c3-r1/fab/c3-B_Mask.gbr)
@@ -79,14 +84,37 @@ C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于�
 - [design/esp32c3-r1/fab/c3-In2_Cu.gbr](design/esp32c3-r1/fab/c3-In2_Cu.gbr)
 - [design/esp32c3-r1/fab/c3-job.gbrjob](design/esp32c3-r1/fab/c3-job.gbrjob)
 - [design/esp32c3-r1/fab/c3.drl](design/esp32c3-r1/fab/c3.drl)
+- [design/esp32c3-r1/firmware/boundary.cpp](design/esp32c3-r1/firmware/boundary.cpp)
+- [design/esp32c3-r1/firmware/build.sh](design/esp32c3-r1/firmware/build.sh)
 - [design/esp32c3-r1/firmware/check.py](design/esp32c3-r1/firmware/check.py)
+- [design/esp32c3-r1/firmware/compare.py](design/esp32c3-r1/firmware/compare.py)
+- [design/esp32c3-r1/firmware/emulate.py](design/esp32c3-r1/firmware/emulate.py)
+- [design/esp32c3-r1/firmware/mutations.sh](design/esp32c3-r1/firmware/mutations.sh)
 - [design/esp32c3-r1/firmware/platformio.ini](design/esp32c3-r1/firmware/platformio.ini)
 - [design/esp32c3-r1/firmware/src/main.cpp](design/esp32c3-r1/firmware/src/main.cpp)
 - [design/esp32c3-r1/firmware/src/protocol.h](design/esp32c3-r1/firmware/src/protocol.h)
 - [design/esp32c3-r1/firmware/test.cpp](design/esp32c3-r1/firmware/test.cpp)
+- [design/esp32c3-r1/replay.md](design/esp32c3-r1/replay.md)
+- [design/esp32c3-r1/reports/drc-placement.json](design/esp32c3-r1/reports/drc-placement.json)
+- [design/esp32c3-r1/reports/drc-routing.json](design/esp32c3-r1/reports/drc-routing.json)
 - [design/esp32c3-r1/reports/drc.json](design/esp32c3-r1/reports/drc.json)
+- [design/esp32c3-r1/reports/electrical.txt](design/esp32c3-r1/reports/electrical.txt)
 - [design/esp32c3-r1/reports/erc.txt](design/esp32c3-r1/reports/erc.txt)
 - [design/esp32c3-r1/reports/images.txt](design/esp32c3-r1/reports/images.txt)
+- [design/esp32c3-r1/reports/mutations.txt](design/esp32c3-r1/reports/mutations.txt)
+- [design/esp32c3-r1/reports/readback.txt](design/esp32c3-r1/reports/readback.txt)
+- [design/esp32c3-r1/reports/rebuild.txt](design/esp32c3-r1/reports/rebuild.txt)
+- [design/esp32c3-r1/reports/review-input.txt](design/esp32c3-r1/reports/review-input.txt)
+- [design/esp32c3-r1/reports/rom-first.txt](design/esp32c3-r1/reports/rom-first.txt)
+- [design/esp32c3-r1/reports/rom.txt](design/esp32c3-r1/reports/rom.txt)
+- [design/esp32c3-r1/reports/sync-9.0.txt](design/esp32c3-r1/reports/sync-9.0.txt)
+- [design/esp32c3-r1/reports/sync-control.txt](design/esp32c3-r1/reports/sync-control.txt)
+- [design/esp32c3-r1/reports/sync-target.txt](design/esp32c3-r1/reports/sync-target.txt)
+- [design/esp32c3-r1/reports/uart-control.txt](design/esp32c3-r1/reports/uart-control.txt)
+- [design/esp32c3-r1/requirements.txt](design/esp32c3-r1/requirements.txt)
+- [design/esp32c3-r1/reset.cir](design/esp32c3-r1/reset.cir)
+- [design/esp32c3-r1/sources.csv](design/esp32c3-r1/sources.csv)
+- [design/esp32c3-r1/verify.py](design/esp32c3-r1/verify.py)
 
 ## design/power-review
 
@@ -225,6 +253,7 @@ C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于�
 - [docs/adr/0016-首阶段整板数字交付.md](docs/adr/0016-%E9%A6%96%E9%98%B6%E6%AE%B5%E6%95%B4%E6%9D%BF%E6%95%B0%E5%AD%97%E4%BA%A4%E4%BB%98.md)
 - [docs/adr/0017-公开交付与资料边界.md](docs/adr/0017-%E5%85%AC%E5%BC%80%E4%BA%A4%E4%BB%98%E4%B8%8E%E8%B5%84%E6%96%99%E8%BE%B9%E7%95%8C.md)
 - [docs/adr/0018-首板改用ESP32-C3模组.md](docs/adr/0018-%E9%A6%96%E6%9D%BF%E6%94%B9%E7%94%A8ESP32-C3%E6%A8%A1%E7%BB%84.md)
+- [docs/adr/0019-C3接口与工艺.md](docs/adr/0019-C3%E6%8E%A5%E5%8F%A3%E4%B8%8E%E5%B7%A5%E8%89%BA.md)
 - [docs/adr/README.md](docs/adr/README.md)
 - [docs/adr/模板.md](docs/adr/%E6%A8%A1%E6%9D%BF.md)
 - [docs/行业与复用.md](docs/%E8%A1%8C%E4%B8%9A%E4%B8%8E%E5%A4%8D%E7%94%A8.md)

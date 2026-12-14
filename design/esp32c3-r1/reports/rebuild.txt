@@ -1,0 +1,4 @@
+ELF SHA verified. App SHA256 eced08d28520529a791ddac71321c5fdbeada664683bf7b8a3c165feaf643753
+ELF SHA verified. App SHA256 115879631fdbfdc67ca04f666b01db921a990c55ce1aa0eae2b836216b64e1ca
+Byte-identical False
+PASS equal outside embedded ELF SHA256 at 0xb0, image XOR and trailing SHA256

@@ -1,0 +1,28 @@
+QEMU emulator version 9.2.2 (esp_develop_9.2.2_20260417)
+Adding SPI flash device
+SPI_FAST_FLASH_BOOT, DIO, READY
+PING => PONG R1
+LED ON => OK ON
+ECHO 735b194 => 735b194
+LED OFF => OK OFF
+ECHO xxxxxxxxxxxxxxxxxxxxxxxxxxx => ERR
+PING => PONG R1
+Adding SPI flash device
+REJECT corrupted app, at least two RTC_SW_SYS_RST and no READY
+Adding SPI flash device
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0x5 (DOWNLOAD(USB/UART0/1))
+waiting for download
+Took 0.00s to erase flash block
+PASS ROM sync, erase and write 265 blocks, ROM MD5 matches
+PASS entire emulated flash matches pre-corruption copy
+Adding SPI flash device
+SPI_FAST_FLASH_BOOT, DIO, READY
+PING => PONG R1
+LED ON => OK ON
+ECHO 735b194 => 735b194
+LED OFF => OK OFF
+ECHO xxxxxxxxxxxxxxxxxxxxxxxxxxx => ERR
+PING => PONG R1
+PASS boot, exchange and ROM recovery; no physical UART or RF test.

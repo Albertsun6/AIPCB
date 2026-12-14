@@ -33,10 +33,10 @@
         },
         {
           "name": "原理图与固件",
-          "status": "分项核对",
-          "progress": "原理图 25 器件，ERC 零违规，应用构建并校验。",
-          "need": "功能端点和方向待独立回读。",
-          "action": "对照原厂图纸。",
+          "status": "已完成",
+          "progress": "61 个焊盘对照原厂，126 个逻辑脚对账，程序构建和映像回读通过。",
+          "need": "不覆盖射频与实装。",
+          "action": "变更时重跑。",
           "output": "工程、原生网表与源码",
           "criteria": "引脚与网络逐项一致，固件构建完成。",
           "current": false,
@@ -44,14 +44,14 @@
             {
               "number": "2.1",
               "name": "原理图与符号",
-              "status": "分项核对",
+              "status": "已完成",
               "criteria": "原厂依据与 ERC 相符。",
               "current": false,
               "children": [
                 {
                   "number": "2.1.1",
                   "name": "核对引脚与封装",
-                  "status": "分项核对",
+                  "status": "已完成",
                   "criteria": "官方封装尺寸、针脚和旋转方向可逐项核对。",
                   "current": false,
                   "children": []
@@ -78,10 +78,10 @@
         },
         {
           "name": "布局布线",
-          "status": "分项核对",
-          "progress": "48 × 41 mm 四层已布通，DRC、未连、图板差异均为零。",
-          "need": "天线位置与过孔须独立核实。",
-          "action": "交叉核对输出几何。",
+          "status": "已完成",
+          "progress": "天线名义伸出 5.42 mm，图板与独立连通性检查通过。",
+          "need": "公差和环境需另核。",
+          "action": "保留间距和走线反例。",
           "output": "PCB 与库",
           "criteria": "图板一致且无违规、无未连。",
           "current": false,
@@ -89,7 +89,7 @@
             {
               "number": "3.1",
               "name": "完成布局与布线",
-              "status": "分项核对",
+              "status": "已完成",
               "criteria": "天线越过边缘且电源回流有依据。",
               "current": false,
               "children": []
@@ -106,10 +106,10 @@
         },
         {
           "name": "数字验证",
-          "status": "进行中",
-          "progress": "独立评审指出慢上电、瞬断与串口带电拔插风险。",
-          "need": "板级热阻和瞬态压降无实测。",
-          "action": "复算角点并执行反例。",
+          "status": "分项核对",
+          "progress": "冷启、应答与恢复有完整样本。联合下载同步 13/20，对照组 20/20。",
+          "need": "目标绑带下 ROM 复跑失败，热阻、瞬态和掉电注入待证。",
+          "action": "用独立联合下载模型复验并核实电源边界。",
           "output": "数字报告",
           "criteria": "三条路径和约束有独立判定。",
           "current": true,
@@ -117,15 +117,15 @@
             {
               "number": "4.1",
               "name": "供电及热裕量",
-              "status": "进行中",
+              "status": "待证据",
               "criteria": "核输入范围、压差和结温限制。",
-              "current": true,
+              "current": false,
               "children": []
             },
             {
               "number": "4.2",
               "name": "复位和绑带",
-              "status": "待做",
+              "status": "分项核对",
               "criteria": "核建立、保持和低电平时间。",
               "current": false,
               "children": []
@@ -133,7 +133,7 @@
             {
               "number": "4.3",
               "name": "双向串口和掉电",
-              "status": "待做",
+              "status": "待证据",
               "criteria": "电平门限和失电电流边界均有记录。",
               "current": false,
               "children": []
@@ -141,19 +141,19 @@
             {
               "number": "4.4",
               "name": "冷启、应答及 ROM 恢复",
-              "status": "待做",
-              "criteria": "分别验证固件、交互和恢复必要条件。",
-              "current": false,
+              "status": "分项核对",
+              "criteria": "目标绑带同步 20/20，损坏后写回并重启应答。",
+              "current": true,
               "children": []
             }
           ]
         },
         {
           "name": "制造与装配",
-          "status": "分项核对",
-          "progress": "已输出九层 Gerber、钻孔及装配文件。",
-          "need": "需独立回读。",
-          "action": "核对焊盘、孔和贴装。",
+          "status": "已完成",
+          "progress": "四层铜、掩膜、锡膏、丝印、板边与 59 孔、20 贴片回读。",
+          "need": "未作工厂工艺放行。",
+          "action": "保留微米级量化反例。",
           "output": "制造资料",
           "criteria": "层、孔、贴装和物料逐项对照。",
           "current": false,
@@ -169,7 +169,7 @@
             {
               "number": "5.2",
               "name": "回读与故障注入",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "漏层、孔位和方向错误会被检出。",
               "current": false,
               "children": []
@@ -179,9 +179,9 @@
         {
           "name": "公开交付",
           "status": "分项核对",
-          "progress": "沿用公开仓库与 Pages。",
-          "need": "Projects 授权缺失。",
-          "action": "提交审查并核匿名入口。",
+          "progress": "仓库和网页已公开，PR #1 已提，CI 已实测，跨模型意见单列。",
+          "need": "原生 Projects 尚缺授权。",
+          "action": "匿名回读最新整板文件和清单。",
           "output": "公开链接与清单",
           "criteria": "免登录回读同版资料。",
           "current": false,
@@ -189,7 +189,7 @@
             {
               "number": "6.1",
               "name": "公开版本与入口",
-              "status": "待做",
+              "status": "分项核对",
               "criteria": "匿名核对仓库和网页。",
               "current": false,
               "children": []
@@ -197,7 +197,7 @@
             {
               "number": "6.2",
               "name": "提交 PR 和自动检查",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "真实运行并可复查。",
               "current": false,
               "children": []
@@ -239,9 +239,9 @@
         },
         {
           "name": "引脚反例",
-          "status": "待做",
-          "progress": "按工程步骤复核。",
-          "need": "待本板证据。",
+          "status": "已完成",
+          "progress": "替换串口变体和交换收发脚均被检出。",
+          "need": "换版需复验。",
           "action": "检查对应工程项。",
           "output": "证据与待审经验",
           "criteria": "替换料号或改动脚号能检出。",
@@ -250,7 +250,7 @@
             {
               "number": "2.1",
               "name": "错号和方向",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "替换料号或改动脚号能检出。",
               "current": false,
               "children": []
@@ -259,9 +259,9 @@
         },
         {
           "name": "布局反例",
-          "status": "待做",
-          "progress": "按工程步骤复核。",
-          "need": "待本板证据。",
+          "status": "已完成",
+          "progress": "天线内缩和去除 LED 走线均被检出。",
+          "need": "换版需复验。",
           "action": "检查对应工程项。",
           "output": "证据与待审经验",
           "criteria": "断线、错误方向或侵犯净空均被拒绝。",
@@ -270,7 +270,7 @@
             {
               "number": "3.1",
               "name": "对抗净空与连接",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "断线、错误方向或侵犯净空均被拒绝。",
               "current": false,
               "children": []
@@ -279,9 +279,9 @@
         },
         {
           "name": "异构复核",
-          "status": "待做",
-          "progress": "按工程步骤复核。",
-          "need": "待本板证据。",
+          "status": "已完成",
+          "progress": "两模型复核，串口边界变体由漏检转为检出。",
+          "need": "无 GitHub 独立批准。",
           "action": "检查对应工程项。",
           "output": "证据与待审经验",
           "criteria": "记录模型和适用边界。",
@@ -290,7 +290,7 @@
             {
               "number": "4.1",
               "name": "独立审查",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "记录模型和适用边界。",
               "current": false,
               "children": []
@@ -298,7 +298,7 @@
             {
               "number": "4.2",
               "name": "反例重放",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "反例能令原主张失败。",
               "current": false,
               "children": []
@@ -307,9 +307,9 @@
         },
         {
           "name": "制造复查",
-          "status": "待做",
-          "progress": "按工程步骤复核。",
-          "need": "待本板证据。",
+          "status": "已完成",
+          "progress": "漏层、偏孔和贴装旋转均被检出。",
+          "need": "换版需复验。",
           "action": "检查对应工程项。",
           "output": "证据与待审经验",
           "criteria": "源工程之外有独立回读。",
@@ -318,7 +318,7 @@
             {
               "number": "5.1",
               "name": "文件对账",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "源工程之外有独立回读。",
               "current": false,
               "children": []
@@ -327,10 +327,10 @@
         },
         {
           "name": "待审与发布",
-          "status": "待做",
-          "progress": "按工程步骤复核。",
-          "need": "待本板证据。",
-          "action": "检查对应工程项。",
+          "status": "已完成",
+          "progress": "D-011、D-012 去重待审，PR 检查与独立意见分列。",
+          "need": "未共同裁决。",
+          "action": "下版复验。",
           "output": "证据与待审经验",
           "criteria": "新发现留在待审区。",
           "current": false,
@@ -338,7 +338,7 @@
             {
               "number": "6.1",
               "name": "经验去重",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "新发现留在待审区。",
               "current": false,
               "children": []
@@ -346,7 +346,7 @@
             {
               "number": "6.2",
               "name": "区分自动检查和独立评审",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "分别记录状态，不自动批准。",
               "current": false,
               "children": []
@@ -358,5 +358,5 @@
   ],
   "title": "ESP32-C3-MINI-1 最小系统板 · R1",
   "date": "2026-12-14",
-  "question": "暂无问题，当前无需操作。"
+  "question": "原生 GitHub Project 待账户本人授权 project。网页和仓库可免登录查看。"
 }

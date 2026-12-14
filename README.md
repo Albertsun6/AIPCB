@@ -1,15 +1,15 @@
 # AIPCB · ESP32-C3-MINI-1 最小系统板
 
-**[打开交互看板](https://albertsun6.github.io/AIPCB/)** · [双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions)
+**[打开交互看板](https://albertsun6.github.io/AIPCB/)** · [双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/1)
 
 **开发中 · 尚未通过整板数字验收，不可投产。** 公开版按里程碑同步。[ADR-0018](docs/adr/0018-首板改用ESP32-C3模组.md) 冻结 RK3588，分开验收。
 
-|2026-12-14 · 4.1|供电及热裕量|
+|2026-12-14 · 4.4|冷启、应答及 ROM 恢复|
 |---|---|
-|当前|独立评审指出慢上电、瞬断与串口带电拔插风险。|
-|阻塞|板级热阻和瞬态压降无实测。|
-|下一步|复算角点并执行反例。|
-|完成标准|核输入范围、压差和结温限制。|
+|当前|冷启、应答与恢复有完整样本。联合下载同步 13/20，对照组 20/20。|
+|阻塞|目标绑带下 ROM 复跑失败，热阻、瞬态和掉电注入待证。|
+|下一步|用独立联合下载模型复验并核实电源边界。|
+|完成标准|目标绑带同步 20/20，损坏后写回并重启应答。|
 
 [当前目标](GOAL-ESP32-C3.md) · [双环看板](看板.md) · [公开网页](https://albertsun6.github.io/AIPCB/) · [R1 工程](design/esp32c3-r1/README.md) · [设计决策](docs/adr/README.md) · [经验待审](docs/讨论记录.md) · [发布说明](publication/README.md)
 

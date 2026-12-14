@@ -4,6 +4,6 @@
 (fp_rect (start -1.425 -0.7) (end 1.425 0.7) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
 (fp_rect (start -0.8 -0.4) (end 0.8 0.4) (stroke (width 0.05) (type default)) (fill none) (layer "F.Fab"))
 (fp_circle (center -1.55 0) (end -1.4300000000000002 0) (stroke (width 0.12) (type default)) (fill solid) (layer "F.SilkS"))
-(pad "1" smd rect (at -0.80000 0.00000 0) (size 0.8 0.9) (layers "F.Cu" "F.Mask" "F.Paste"))
-(pad "2" smd rect (at 0.80000 0.00000 0) (size 0.8 0.9) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "1" smd rect (at -0.75000 0.00000 0) (size 0.8 0.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at 0.75000 0.00000 0) (size 0.8 0.8) (layers "F.Cu" "F.Mask" "F.Paste"))
 )

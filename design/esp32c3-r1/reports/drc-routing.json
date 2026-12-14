@@ -1,0 +1,153 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T08:50:00",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "c3.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "短路了两个不同网络的项目 (网络 /RST_N 和 /GND)",
+            "items": [
+                {
+                    "description": "走线 [/RST_N] (B.Cu), 长度: 7.7782 mm",
+                    "pos": {
+                        "x": 115.55,
+                        "y": 86.15
+                    },
+                    "uuid": "02c607c8-7e59-41a7-9a33-34aa711e238e"
+                },
+                {
+                    "description": "过孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 114.95,
+                        "y": 86.3
+                    },
+                    "uuid": "62a86eed-6a26-4860-97cf-d64847db99a0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "短路了两个不同网络的项目 (网络 /GND 和 /BR_TX)",
+            "items": [
+                {
+                    "description": "走线 [/GND] (F.Cu), 长度: 1.1950 mm",
+                    "pos": {
+                        "x": 140.405,
+                        "y": 67.805
+                    },
+                    "uuid": "5227a2f8-d911-43c9-8c42-5e53ec5916dd"
+                },
+                {
+                    "description": "走线 [/BR_TX] (F.Cu), 长度: 3.2880 mm",
+                    "pos": {
+                        "x": 139.525,
+                        "y": 70.1
+                    },
+                    "uuid": "57fcf194-8beb-43bd-811d-1ed3c19b6a67"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "间距违规 ( 间距 0.1500 mm; 实际 0.1369 mm)",
+            "items": [
+                {
+                    "description": "走线 [/BR_TX] (F.Cu), 长度: 3.2880 mm",
+                    "pos": {
+                        "x": 139.525,
+                        "y": 70.1
+                    },
+                    "uuid": "57fcf194-8beb-43bd-811d-1ed3c19b6a67"
+                },
+                {
+                    "description": "F.Cu 上 U3 的焊盘 5 [/GND]",
+                    "pos": {
+                        "x": 140.405,
+                        "y": 67.805
+                    },
+                    "uuid": "8724ee2a-5354-442b-836d-6656cf1f400f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "走线 [/IO0] (F.Cu), 长度: 15.4000 mm",
+                    "pos": {
+                        "x": 114.9,
+                        "y": 82.6
+                    },
+                    "uuid": "30fdf9b8-d429-427c-a225-8aa2b02972b1"
+                },
+                {
+                    "description": "走线 [/GND] (F.Cu), 长度: 1.1250 mm",
+                    "pos": {
+                        "x": 113.825,
+                        "y": 86.3
+                    },
+                    "uuid": "af657b20-d704-4bbc-a30a-2d7a57303ba3"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封装 C4",
+                    "pos": {
+                        "x": 104.75,
+                        "y": 81.925
+                    },
+                    "uuid": "91534cb2-8886-5e8c-9fa1-75d5405da023"
+                },
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 102.5,
+                        "y": 80.975
+                    },
+                    "uuid": "bd489b91-2e3a-5381-9143-57918b28a864"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

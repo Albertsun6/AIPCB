@@ -1,0 +1,16 @@
+CONDITIONAL rail 3.2003..3.3497V, high/low guard 0.2503/0.2003 V, 1A headroom screen +37.0mV; reserve for M1 536.9mA
+CONDITIONAL LDO loss 1.0601W JEDEC estimate 103.71C margin 21.29C max effective thetaJA 80.18 K/W
+REJECT 4.75V input or 85 K/W. UNKNOWN application thermal impedance, worst IGND and VDO at 550mA.
+CONDITIONAL 0.5 A uncompensated load step at assumed 10uF/20mohm: 1us 3.140V; REJECT 6us 2.890V
+REJECT forced VIN collapse with output charged; UNKNOWN effective C, ESR, inrush, reverse transient and closed-loop dynamics.
+CONDITIONAL EN earliest low boundary 1.284ms stable-time margin 0.234ms; latest high 19.362ms BOOT hold margin 77.64ms; discharge to low 0.180ms
+ngspice cold_low 0.0019324 s
+ngspice cold_high 0.0073706 s
+ngspice manual_low 0.0801706 s
+ngspice manual_high 0.1463490 s
+ngspice slow_high 0.0274306 s
+ngspice dip_min 3.1927900 V
+REJECT slow 30ms ramp and 1ms dip; linear unclamped circuit cannot predict clamp current.
+PASS nominal straps SPI=111 joint=110; REJECT 100 and old 1mA minimum switch; 100pF assumed.
+CONDITIONAL UART TX high/low 0.210/0.620V RX 0.488/0.600V; bridge high in/out 0.314/0.584V; RC+prop 34.6ns vs bit 8680.6ns
+REJECT VBR=0 with TX=3.3V, 2.8V over absolute input ceiling. UNKNOWN transition currents, actual bridge levels, off leakage and line loading.

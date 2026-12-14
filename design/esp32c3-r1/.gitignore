@@ -1,0 +1,7 @@
+*.kicad_prl
+*.lck
+*.kicad_pcb-bak
+*-backups/
+firmware/.pio/
+firmware/images/
+__pycache__/

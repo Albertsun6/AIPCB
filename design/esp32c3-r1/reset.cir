@@ -1,0 +1,28 @@
+C3 R1 EN network only, voltage sources model specified V33 envelopes
+* R3 -1%, C3 effective lower bound; monotonic ramp 1 ms
+V1 rail 0 PWL(0 0 1m 3.3 180m 3.3)
+R1 rail en 9900
+C1 en 0 0.5u
+* Slow 30ms ramp is an intentional counterexample
+V2 ramp 0 PWL(0 0 30m 3.3 180m 3.3)
+R2 ramp slow 9900
+C2 slow 0 0.5u
+* Largest C3, high R4+switch resistance, 50ms manual reset
+R3 rail key 9900
+C3 key 0 1.2u
+R4 key contact 101
+S1 contact 0 btn 0 press
+V3 btn 0 PWL(0 0 80m 0 80.001m 3.3 130m 3.3 130.001m 0)
+.model press SW(Ron=0.1 Roff=1e10 Vt=1.65 Vh=0.1)
+* 1ms dip; linear RC only, no IC clamp model
+V4 drop 0 PWL(0 0 1m 3.3 80m 3.3 80.001m 2 81m 2 81.001m 3.3)
+R5 drop residual 10100
+C5 residual 0 1.2u
+.tran 2u 180m
+.measure tran cold_low WHEN v(en)=0.825 RISE=1
+.measure tran cold_high WHEN v(en)=2.475 RISE=1
+.measure tran slow_high WHEN v(slow)=2.475 RISE=1
+.measure tran manual_low WHEN v(key)=0.825 FALL=1
+.measure tran manual_high WHEN v(key)=2.475 RISE=2
+.measure tran dip_min MIN v(residual) FROM=80m TO=81m
+.end

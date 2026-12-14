@@ -12,3 +12,15 @@
 |不适用或权利受限的手册与模板|[证据边界](../docs/RK3588可行性.md)、[原厂公开资料](https://www.rock-chips.com/a/en/products/RK35_Series/2022/0926/1660.html)。未采用限制性镜像作设计依据。|
 
 复查时先看[各项验收](../docs/RK3588最小系统核心板.md)和[实际结果](../docs/验证记录.md)，再从相应目录复算。原始样板分析需具备合法授权并自行取得列明的版次。此前校验清单如引用未发布原件，仅为出处证据。
+
+## C3 R1 发布与更新
+
+[工程及验收](../design/esp32c3-r1/README.md) · [方法与反例](../design/esp32c3-r1/evidence.md) · [复跑](../design/esp32c3-r1/replay.md) · [第三方出处](../design/esp32c3-r1/sources.csv) · [公开网页](https://albertsun6.github.io/AIPCB/)
+
+2026-12-14。里程碑 cad3a70 切换看板并冻结旧板，6c512e5 提交第一份整板候选，后续以主分支最新 [R1 清单](../design/esp32c3-r1/SHA256SUMS) 和仓库根 SHA256SUMS 为准。通过干净导出提交自有资料。原始固件编译产物含框架及构建环境信息，保留在本地。排除 .pio、授权材料、厂商模型、第三方库、工具和用户会话。公开文件不含这些附件。
+
+每个里程碑先在原工作区复验受影响项，更新双环看板、设计索引、待审讨论和 R1 哈希。以发布白名单从工作区导出到独立干净副本，审查内容与链接、PDF 元信息、授权和敏感字符串，核对远端分支。同次刷新首页、FILES.md、state.json、index.html 和总哈希。在副本中运行 `python3 -B publication/check.py` 和 R1 校验，检查暂存差异后推送普通快进提交。网页按 Pages 部署更新，非本机实时串流。用新浏览器会话测试交互，按提交号回读制品并对比清单。
+
+[PR #1](https://github.com/Albertsun6/AIPCB/pull/1) 审查 C3 命令协议 CI。工作流只读，未使用付费评审。独立模型在最小公开材料上提出反例，和仓库协作者审批分开。PR 保留开放，不自批、不自动合并。主分支仍有公开清单校验，新增协议工作流通过 PR 实测，未自动启用于主分支。
+
+原生 GitHub Project 暂缺授权。GraphQL viewer.projectsV2 返回 INSUFFICIENT_SCOPES，连 title 的 read:project 权限都没有。仓库写入和 Pages 权限不能代替 Projects。需要账户本人给现有 GitHub CLI 授予 project 后，先查重，再创建或关联公开 AIPCB，把实际 PR 和任务加入，最后无登录复核。当前交付入口为网页和仓库。
