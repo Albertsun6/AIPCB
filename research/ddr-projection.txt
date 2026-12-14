@@ -1,0 +1,15 @@
+KiCad 10.0.8 Barebones 90c73e0c isolated CH0 A | NOT full-board DRC
+/DDR_CH0_DQ0_A open markers 0
+/DDR_CH0_DQ1_A open markers 1
+/DDR_CH0_DQ2_A open markers 0
+/DDR_CH0_DQ3_A open markers 0
+/DDR_CH0_DQ4_A open markers 0
+/DDR_CH0_DQ5_A open markers 0
+/DDR_CH0_DQ6_A open markers 0
+/DDR_CH0_DQ7_A open markers 1
+/DDR_CH0_DQS0_A_P open markers 2
+/DDR_CH0_DQS0_A_N open markers 2
+/DDR_CH0_DM0_A open markers 1
+/DDR_CH0_CK_A_P open markers 1
+/DDR_CH0_CK_A_N open markers 1
+REJECT removed 4 DQ0 tracks, other 12 unchanged

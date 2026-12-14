@@ -1,0 +1,12 @@
+1 ['BT1.2', 'D1.1']
+2 ['BT1.1', 'SW1.2', 'SW1.2']
+3 ['D1.2', 'R1.1']
+4 ['R1.2', 'SW1.1', 'SW1.1']
+CONFIRMED: 4/4 reference nets connected by center-to-center F.Cu endpoints (10 physical pads). DRC not run.
+REFUTED: 12 segments alone suffice. Dropping net-assigned F.Cu gr_line disconnects D1.1.
+CONFIRMED: all 13 single-edge deletion controls detected.
+CONFIRMED: stripped control detects all four open nets.
+REFUTED: original D1 is qualified for steady operation on a nominal 3.0V CR2032. Blinking IC, minimum 3.5V.
+CONFIRMED: ODB++ F.Cu centers match PCB 10/10. All 8 plated drills align with Gerber flashes.
+REFUTED: Gerber matches PCB R1.2 (146.812, 96.647) vs (147.32, 96.52) 0.524 mm delta
+REFUTED: Gerber matches PCB R1.1 (146.812, 104.267) vs (147.32, 104.14) 0.524 mm delta

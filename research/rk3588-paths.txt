@@ -1,0 +1,9 @@
+1.423 K-04 drawing labels matched | REJECT deleted EMMC_CLKOUT page 25
+1.423 K-05 drawing labels matched | REJECT deleted TYPEC0_OTG_DP page 29
+1.423 K-06 drawing labels matched | REJECT deleted UART2_TX_M0 page 11
+1.45 K-04 drawing labels matched | REJECT deleted EMMC_CLKOUT page 25
+1.45 K-05 drawing labels matched | REJECT deleted TYPEC0_OTG_DP page 29
+1.45 K-06 drawing labels matched | REJECT deleted UART2_TX_M0 page 11
+K-04 synthetic only | REJECT source,power,external,prompt | single omissions 4 | no measurements: UNKNOWN
+K-05 synthetic only | REJECT first,write,readback,reboot | single omissions 4 | no measurements: UNKNOWN
+K-06 synthetic only | REJECT tx,rx,unplugged,power | single omissions 4 | no measurements: UNKNOWN

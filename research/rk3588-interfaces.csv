@@ -1,0 +1,12 @@
+功能,核心板端,测试底板端,独立冷启,进入下载,串口调试,核心失电,外设失电,未定约束
+主供电,VIN,SUPPLY,I/O,I/O,I/O,Z/Z,I/O,输入范围和峰值载流
+地回流,GND,GND,G/G,G/G,G/G,G/G,G/G,地触点数量及分布
+开机请求,PWR_REQ,POWER_KEY,I/O,I/O,I/O,Z/Z,I/Z,转至电源管理器或自动开机
+复位请求,RESET_REQ,RESET_KEY,I/O,I/O,I/O,Z/Z,I/Z,底板只提请求且不得与复位输出争用
+强制下载,ROM_REQ,ROM_KEY,I/Z,I/O,I/Z,Z/Z,I/Z,核心板本地维持默认且禁止用普通恢复键代替
+下载正线,OTG0_DP,USB_DP,Z/Z,B/B,Z/Z,Z/Z,Z/Z,接口角色与保护位置
+下载负线,OTG0_DM,USB_DM,Z/Z,B/B,Z/Z,Z/Z,Z/Z,USB差分配对及极性
+主机在位,HOST_PRESENT,VBUS_SENSE,Z/Z,I/O,Z/Z,Z/Z,Z/Z,条件性检测或板内处理且禁止直接送入VBUS
+调试发送,UART_TX,BRIDGE_RX,O/Z,O/Z,O/I,Z/Z,O/Z,失电接收端隔离或耐受
+调试接收,UART_RX,BRIDGE_TX,I/Z,I/Z,I/O,Z/Z,I/Z,电压域和复位默认态
+独立观测,BOOT_OBS,OBS_IN,O/I,O/I,O/I,Z/Z,O/Z,与串口无关的启动里程碑及测点

@@ -1,0 +1,11 @@
+scope,role,qty,part_or_boundary,status,missing
+core,SoC,1,Rockchip RK3588,用户锁定,适用封装球位电气规范与勘误
+core,PMIC,2,RK806-2,双芯候选,主从配置与OTP及实际输入
+core,DRAM,2,CXDB5CCAM-ML,LPDDR4X研究线索,匹配模板和初始化镜像及兼容证明
+core,boot,1,Kingston EMMC32G-TS0A,焊接候选,料号版次电气时序功耗和封装
+core,clock,1,24MHz基准,功能需求,晶体及负载驱动启动条件
+core,restore,1,OTG0与独立ROM请求,未定,采样窗口USB角色VBUS隔离和ESD
+UART,U1,1,TI TXU0202DCUR,局部CAD,实测边沿和过渡区
+UART,C1 C2,2,100nF 0603,局部CAD,具体系列直流偏压温度和额定值
+UART,R1,1,10k 0603,局部CAD,容差和夹具驱动能力
+UART,J1-J9,9,测试焊盘,非采购件,探针和夹具公差

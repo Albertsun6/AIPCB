@@ -1,0 +1,7 @@
+KiCad 10.0.8 | A0 UART ONLY
+BASE ERC, DRC, open, parity = 0 | 8 nets, 23 endpoints | BOM and signal roles match
+REJECT cut CORE_RX: opens = 1
+REJECT bridge VIO_CORE to VIO_BR: ['clearance', 'shorting_items', 'solder_mask_bridge', 'tracks_crossing']
+REJECT schematic-only output mistake: parity violations = 1
+REJECT swap CORE_TX and BR_TX names on BOTH files: native checks still clean, independent endpoint map fails
+RESTORE original hashes unchanged, all baseline checks pass

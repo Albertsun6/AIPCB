@@ -1,0 +1,13 @@
+order,labels
+0,vcc12v_dcin
+1,vcc4v0_sys
+2,vcc_1v1_nldo_s3 vcc_2v0_pldo_s3
+3,vdd_log_s0 vdd_0v75_s3 avdd_0v75_s0 vdd_0v75_pll_s0 vdd_0v75_hdmi_edp_s0 vdd_0v85_s0 avdd_0v85_s0 vdd_ddr_s0 vdd_ddr_pll_s0
+4,vcc_1v8_s0 avcc_1v8_s0 vcc_1v8_s3 vdd1_1v8_ddr_s3 vdd_1v8_pll_s0 avdd1v8_ddr_pll_s0 avcc_1v8_codec_s0
+5,vdd2_ddr_s3 avdd_1v2_s0
+6,vdd2l_0v9_ddr_s3
+7,vcc_3v3_s0 vcc_3v3_s3 vddq_ddr_s0
+8,vccio_sd_s0 vcc_3v3_sd_s0 vdd_gpu_s0 vdd_gpu_mem_s0 vdd_npu_s0 vdd_npu_mem_s0 vdd_vdenc_s0 vdd_vdenc_mem_s0
+9,vdd_cpu_lit_s0 vdd_cpu_lit_mem_s0
+10,vdd_cpu_big0_s0 vdd_cpu_big0_mem_s0 vdd_cpu_big1_s0 vdd_cpu_big1_mem_s0
+11,reset

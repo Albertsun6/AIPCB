@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AiPCB · 双环看板</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23007760%22/%3E%3Cpath d=%22M8 23V16L16 8H24M16 23V18L24 10%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192d2b;--sub:#60716d;--line:#dce4e1;--green:#00765e;--violet:#6354ae}
+body{margin:0;color:var(--ink);background:#f5f7f5;font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:700px;margin:auto;padding:18px clamp(12px,4vw,24px)}
+header,.row,.group h2,.review,footer,.back{display:flex;align-items:center;gap:8px}
+header{font-weight:650;font-size:15px}
+header svg{width:29px;height:29px}
+header b{letter-spacing:.2px}
+header span{color:var(--sub);font-size:13px;font-weight:500;border-left:1px solid #cbd4d0;padding-left:9px}
+#sync{margin-left:auto;font-weight:500;color:var(--green);display:flex;align-items:center;gap:6px;font-size:12px}
+#sync:before,.status:before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;border-radius:50%}
+#sync.warn,.warn{color:#98430c}
+h1{font-size:clamp(21px,5vw,27px);letter-spacing:-.6px;margin:17px 0 12px;line-height:1.3}
+.hero{position:relative;border-radius:16px;padding:16px 18px 15px;background:#103f39;color:white;overflow:hidden}
+.art{position:absolute;right:-8px;top:-4px;width:123px;color:#90d9bf;opacity:.28;pointer-events:none}
+.status{display:flex;gap:8px;align-items:center;color:#a0f3d4;font-size:12px;font-weight:600;letter-spacing:.3px}
+.dots{display:inline-flex;align-items:center;gap:3px;margin-left:4px;vertical-align:middle}
+.status .dots{margin-left:-3px}
+.dots b{background:currentColor;border-radius:50%;width:4px;height:4px}
+@media(prefers-reduced-motion:no-preference){
+  .dots b{animation:bounce 1.1s ease-in-out infinite}
+  .dots b:nth-child(2){animation-delay:.14s}
+  .dots b:nth-child(3){animation-delay:.28s}
+}
+@keyframes bounce{0%,50%,100%{transform:translateY(0);opacity:.55}25%{transform:translateY(-3px);opacity:1}}
+.stale .dots{display:none}
+.stale .dots b{animation:none}
+.step[aria-current]{box-shadow:inset 3px 0 var(--accent)}
+.step[aria-current] small{font-size:11px}
+.hero h2{margin:4px 0 3px;font-size:21px;letter-spacing:.15px}
+p{margin:0}
+#progress{color:#e0efea;font-size:13px}
+.hero .row{align-items:baseline;margin-top:7px;gap:11px;font-size:13px}
+.hero .row b{color:#acf2d9;flex:none}
+.hero .row.next{border-top:1px solid #ffffff2b;padding-top:10px;margin-top:10px}
+#needLabel{color:#ffdbac}
+.review{padding:11px 14px;background:#fff;border:1px solid var(--line);border-radius:12px;margin:10px 0 18px;align-items:baseline;font-size:13px;gap:12px}
+.review b{flex:none}
+.review span{color:var(--sub)}
+.review.ask{background:#fff3dc;border-color:#ecc979}
+.review.ask span,.review.ask b{color:#85400b}
+.flow-label{font-weight:650;font-size:15px;justify-content:space-between;margin-bottom:8px}
+.flow-label small{font-weight:400;font-size:12px;color:var(--sub)}
+#lanes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 10px}
+.group{--accent:var(--green);--tint:#e4f4ed;background:white;border:1px solid var(--line);border-radius:15px;padding:12px 7px 7px}
+.group{display:grid;grid-row:1 / -1;grid-template-rows:subgrid}
+.group+.group{--accent:var(--violet);--tint:#f0edfb}
+.group h2{gap:5px;margin:0 5px 8px;font-size:14px;color:var(--accent);font-weight:650}
+.group h2 span{margin-left:auto;font-size:12px;font-variant-numeric:tabular-nums;font-weight:550}
+button{font:inherit;color:inherit;cursor:pointer;text-align:left;border:0;background:transparent}
+button:focus-visible{outline:2px solid #1978b1;outline-offset:1px}
+.step{border-radius:10px;display:flex;gap:8px;align-items:center;position:relative;width:100%;padding:5px 6px;line-height:1.28}
+.step:not(:last-child):after{content:"";position:absolute;top:calc(50% + 11px);bottom:calc(-50% + 11px);left:16px;width:1px;background:#dce4e1;z-index:1}
+.step:hover,.step[aria-current]{background:var(--tint)}
+.step i{width:21px;height:21px;border-radius:50%;display:grid;place-items:center;flex:none;color:#687976;font:500 11px/1 -apple-system,sans-serif;background:white;border:1px solid #d4ddda}
+.step.done i{background:var(--accent);color:white;border:0;font-size:13px}
+.step[aria-current] i{background:var(--accent);color:white;border:3px solid white;box-shadow:0 0 0 1px var(--accent);font-weight:600}
+.step[aria-current],.step[aria-current] small,.done small{color:var(--accent);font-weight:650}
+.step strong{display:block;font-size:13px;font-weight:550}
+.step small{display:block;margin-top:2px;font-size:11px;color:var(--sub)}
+.back{justify-content:center;font-size:12px;margin:11px 0 17px;color:var(--sub)}
+.back b{font-size:15px;color:var(--violet)}
+footer{justify-content:space-between;font-size:11px;color:var(--sub);border-top:1px solid var(--line);padding:11px 0}
+dialog{padding:20px;border:1px solid var(--line);border-radius:18px;width:min(440px,94vw);color:inherit;box-shadow:0 18px 50px #062a2530}
+dialog::backdrop{background:#10292266}
+dialog h2{margin:10px 0;font-size:21px}
+dialog h3{font-size:13px;color:var(--green);margin:15px 0 3px}
+dialog .row{justify-content:space-between;color:var(--sub);font-size:13px}
+#close{background:#eef2f0;color:var(--ink);border-radius:8px;padding:6px 12px}
+[hidden]{display:none!important}
+@media(max-width:380px){main{padding:12px 10px}.hero{padding:13px}.group{padding:10px 3px 4px}.step{gap:5px}.step strong{font-size:12px}.group h2{font-size:13px}#lanes{column-gap:6px}.review{margin-bottom:13px}.art{width:93px}h1{margin:13px 0 10px}}
+
+nav{display:flex;align-items:center;font-size:13px;font-weight:550;gap:2px}
+nav a{padding:5px 8px;border-radius:8px;text-decoration:none;color:var(--sub)}
+nav a[aria-current]{background:#deeee8;color:var(--green)}
+@media(max-width:380px){header{gap:4px}header svg{width:23px}nav a{padding:5px 6px;font-size:12px}}
+#review{position:sticky;top:4px;z-index:4;box-shadow:0 2px 6px #143f3210;margin-bottom:10px}
+#work{margin-bottom:16px}
+details{background:white;border:1px solid var(--line);border-radius:13px;margin-bottom:8px;overflow:hidden;--accent:var(--green);--tint:#e5f5ec}
+details.method{--accent:var(--violet);--tint:#f0edfb}
+summary{font-weight:650;color:var(--accent);cursor:pointer;padding:10px 12px;font-size:14px}
+summary small{float:right;font-size:12px;font-weight:500;margin-top:2px}
+.job{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;font-size:13px;line-height:1.4;padding:7px 10px;border-top:1px solid #edf1ef}
+.job>span{font-size:11px;font-weight:600;min-width:26px;color:#536760;font-variant-numeric:tabular-nums}
+.job.sub{padding-left:24px}
+.job.sub>span{min-width:31px}
+.job small{color:#61726e;font-size:11px;white-space:nowrap}
+.job.checked small{color:#00765e}
+.job.held small{color:#994611}
+.job.parent{font-weight:600;background:#f8faf9}
+.job[aria-current]{color:var(--accent);font-weight:650;background:var(--tint);box-shadow:inset 3px 0 var(--accent)}
+.job[aria-current] small,.job[aria-current] span{color:inherit}
+#active{font-size:18px}#status{letter-spacing:0}
+#detail{max-height:90dvh;overflow:auto}
+#detail>.row{background:white;position:sticky;top:-20px;padding:6px 0;z-index:1}
+@media(max-width:390px){.hero{padding:12px 14px}.job{padding:6px 8px;font-size:12px;gap:5px}.job.sub{padding-left:18px}summary{font-size:13px}}
+.accept{display:block;margin-top:4px;font:400 11.5px/1.5 -apple-system,sans-serif;color:#435d56;overflow-wrap:anywhere}
+.accept:before{content:"完成标准　";color:var(--accent);font-weight:600}
+.job .accept{grid-column:2/-1;margin:0}
+.step .accept{font-size:11px}
+.step{align-items:flex-start;padding:9px 5px}
+.step>span{min-width:0}
+.step:not(:last-child):after{top:30px;bottom:-9px;left:15px}
+#activeCriteria{color:inherit;font-size:12px;line-height:1.55}
+@media(max-width:390px){#lanes{gap:0 5px}.group{padding:10px 3px 6px}.step{gap:5px}.step .accept{margin-left:-23px;padding-left:15px}.job .accept{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#08775f"/><g stroke="#d5ffee" stroke-width="1.8" stroke-linecap="round"><path d="M8 23v-6l8-8h6M16 23v-5l6-6"/><circle cx="8" cy="23" r="2" fill="#08775f"/><circle cx="16" cy="23" r="2" fill="#08775f"/><circle cx="23" cy="9" r="2.4" fill="#08775f"/></g></svg>
+<b>AiPCB</b><nav aria-label="页面"><a href="/rk3588" aria-current="page">工程看板</a><a href="/rk3588/analysis">局部分析</a></nav><div id="sync" role="status">读取中</div>
+</header>
+<p id="error" class="warn" hidden>未能更新，请检查本机服务与看板格式。正在重试。</p>
+<section id="board" hidden>
+<h1 id="title"></h1>
+<section class="hero" aria-live="polite">
+<svg class="art" viewBox="0 0 128 90" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M130 12H66L50 28H33M130 22H72L48 46H22M130 32H79L55 56H40M130 42H85L61 66M130 52H92L76 68"/><circle cx="30" cy="28" r="3"/><circle cx="19" cy="46" r="3"/><circle cx="37" cy="56" r="3"/><circle cx="59" cy="68" r="3"/><circle cx="74" cy="70" r="3"/></svg>
+<div id="status" class="status"></div><h2 id="active"></h2><div id="activeCriteria"></div><p id="progress"></p>
+<div class="row"><b id="needLabel">待补齐</b><span id="need"></span></div>
+<div class="row next"><b>下一步</b><span id="action"></span></div>
+</section>
+<div id="review" class="review" role="status"><b>需你确认</b><span id="question"></span></div>
+<section id="work" aria-label="当前阶段任务"></section>
+<div class="row flow-label">阶段一 · 数字设计<small>同排对应 · 点开查看分项</small></div>
+<div id="lanes"></div>
+<div class="back"><span>设计差异 → 方法演进</span><b>↻</b><span>规则回到工程复验</span></div>
+<footer><span id="date"></span><span>来自 看板.md · 3 秒刷新</span></footer>
+</section>
+</main>
+<dialog id="detail" aria-labelledby="stepTitle">
+<div class="row"><span id="stepInfo"></span><button id="close">关闭</button></div>
+<h2 id="stepTitle"></h2>
+<div id="stepTasks"></div>
+<h3>应交产出</h3><p id="stepOutput"></p>
+<h3>怎样算完成</h3><p id="stepCriteria"></p>
+<h3>已做与现状</h3><p id="stepProgress"></p>
+<h3>待核对</h3><p id="stepNeed"></p>
+<h3>下一步</h3><p id="stepAction"></p>
+</dialog>
+<script>
+const el=id=>document.getElementById(id);
+const put=(id,value)=>el(id).textContent=value;
+const detail=el('detail');
+el('close').onclick=()=>detail.close();
+detail.onclick=e=>{
+  const r=detail.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)detail.close();
+};
+function show(loop,s,i){
+  el("stepTasks").replaceChildren(taskList(loop,s,i,true));
+  put('stepInfo',loop.name+' · 第 '+(i+1)+' 步 · '+s.status);
+  put('stepTitle',s.name); put('stepProgress',s.progress);
+  put('stepOutput',s.output);put('stepCriteria',s.criteria);
+  put('stepNeed',s.need); put('stepAction',s.action); detail.showModal(); detail.scrollTop=0;
+}
+function dots(target){
+  const d=document.createElement('span');
+  d.className='dots';
+  d.setAttribute('aria-hidden','true');
+  for(let i=0;i<3;i++)d.append(document.createElement('b'));
+  target.append(d);
+}
+function leaves(s){return s.tasks.flatMap(t=>t.children.length?t.children:[t])}
+function acceptance(text){
+  const line=document.createElement('div');
+  line.className='accept';
+  line.textContent=text;
+  return line;
+}
+function taskList(loop,s,i,open){
+  const card=document.createElement('details'),title=document.createElement('summary');
+  const jobs=leaves(s);
+  card.open=open;
+  card.classList.toggle('method',loop.name==='方法演进');
+  title.textContent=(i+1)+' · '+s.name;
+  const count=document.createElement('small');
+  count.textContent=jobs.filter(t=>t.status==='已完成').length+' / '+jobs.length+' 项';
+  title.append(count);card.append(title);
+  function add(t,sub){
+    const r=document.createElement('div'),num=document.createElement('span'),mark=document.createElement('small');
+    const done=t.status==='已完成';
+    r.className='job'+(sub?' sub':'')+(done?' checked':'')+(t.children.length?' parent':'');
+    if(['暂缓','阻塞','未验证'].includes(t.status))r.classList.add('held');
+    num.textContent=t.number;
+    if(t.current)r.setAttribute('aria-current','step');
+    mark.textContent=done?'✓ 已完成':t.status;
+    if(t.current && t.status==='进行中')dots(mark);
+    r.append(num,document.createTextNode(t.name),mark,acceptance(t.criteria));card.append(r);
+    for(const child of t.children)add(child,true);
+  }
+  for(const t of s.tasks)add(t,false);
+  return card;
+}
+let currentTask='';
+function reveal(step){
+  const pos=step.getBoundingClientRect();
+  const top=el('review').getBoundingClientRect().height+14;
+  if(pos.top>=top && pos.bottom<innerHeight-64)return;
+  const y=scrollY+pos.top-Math.max(top,innerHeight-145);
+  window.scrollTo({top:Math.max(0,y),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+}
+function render(b){
+  detail.close();
+  for(const key of ['title','question'])put(key,b[key]);
+  el('review').classList.toggle('ask',!b.question.includes('无需操作'));
+  put('date','更新于 '+b.date);
+  const lanes=el('lanes');
+  let task,index,primary;
+  lanes.replaceChildren();
+  lanes.style.gridTemplateRows="auto repeat("+b.loops[0].steps.length+",auto)";
+  for(const loop of b.loops){
+    const group=document.createElement('section');
+    group.className='group';
+    const label=document.createElement('h2');
+    label.textContent=loop.name;
+    const count=document.createElement('span');
+    count.textContent=loop.steps.filter(s=>s.status==='已完成').length+' / '+loop.steps.length;
+    label.append(count); group.append(label);
+    loop.steps.forEach((s,i)=>{
+      const step=document.createElement('button');
+      const done=s.status==='已完成';
+      step.className=done?'step done':'step';
+      const mark=document.createElement('i'),copy=document.createElement('span');
+      const title=document.createElement('strong'),state=document.createElement('small');
+      mark.textContent=done?'✓':i+1;
+      title.textContent=s.name; state.textContent=(s.current?'当前 · ':'')+s.status;
+      copy.append(title,state,acceptance(s.criteria));step.append(mark,copy);
+      if(s.current){
+        step.setAttribute('aria-current','step');
+        index=i;primary=loop;
+        const leaf=leaves(s).find(t=>t.current);
+        task=JSON.stringify([loop.name,leaf.number,leaf.status]);
+        put('status','当前 · '+loop.name+' / 第 '+(i+1)+' 步 · '+s.status);
+        if(s.status==='进行中'){dots(el('status'));dots(state)}
+        put('active',leaf.number+' · '+leaf.name);put('activeCriteria','完成标准　'+leaf.criteria);
+        for(const key of ['progress','need','action'])put(key,s[key]);
+      }
+      step.onclick=()=>show(loop,s,i);
+      group.append(step);
+    });
+    lanes.append(group);
+  }
+  const work=el('work');
+  const cards=[primary,b.loops.find(l=>l!==primary)].map((loop,n)=>{
+    const prior=work.children[n];
+    const opened=task===currentTask && prior?prior.open:true;
+    return taskList(loop,loop.steps[index],index,opened);
+  });
+  work.replaceChildren(...cards);
+  el('board').hidden=false;
+  if(task!==currentTask){
+    currentTask=task;
+    requestAnimationFrame(()=>reveal(work.querySelector(".job[aria-current]")));
+  }
+}
+let latest='';
+async function update(){
+  try{
+    const res=await fetch('/state',{cache:'no-store',signal:AbortSignal.timeout(5000)});
+    if(!res.ok)throw Error();
+    const raw=await res.text();
+    if(raw!==latest){render(JSON.parse(raw));latest=raw}
+    el('board').classList.remove('stale');
+    el('sync').classList.remove('warn'); put('sync','已同步'); el('error').hidden=true;
+  }catch{
+    el('board').classList.add('stale');
+    el('sync').classList.add('warn');put('sync',latest?'上次快照':'未连接');el('error').hidden=false;
+  }finally{setTimeout(update,3000)}
+}
+update();
+</script>
+</body></html>

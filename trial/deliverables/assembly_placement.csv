@@ -1,0 +1,5 @@
+Designator,Manufacturer,MPN,LCSC,Mount,Assembly method,Mid X (mm),Mid Y (mm),Rotation (deg),Side,Orientation note
+BT1,Keystone,1058,C6969504,SMD,Machine (reflow) - pick-and-place,0.00,6.50,0,Top,"+ contact at pad 1 (left, silk '+'); insert CR2032 '+' face UP"
+SW1,Omron Electronics,B3F-1000,C93157,THT,HAND-INSERTED - hand/wave solder,-17.00,-10.00,0,Top,"Pins 1-2 and 3-4 are internal pairs; legs spanning 6.5 mm are joined"
+R1,YAGEO,MFR-25FBF52-100R,C6300650,THT,HAND-INSERTED - hand/wave solder,-3.00,-10.00,0,Top,"Axial, non-polar; form leads to 7.62 mm (0.300 in) pitch"
+D1,Kingbright,WP7113ID,C6926004,THT,HAND-INSERTED - hand/wave solder,12.00,-10.00,0,Top,"Long lead (anode A) into round pad 1 by silk '+'/'A'; flat side (cathode K) to the right"

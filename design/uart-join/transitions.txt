@@ -1,0 +1,19 @@
+sleep | old flags still 1111 -> ON | with independent veto -> OFF
+unknown mode | old flags still 1111 -> ON | with independent veto -> OFF
+planned power loss | old flags still 1111 -> ON | with independent veto -> OFF
+no advance evidence | old flags still 1111 -> ON | with independent veto -> OFF
+A lost before any flag changes | both commands ON until flag falls | unresolved
+B lost before any flag changes | both commands ON until flag falls | unresolved
+Retained ready is not an unknown bit. If all permissions are stale neither rule protects.
+Hi-Z data | B request A clamp True PATH
+Hi-Z data | B request A clamp False CUT_IN_MODEL
+Hi-Z data | B request A clamp None UNKNOWN
+Hi-Z data | A pullup B clamp True PATH
+Hi-Z data | A pullup B clamp False CUT_IN_MODEL
+Hi-Z data | A pullup B clamp None UNKNOWN
+SCES942A 7.10 disable max A/B ns (39, 42) 3.3 +/- 0.3 V both, -40..125 C, 5 pF/10 kohm
+Synthetic OE threshold to validity deadline ns 40 | margin A/B (1, -2)
+Synthetic OE threshold to validity deadline ns 42 | margin A/B (3, 0)
+Synthetic OE threshold to validity deadline ns 43 | margin A/B (4, 1)
+Synthetic OE threshold to validity deadline ns None | margin A/B None
+Actual OE timing, rail supervision, request and return paths UNKNOWN. No sign-off.

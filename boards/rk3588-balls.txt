@@ -1,0 +1,25 @@
+GTL D36 0.0118 in: exact 1078, within one tick/axis incl exact 1088
+GTS D75 0.0198 in: exact 1078, within one tick/axis incl exact 1088
+GTP D36 0.0118 in: exact 1078, within one tick/axis incl exact 1088
+GTL D36 vs T1 nominal projected overlap 454 same XY 12 M31 ticks 0.0
+1088 occupied / 68 absent, 34 x 34. Radxa x2 and SP exact labels. Mask SHA256 566af60b6538d9f4fcbdef7a77184aa09b62b7993434c4861a50ba0af716f114
+max residual mm 0.0003901
+max residual mm 0.0000000
+names {'复用项或大小写': 148, '同名': 938, '待核名': 2} ['K29', 'M31']
+45 role anchors: 44 verbatim mux tokens, M31 NPOR vs NPOR_u
+nets {'两板均无网': 105, '六层无网': 23, '网名不同': 214, '网名相同': 655, '十层无网': 91}
+422 reference grounds. Additional GND: ['AA25', 'AA26', 'AB25', 'AB26', 'AE4', 'AE5', 'AE8', 'K27', 'K28']
+table 2-10 proposed expansion 44 names 122 positions
+missing/GND []
+missing/GND ['AD3', 'AH18']
+AD4 present, NC. AF18 test output. BB types power_in power_in
+mirror False rot 0 mismatches 0 mask changes 0
+mirror False rot 90 mismatches 1088 mask changes 76
+mirror False rot 180 mismatches 1088 mask changes 96
+mirror False rot 270 mismatches 1088 mask changes 76
+mirror True rot 0 mismatches 1088 mask changes 76
+mirror True rot 90 mismatches 1064 mask changes 80
+mirror True rot 180 mismatches 1088 mask changes 76
+mirror True rot 270 mismatches 1064 mask changes 48
+REJECT AD4->A29, A1/AP34 GND swap, shared AM16/AL16 swap vs frozen labels, AD3 grounded and AH18 missing
+REFERENCE ONLY. Controlled ball map, silicon errata, land pattern, domain limits and hardware not verified.

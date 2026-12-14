@@ -1,0 +1,13 @@
+case,media,first,other_sources,method,target,write,readback,standalone,expected
+blank-conditional,blank,MaskROM,absent,ROM,local,OK,HASH_OK,OK,CONDITIONAL
+invalid-boot-hangs,valid-header-hang,none,absent,ROM,local,none,none,none,BLOCK
+removable-external,valid-header-hang,reader,absent,reader,removed,OK,HASH_OK,OK,SERVICE_ONLY
+bootable-spi-first,blank,SPI,possible,ROM,local,none,none,none,BLOCK
+not-writable,failed,MaskROM,absent,ROM,local,FAIL,none,none,BLOCK
+wrong-chip-select,blank,MaskROM,absent,ROM,other,OK,HASH_OK,OK,BLOCK
+jumper-unknown,blank,unknown,absent,ROM,local,OK,HASH_OK,OK,UNKNOWN
+blank-reinserted,blank,reader,absent,reader,removed,OK,HASH_OK,none,BLOCK
+missing-media,,MaskROM,absent,ROM,local,OK,HASH_OK,OK,UNKNOWN
+readback-of-old-data,blank,MaskROM,absent,ROM,local,skipped,HASH_OK,OK,BLOCK
+missing-write,blank,MaskROM,absent,ROM,local,,HASH_OK,OK,UNKNOWN
+known-failure-before-gap,failed,unknown,absent,ROM,local,,unknown,,BLOCK

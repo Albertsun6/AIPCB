@@ -1,0 +1,13 @@
+rock.pdf p20/22/23 labels OK | REJECT swapped feedback resistors
+rock145.pdf p20/22/23 labels OK | REJECT swapped feedback resistors
+MP8759 resistor-only min/nom/max (V) 5.0583 5.1484 5.2403
+MP8759 resistor-only min/nom/max (V) 3.9709 4.039 4.1085
+HOLD stage 2 | nominal input above IC minimum but below annotated board limit
+RK806-1 reference DCDC5 | both software descriptions 675000..900000 uV (not POR)
+DDR nominal difference (mA) dual DCDC10 / single DCDC5: 0 0 | transient ability unknown
+SIMULATED shared 6.5 A branch | memory mA bins [1000, 0] | min difference mA -500
+SIMULATED shared 6.5 A branch | memory mA bins [0, 1000] | min difference mA 500
+vdd_cpu_big0_s0 i2c0 0x42 ['GPIO0_D1', 'GPIO0_D2']
+vdd_cpu_big1_s0 i2c0 0x43 ['GPIO0_D1', 'GPIO0_D2']
+vdd_npu_s0 i2c1 0x42 ['GPIO0_D4', 'GPIO0_D5']
+22 candidate mux points | REJECT merging two 0x42 devices on one bus

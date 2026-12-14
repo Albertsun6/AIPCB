@@ -1,0 +1,12 @@
+RECORDS ('UNKNOWN', ['fields', 'firmware', 'numeric', 'review']) | no automatic release
+SIMULATED complete metadata never exceeds REVIEW_ONLY
+SIMULATED REJECT model
+SIMULATED REJECT mixed build
+SIMULATED REJECT limit
+SIMULATED REJECT nonfinite
+SIMULATED REJECT observation
+SIMULATED REJECT missing or external
+SIMULATED REJECT hash
+SIMULATED UNKNOWN repeat
+SIMULATED REJECT nonzero errors
+SIMULATED UNKNOWN missing K-09 manufacturing row

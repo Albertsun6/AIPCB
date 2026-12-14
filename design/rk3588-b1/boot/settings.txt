@@ -1,0 +1,4 @@
+lp4_freq=1560
+lp4x_freq=1560
+lp4_f3_freq_mhz=1332
+lp4x_f3_freq_mhz=1332

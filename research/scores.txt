@@ -1,0 +1,14 @@
+base {'atopile': 78.0, 'Flux': 75.0, 'Quilter': 51.0, 'JARVIS': 55.0}
+no access cost {'atopile': 77.895, 'Flux': 76.842, 'Quilter': 49.474, 'JARVIS': 57.895}
+manufacturing first {'atopile': 78.0, 'Flux': 79.0, 'Quilter': 51.0, 'JARVIS': 51.0}
+layout only {'atopile': 76.0, 'Flux': 76.0, 'Quilter': 95.0, 'JARVIS': 43.0}
+independent weight grid Counter({'atopile': 18954, 'Flux': 729})
+atopile 7 -1 {'atopile': 75.0, 'Flux': 75.0, 'Quilter': 51.0, 'JARVIS': 55.0}
+Flux 7 1 {'atopile': 78.0, 'Flux': 78.0, 'Quilter': 51.0, 'JARVIS': 55.0}
+atopile 4 -1 {'atopile': 75.0, 'Flux': 75.0, 'Quilter': 51.0, 'JARVIS': 55.0}
+Flux 8 2 {'atopile': 78.0, 'Flux': 77.0, 'Quilter': 51.0, 'JARVIS': 55.0}
+PASS: base, flipped manufacturing and layout rankings
+PASS No extra prompt on fresh Flux project {'atopile': 78.0, 'Flux': 78.0, 'Quilter': 51.0, 'JARVIS': 55.0}
+PASS Prior plus free Flux available {'atopile': 78.0, 'Flux': 80.0, 'Quilter': 51.0, 'JARVIS': 55.0}
+PASS Equal export support {'atopile': 80.0, 'Flux': 75.0, 'Quilter': 51.0, 'JARVIS': 55.0}
+PASS Both require confirmation and access equal {'atopile': 75.0, 'Flux': 77.0, 'Quilter': 51.0, 'JARVIS': 55.0}

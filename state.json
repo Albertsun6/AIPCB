@@ -1,0 +1,1414 @@
+{
+  "loops": [
+    {
+      "name": "工程做板",
+      "steps": [
+        {
+          "name": "目标与需求初稿",
+          "status": "已完成",
+          "progress": "阶段一 只验整板设计、文件与数字检查。",
+          "need": "实物运行后续处理。",
+          "action": "围绕 U-Boot、串口及恢复三种场景设计。",
+          "output": "D1 至 D5 数字验收表",
+          "criteria": "精确板型、设计场景、交付物和范围边界均有生效记录。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "1.1",
+              "name": "确认核心板类型与精确型号",
+              "status": "已完成",
+              "criteria": "板型和精确型号写入生效决定。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "1.2",
+              "name": "建立 K-00 至 K-09 验收初稿",
+              "status": "已完成",
+              "criteria": "十项验收均含证据与失败条件。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "可行性与约束",
+          "status": "待证据",
+          "progress": "沿用 2.9 的 55 个组合。新增十层研究板原生对照，隔离 13 网中 7 网有未连标记。",
+          "need": "AM16、目标电气限制、内存模板与工艺仍缺。",
+          "action": "核对授权资料和版本。仅空介质回退不能覆盖损坏引导器。",
+          "output": "设计输入对照表与样本闭环记录",
+          "criteria": "逐项注明型号、版次、适用性和来源，关键冲突清零，缺证据不进入接线。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "2.1",
+              "name": "查验公开样板和授权边界",
+              "status": "已完成",
+              "criteria": "每份样本有版本、来源和许可。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.2",
+              "name": "抽核球位、走线与制造文件",
+              "status": "已完成",
+              "criteria": "抽核数据可定位到球号、铜层及钻孔。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.3",
+              "name": "样本检出、回退与复验",
+              "status": "已完成",
+              "criteria": "坏例被检出且还原后与原始哈希一致。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.4",
+              "name": "启动、恢复、调试接口",
+              "status": "已完成",
+              "criteria": "三条路径均有职责与成功条件。",
+              "current": false,
+              "children": [
+                {
+                  "number": "2.4.1",
+                  "name": "核对正常启动源与两板分工",
+                  "status": "已完成",
+                  "criteria": "明确板载启动介质和独立观测点。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.4.2",
+                  "name": "核对失败恢复下载路径",
+                  "status": "已完成",
+                  "criteria": "区分空白介质与引导挂死的恢复入口。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.4.3",
+                  "name": "核对串口方向与观察点",
+                  "status": "已完成",
+                  "criteria": "收发两端方向交叉且测点明确。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "2.5",
+              "name": "检查三条路径的验收反例",
+              "status": "已完成",
+              "criteria": "替代启动、假恢复和单向通信均被拒绝。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.6",
+              "name": "汇总尚缺输入并判断能否进入架构",
+              "status": "已完成",
+              "criteria": "各项缺口有明确影响及停止范围。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.7",
+              "name": "引脚、电平与启动配置",
+              "status": "待证据",
+              "criteria": "所有必需引脚、供电域和采样窗有适用依据。",
+              "current": false,
+              "children": [
+                {
+                  "number": "2.7.1",
+                  "name": "核启动存储、恢复和调试引脚",
+                  "status": "已完成",
+                  "criteria": "关键网络能追溯至球号与参考页。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.7.2",
+                  "name": "核各接口电压域和失电状态",
+                  "status": "已完成",
+                  "criteria": "每个端口列出电源域及掉电要求。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.7.3",
+                  "name": "核启动配置与强制恢复入口",
+                  "status": "已完成",
+                  "criteria": "区分强制下载、普通恢复和候选输入。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.7.4",
+                  "name": "核上电、复位与启动采样次序",
+                  "status": "已完成",
+                  "criteria": "有时序依据并标明未知的采样窗口。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.7.5",
+                  "name": "检验误接、错误电平和时序反例",
+                  "status": "已完成",
+                  "criteria": "误接、错压与错误先后均能拦截。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.7.6",
+                  "name": "AM16 采样窗口和目标电气规范",
+                  "status": "待证据",
+                  "criteria": "对应芯片版次的采样窗与电气上下限齐备。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "2.8",
+              "name": "DQ4 回流建模，按需重启",
+              "status": "暂缓",
+              "criteria": "重启时以叠层和模型复核跨区影响。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.9",
+              "name": "并行预检两板接口，不冻结接线",
+              "status": "已完成",
+              "criteria": "五种状态下的逻辑职责和缺口已归档。",
+              "current": false,
+              "children": [
+                {
+                  "number": "2.9.1",
+                  "name": "按使用场景分配接口职责",
+                  "status": "已完成",
+                  "criteria": "双方提供和接收方向逐行明确。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.9.2",
+                  "name": "复核 55 个组合，检出 13 个反例",
+                  "status": "已完成",
+                  "criteria": "全部组合有记录且注入的错误被拒绝。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.9.3",
+                  "name": "核对板例，11 项仍有未定约束",
+                  "status": "已完成",
+                  "criteria": "板例针号与本板待定约束分开记录。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "架构与预算",
+          "status": "进行中",
+          "progress": "B1 已读回四档 DDR，核对双 PMIC、时钟、复位、恢复及板框。",
+          "need": "缺适用内存模板、实际两条镜像、电气限制和叠层确认。",
+          "action": "将有依据的网络导入同一候选工程，未证端保持未定。",
+          "output": "框图、两板接口表、供电与热预算",
+          "criteria": "每条电源轨和接口有来源、边界及裕量，复用冲突已排除且回退明确。",
+          "current": true,
+          "tasks": [
+            {
+              "number": "3.1",
+              "name": "核对两板接口及复用冲突",
+              "status": "待证据",
+              "criteria": "两端电平、复用和失电冲突都有处置结果。",
+              "current": false,
+              "children": [
+                {
+                  "number": "3.1.1",
+                  "name": "沿用 2.9 两板逻辑接口与掉电反例",
+                  "status": "已完成",
+                  "criteria": "原矩阵的适用范围与掉电反例可追溯。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.2",
+                  "name": "核对无引导器恢复备选路径",
+                  "status": "已完成",
+                  "criteria": "明确无有效固件时恢复能力和限制。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.3",
+                  "name": "核对候选器件及复用冲突",
+                  "status": "已完成",
+                  "criteria": "候选器件和引脚冲突均有记录。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.4",
+                  "name": "目标电气规格与接口适配",
+                  "status": "待证据",
+                  "criteria": "目标电压与各端门限及耐受范围匹配。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.5",
+                  "name": "核对 A1 跨板串口、电源和使能边界",
+                  "status": "已完成",
+                  "criteria": "转换前后端口、桥域和请求归属明确。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.6",
+                  "name": "补调试线串阻候选图并核对跨单元网表",
+                  "status": "已完成",
+                  "criteria": "端口和阻值能由两张原生图独立复核。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.7",
+                  "name": "检查待机请求与失电过渡下的串口使能提议",
+                  "status": "已完成",
+                  "criteria": "待机持续请求和单侧过渡均作保守判定。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.8",
+                  "name": "核对两板接口证据、未决项和双环验收状态",
+                  "status": "已完成",
+                  "criteria": "接口缺口可追到具体阶段和证据。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.9",
+                  "name": "复位默认态、调试桥与联锁实现及失电容限",
+                  "status": "待证据",
+                  "criteria": "桥型号、默认态和使能源满足掉电约束。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.10",
+                  "name": "独立复核串口待机请求和任一侧失电时的使能边界",
+                  "status": "已完成",
+                  "criteria": "两份独立评审均有模型证据和裁决。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.11",
+                  "name": "验证就绪旧值、掉电滞后与假设导通路径反例",
+                  "status": "已完成",
+                  "criteria": "旧值与掉电延迟能翻转原判断。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.1.12",
+                  "name": "核算掉电前的关断裕量和请求支路漏电界限",
+                  "status": "待证据",
+                  "criteria": "最差关断时间和注入电流均在设计限内。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "3.2",
+              "name": "核电源树、峰值和热预算",
+              "status": "分项核对",
+              "criteria": "训练、冷启及恢复各工况有可复算裕量。",
+              "current": false,
+              "children": [
+                {
+                  "number": "3.2.1",
+                  "name": "提取候选各轨来源与供电依赖",
+                  "status": "已完成",
+                  "criteria": "各输出均可追到上游芯片和通道。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.2",
+                  "name": "计算输入、压降与发热边界",
+                  "status": "已完成",
+                  "criteria": "输入电流、回路压降和热损耗可复算。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.3",
+                  "name": "设计场景为 U-Boot 冷启、双向串口和恢复重启",
+                  "status": "已完成",
+                  "criteria": "首版三条设计场景有生效决定。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.4",
+                  "name": "双 PMIC 相对上电次序与缺失项",
+                  "status": "已完成",
+                  "criteria": "先后分组与未匹配项逐路可查。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.5",
+                  "name": "核对改用单 PMIC 能否改善 DDR 名义余量",
+                  "status": "已完成",
+                  "criteria": "同条件比较两案的 DDR 额度。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.6",
+                  "name": "按串联转换级查负载与上游压降边界",
+                  "status": "已完成",
+                  "criteria": "串联级效率、输入下限和电流一致。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.7",
+                  "name": "修正使能未知和恢复介质未知时的误判",
+                  "status": "已完成",
+                  "criteria": "缺测使能和未知介质均不放行。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.8",
+                  "name": "按 44 组追踪 122 球至双 RK806 候选输出",
+                  "status": "已完成",
+                  "criteria": "每个候选球均有独立供电路径。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.9",
+                  "name": "复查 5 路时序缺项、掉电与启动恢复反例",
+                  "status": "已完成",
+                  "criteria": "五路差异均有结论或证据缺口。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.10",
+                  "name": "核对恢复与时钟供电的局部去耦原理图",
+                  "status": "已完成",
+                  "criteria": "端口和去耦值与来源一致。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.11",
+                  "name": "归档逐球表、参考时序差异和局部网表证据",
+                  "status": "已完成",
+                  "criteria": "连接表、差异和网表均有版本哈希。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.2.12",
+                  "name": "训练、冷启与恢复的设计供电及热预算",
+                  "status": "待证据",
+                  "criteria": "最坏组合含训练峰值且不重复计算上游。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "3.3",
+              "name": "按首版数字设计边界核对工程选型",
+              "status": "分项核对",
+              "criteria": "各优先方案均有来源、约束及回退。",
+              "current": false,
+              "children": [
+                {
+                  "number": "3.3.1",
+                  "name": "核对内存、启动存储与同版初始化及引导固件",
+                  "status": "已完成",
+                  "criteria": "明确容量、拓扑、固件版本与匹配缺口。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.3.2",
+                  "name": "核定优先供电、时钟、复位、调试、恢复与叠层路线",
+                  "status": "进行中",
+                  "criteria": "每个子系统写明优先方案和停止条件。",
+                  "current": true,
+                  "children": []
+                },
+                {
+                  "number": "3.3.3",
+                  "name": "验证首版闭环的必要条件与反例",
+                  "status": "待做",
+                  "criteria": "错误组合可检出且真实缺口保持未通过。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "3.3.4",
+                  "name": "同版冷启动和恢复下载的实际镜像",
+                  "status": "待证据",
+                  "criteria": "两端最终载荷及频点均核实且符合颗粒与模板约束。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "原理图与检查",
+          "status": "局部完成",
+          "progress": "恢复供电已回读。S0 串阻对接 A1，检出 3 个 ERC 漏检错误。",
+          "need": "AD4、K29、M31 与受控球位待查。TVS 和联锁未实现。",
+          "action": "确认电气规格、保护与使能后再接入，未合成整板。",
+          "output": "原理图、BOM、网表和 ERC 报告",
+          "criteria": "RK3588 型号一致，逐脚对账完成，无未裁决电气冲突。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "4.1",
+              "name": "核对符号、球位与封装",
+              "status": "分项核对",
+              "criteria": "符号、封装和方向均有独立映射。",
+              "current": false,
+              "children": [
+                {
+                  "number": "4.1.1",
+                  "name": "核对局部 UART 转换及失电条件",
+                  "status": "已完成",
+                  "criteria": "使能及失电真值与器件资料一致。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.1.2",
+                  "name": "目标芯片与整板封装",
+                  "status": "待证据",
+                  "criteria": "所有装板器件封装均有可用尺寸和容差。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.1.3",
+                  "name": "两份源板核 1088 球编号、空位、坐标与朝向",
+                  "status": "已完成",
+                  "criteria": "坐标、掩码和朝向在两板一致。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.1.4",
+                  "name": "核对符号、网络、特殊脚与独立反例",
+                  "status": "已完成",
+                  "criteria": "特殊脚和错标均有独立检查。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.1.5",
+                  "name": "归档首上电 122 球预检及两处缺网冲突",
+                  "status": "已完成",
+                  "criteria": "每个球的网路和缺网冲突可查。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "4.2",
+              "name": "核原理图和物料",
+              "status": "分项核对",
+              "criteria": "原理图、BOM 与原生网表逐项一致。",
+              "current": false,
+              "children": [
+                {
+                  "number": "4.2.1",
+                  "name": "局部 UART 原理图与 ERC",
+                  "status": "已完成",
+                  "criteria": "转换单元回读和局部 ERC 无异常。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.2.2",
+                  "name": "整板原理图、物料表与 ERC",
+                  "status": "待证据",
+                  "criteria": "整板功能单元齐全且 ERC 无未处置项。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.2.3",
+                  "name": "S0 两只调试串阻与 A1 原生端口对账",
+                  "status": "已完成",
+                  "criteria": "两只串阻和四个边界均与预期一致。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "叠层与布局",
+          "status": "局部完成",
+          "progress": "A1 只移两颗地孔，孔间投影缩短至 2.14 和 7.40 mm。",
+          "need": "无 BGA 逃线及实测回流证据。",
+          "action": "确认目标模板与工艺后核局部逃线。",
+          "output": "叠层提案、约束区和布局图",
+          "criteria": "关键通道可布，回流与热路径可解释，工艺和装配边界获确认。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "5.1",
+              "name": "核实叠层、孔盘与阻抗工艺",
+              "status": "分项核对",
+              "criteria": "层表、阻抗、过孔和焊盘符合目标工艺。",
+              "current": false,
+              "children": [
+                {
+                  "number": "5.1.1",
+                  "name": "布置 DCU8 焊盘、两路去耦和观测点",
+                  "status": "已完成",
+                  "criteria": "局部器件与测试点位置均可测量。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "5.1.2",
+                  "name": "目标工艺叠层及阻抗",
+                  "status": "待证据",
+                  "criteria": "每个关键层有介质、铜厚和阻抗依据。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "5.2",
+              "name": "验证局部逃线、去耦和摆放",
+              "status": "分项核对",
+              "criteria": "布局、回流及旁路方案有几何证据。",
+              "current": false,
+              "children": [
+                {
+                  "number": "5.2.1",
+                  "name": "量取 UART 供电及去耦回路的板面路径",
+                  "status": "已完成",
+                  "criteria": "两路供电路径和回路位置可复算。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "5.2.2",
+                  "name": "目标 BGA 逃线、摆放与回流",
+                  "status": "待证据",
+                  "criteria": "目标板各关键球逃线和参考平面已核。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "布线与仿真验证",
+          "status": "局部完成",
+          "progress": "A1 走线局部 DRC 通过。新增电路仿真未运行，整板无通过结论。",
+          "need": "缺整板布局、信号与电源完整性模型及 DDR 时序依据。",
+          "action": "6.2.1 可先核复位网总电容与释放瞬态，留存模型、工况和未覆盖项。",
+          "output": "布线、延迟分解、SI 与 PI 报告",
+          "criteria": "整板未连线为零，时序、信号与电源完整性有适用仿真或等效验证且符合限值。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "6.1",
+              "name": "跑连接性和间距检查",
+              "status": "分项核对",
+              "criteria": "同版板与图一致且间距满足规则。",
+              "current": false,
+              "children": [
+                {
+                  "number": "6.1.1",
+                  "name": "UART 局部走线、地平面、间距和图板一致",
+                  "status": "已完成",
+                  "criteria": "原生未连线与违规计数为零。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "6.1.2",
+                  "name": "断线、短路与接口误接回归",
+                  "status": "已完成",
+                  "criteria": "每种注错均能检出并回到原件。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "6.1.3",
+                  "name": "整板布线与未连线清零",
+                  "status": "待证据",
+                  "criteria": "全板所有必连网均闭合且 DRC 无未决项。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "6.2",
+              "name": "整板设计正确性与仿真",
+              "status": "分项核对",
+              "criteria": "整板关键电路仿真或等价数字检查达到适用限值。",
+              "current": false,
+              "children": [
+                {
+                  "number": "6.2.1",
+                  "name": "局部电路瞬态仿真与计算校核",
+                  "status": "待做",
+                  "criteria": "给出模型、参数、结果和翻转结论的反例。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "6.2.2",
+                  "name": "DDR、信号及电源完整性",
+                  "status": "待证据",
+                  "criteria": "按实际叠层、负载和模型核对每组裕量。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "6.2.3",
+                  "name": "整板数字验证覆盖和异常复查",
+                  "status": "待设计",
+                  "criteria": "覆盖矩阵能逐项追到测试结果和剩余风险。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "制造文件核对",
+          "status": "局部完成",
+          "progress": "A1 已排除 9 个非装配测点。",
+          "need": "整板与工艺公差尚缺。",
+          "action": "核源网表、图层、钻孔和坐标。",
+          "output": "同版输出文件和核对结果",
+          "criteria": "整板 BOM、Gerber、钻孔、坐标均与源工程逐项一致。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "7.1",
+              "name": "核对工艺与生产文件",
+              "status": "分项核对",
+              "criteria": "制造文件逐层逐网与源工程一致。",
+              "current": false,
+              "children": [
+                {
+                  "number": "7.1.1",
+                  "name": "独立单元焊盘、孔环和可测性预检",
+                  "status": "已完成",
+                  "criteria": "尺寸可复算且未核工艺单列。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "7.1.2",
+                  "name": "整板源网表与生产文件核对",
+                  "status": "待设计",
+                  "criteria": "独立回读铜层、开孔、阻焊和贴片数据。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "7.2",
+              "name": "复核装配、测试点与制造风险",
+              "status": "分项核对",
+              "criteria": "器件、方向和测试可达性满足装配要求。",
+              "current": false,
+              "children": [
+                {
+                  "number": "7.2.1",
+                  "name": "核对 UART 局部装配方向和探针落点",
+                  "status": "已完成",
+                  "criteria": "坐标与丝印一致且镜像错误可检出。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "7.2.2",
+                  "name": "整板装配公差与治具检查",
+                  "status": "待设计",
+                  "criteria": "关键间隙和探针容差在允许范围内。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "后续 · 打样与上电",
+          "status": "后续",
+          "progress": "不计阶段一。",
+          "need": "无本阶段依赖。",
+          "action": "另立实物阶段。",
+          "output": "上电与测量记录",
+          "criteria": "后续实板按规格完成上电、时钟、复位和反灌检查。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "8.1",
+              "name": "审查打样范围和上电条件",
+              "status": "后续",
+              "criteria": "后续上电条件清单完整。",
+              "current": false,
+              "children": [
+                {
+                  "number": "8.1.1",
+                  "name": "准备 K-00 至 K-09 记录检查，隔离模拟数据",
+                  "status": "已完成",
+                  "criteria": "空白与模拟数据不会被算作实测。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "8.1.2",
+                  "name": "目标板打样审查与授权",
+                  "status": "后续",
+                  "criteria": "后续打样范围获明确授权。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "8.2",
+              "name": "测电源时序、时钟与复位",
+              "status": "后续",
+              "criteria": "后续波形对齐同一时间基准并达标。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "后续 · 功能与可靠性",
+          "status": "后续",
+          "progress": "不计阶段一。",
+          "need": "无本阶段依赖。",
+          "action": "后续复用原板实测。",
+          "output": "实测结果",
+          "criteria": "后续实板三条场景及内存、温升、可靠性达标并有原始记录。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "9.1",
+              "name": "实板验证三条路径",
+              "status": "后续",
+              "criteria": "后续三条真实路径均有原始证据。",
+              "current": false,
+              "children": [
+                {
+                  "number": "9.1.1",
+                  "name": "独立冷启动",
+                  "status": "后续",
+                  "criteria": "无外部介质和调试桥仍能冷启。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "9.1.2",
+                  "name": "空白介质恢复后再启动",
+                  "status": "后续",
+                  "criteria": "恢复后撤主机且板载介质可启动。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "9.1.3",
+                  "name": "双向串口及脱离调试器",
+                  "status": "后续",
+                  "criteria": "真实应答可重复且无本地回显误判。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "9.2",
+              "name": "内存、温升、循环与长稳测试",
+              "status": "后续",
+              "criteria": "后续额定工况和边界工况均无超限。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "整板复验与归档",
+          "status": "局部完成",
+          "progress": "A0、A1 和供电局部成果已保留。",
+          "need": "缺目标整板版本与输出。",
+          "action": "按改动范围复核同版工程。",
+          "output": "完整数字工程与复验证据",
+          "criteria": "独立回读源工程和制造文件一致，数字测试可复验且无未处置硬冲突。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "10.1",
+              "name": "复现问题，副本修复与回归",
+              "status": "分项核对",
+              "criteria": "可复现错误且修复有回退路径。",
+              "current": false,
+              "children": [
+                {
+                  "number": "10.1.1",
+                  "name": "归档裸测点误入装配表的修复和复验",
+                  "status": "已完成",
+                  "criteria": "裸盘不再出现在采购或装配数据中。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "10.1.2",
+                  "name": "整板故障复现与修复",
+                  "status": "待设计",
+                  "criteria": "记录原始错误并通过修复后定向测试。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "10.2",
+              "name": "归档证据与可回退版本",
+              "status": "分项核对",
+              "criteria": "同版工程和验证材料可独立复核。",
+              "current": false,
+              "children": [
+                {
+                  "number": "10.2.1",
+                  "name": "归档候选与本轮双环证据",
+                  "status": "已完成",
+                  "criteria": "候选、对照与哈希齐全。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "10.2.2",
+                  "name": "整板版本、修复及回归归档",
+                  "status": "待设计",
+                  "criteria": "完整源文件和输出可回读并复现结果。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "方法演进",
+      "steps": [
+        {
+          "name": "建立对照",
+          "status": "已完成",
+          "progress": "样本库 已核 12、10、6、4、2 层。两块 RK3588 用于局部研究。LED 探针已归档。",
+          "need": "原生 DRC 与实测待补，未证明首板功能。",
+          "action": "保持 CM4IO 留出，已用两板不再当盲测样本。",
+          "output": "样本索引与归档案例",
+          "criteria": "原件有出处和哈希，基准与留出用途分开，已知能力边界明示。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "1.1",
+              "name": "按铜层与版本登记五块样板",
+              "status": "已完成",
+              "criteria": "五块板的层数均有文件依据。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "1.2",
+              "name": "划分研究样本与留出样本",
+              "status": "已完成",
+              "criteria": "已用样本与未见样本分开标识。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "三路径检查与反例",
+          "status": "已完成",
+          "progress": "逻辑反例已检出，补入工况漏列检查。复位达标仍不能替代采样证据。",
+          "need": "尚无样机、主机记录和独立启动观测。",
+          "action": "实板时保留各阶段原始记录，核对是否存在误判。",
+          "output": "K-04 至 K-06 检查与反例记录",
+          "criteria": "已知错误被拒绝，缺证据不放行，资料与实板结果分列。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "2.1",
+              "name": "保存局部差异及隔离槽反例",
+              "status": "已完成",
+              "criteria": "差异点可定位且隔离槽改变判断。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.2",
+              "name": "样本副本回退，复核原始哈希",
+              "status": "已完成",
+              "criteria": "回退后哈希与原件一致。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.3",
+              "name": "三路径检查与反例",
+              "status": "已完成",
+              "criteria": "三类错误都能触发拒绝。",
+              "current": false,
+              "children": [
+                {
+                  "number": "2.3.1",
+                  "name": "拦截外部介质代启动",
+                  "status": "已完成",
+                  "criteria": "来源不符时不能判为板载启动。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.3.2",
+                  "name": "拦截仅枚举或仅 Loader 可用",
+                  "status": "已完成",
+                  "criteria": "没有恢复写回与再启证据时不放行。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "2.3.3",
+                  "name": "拦截串口单向或误供电",
+                  "status": "已完成",
+                  "criteria": "单向传输和外部误供电不会误通过。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "2.4",
+              "name": "验证缺证据不放行",
+              "status": "已完成",
+              "criteria": "缺证据返回未知或待核。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.5",
+              "name": "交叉核对原厂定义和参考板实接",
+              "status": "已完成",
+              "criteria": "原厂要求和板例选择分别列明。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.6",
+              "name": "检查电平及顺序冲突与证据缺口",
+              "status": "已完成",
+              "criteria": "先后或电压冲突能定位到对应依据。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.7",
+              "name": "检出漏接、双驱动、失电误驱动与工况漏列",
+              "status": "已完成",
+              "criteria": "每类异常都有会失败的检查。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "2.8",
+              "name": "2.9 接口预检已提炼候选，留待集中讨论",
+              "status": "已完成",
+              "criteria": "候选在 D-006 可查且未升为正式规则。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "审查选型取舍",
+          "status": "待证据",
+          "progress": "B1 频点 已回读，通用算例两方均指出恢复缓存问题。",
+          "need": "同名证据不能确定真实载荷或运行频率。",
+          "action": "分别回读两条成品路径，保留未知。",
+          "output": "架构取舍记录",
+          "criteria": "选型有适用范围、反例与回退，重大变化保留 ADR。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "3.1",
+              "name": "比较 8 个恢复场景与两种供电边界",
+              "status": "已完成",
+              "criteria": "所有组合均有预期和实际判定。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "3.2",
+              "name": "保留复用与供电冲突及待裁项",
+              "status": "已完成",
+              "criteria": "冲突项均标明影响范围和下一步。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "3.3",
+              "name": "依据首版冷启和恢复工况核对架构及回退",
+              "status": "待证据",
+              "criteria": "方案切换时能指出需重验的边界。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "3.4",
+              "name": "检出同址合并、供电级遗漏和使能缺测误判",
+              "status": "已完成",
+              "criteria": "三类故障均能使检查失败。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "3.5",
+              "name": "检出同电压误合并、跨芯片上游丢失及待机保留缺口",
+              "status": "已完成",
+              "criteria": "待机丢轨和错误共网均可复现。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "3.6",
+              "name": "对照两端原生网表检出球位互换、A1 端口互换和串阻旁路",
+              "status": "已完成",
+              "criteria": "三种错误均能绕过 ERC 并被独立拦截。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "3.7",
+              "name": "注入待机持续请求与单侧掉电过渡，补入 D-006 待审",
+              "status": "已完成",
+              "criteria": "持续请求及半掉电各有可追溯结果。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "3.8",
+              "name": "复现两名评审的状态转换反例，区分使能命令、关断延迟和其他电流路径",
+              "status": "已完成",
+              "criteria": "分别验证使能、输出和绕行通路。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "3.9",
+              "name": "挑战固件同名、缓存与运行时倍频",
+              "status": "已完成",
+              "criteria": "在独立副本复现旧档、同名异物与运行时超限。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "复现电路反例",
+          "status": "局部完成",
+          "progress": "UART 同错和球位同错均可绕过相互比对。七种错误朝向已检出。",
+          "need": "无受控原厂真值和目标整板。",
+          "action": "保留位置、功能锚点和电源网络的独立检查。",
+          "output": "正反例与漏检清单",
+          "criteria": "受测错误被检出，已知合格项未被误拒。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "4.1",
+              "name": "按对象注入故障",
+              "status": "分项核对",
+              "criteria": "对每类电路对象均注入可复现错误。",
+              "current": false,
+              "children": [
+                {
+                  "number": "4.1.1",
+                  "name": "UART 副本断线、短路和共因误标",
+                  "status": "已完成",
+                  "criteria": "三类错误均有检出证据。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.1.2",
+                  "name": "整板错型号及漏接，记录层已拦截变体",
+                  "status": "待设计",
+                  "criteria": "整板副本漏接与错型号都被拒绝。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "number": "4.2",
+              "name": "核实局部漏检、端点拒绝与回退复验",
+              "status": "已完成",
+              "criteria": "端点检查能拦截漏检且恢复后通过。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "4.3",
+              "name": "七种错误朝向、同源错标与首上电缺网反例",
+              "status": "已完成",
+              "criteria": "每个错误方向与共因错误能被识别。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "4.4",
+              "name": "原生网表独立检出特殊脚、旁路值和同电压错源",
+              "status": "已完成",
+              "criteria": "特殊脚、旁路和供电来源错配均被拒绝。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "解释布局例外",
+          "status": "局部完成",
+          "progress": "A1 地孔间距缩短，实际回流仍未知。保留 DQ4 差异。",
+          "need": "无本板布局或实际制造偏差。",
+          "action": "有针对性证据后重审，不能推导通用规则。",
+          "output": "布局差异记录",
+          "criteria": "分开列明观察、动机和证据，例外有独立依据。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "5.1",
+              "name": "沿用 D-005 参考板差异，关联原证据",
+              "status": "已完成",
+              "criteria": "差异与参考图、版本及重启条件关联。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "5.2",
+              "name": "核对约束及可能例外",
+              "status": "分项核对",
+              "criteria": "布局例外均有依据与适用条件。",
+              "current": false,
+              "children": [
+                {
+                  "number": "5.2.1",
+                  "name": "区分地孔几何缩短和实际回流",
+                  "status": "已完成",
+                  "criteria": "平面路径量测与真实回流结论分开。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "5.2.2",
+                  "name": "目标板布局约束与例外",
+                  "status": "待证据",
+                  "criteria": "目标板例外有计算或模型支持。",
+                  "current": false,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "复核时序模型",
+          "status": "局部完成",
+          "progress": "局部 UART 信号未换层，传播延迟仅限 TI 规定负载。DQ4 模型仍暂缓。",
+          "need": "无目标 DDR 封装、叠层与模型。",
+          "action": "实际负载超出条件时停用估值，关键 DDR 问题按需重启。",
+          "output": "时序模型覆盖表",
+          "criteria": "每段传播及换层只计一次，能指出判定会翻转的反例。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "6.1",
+              "name": "记录过孔延迟边界和局部 UART 负载限制",
+              "status": "已完成",
+              "criteria": "记录传播延迟的适用范围与排除项。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "6.2",
+              "name": "相关故障或验收依赖时复核",
+              "status": "暂缓",
+              "criteria": "按相同入参复算并识别会翻转结论的条件。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "核对工艺例外",
+          "status": "局部完成",
+          "progress": "双层普通过孔未借用 HDI 特例。已复现装配两表同错并验证修订。",
+          "need": "板厂、板厚和整板制程未定。",
+          "action": "核对实装变体、上料方向和夹具公差。",
+          "output": "例外与豁免清单",
+          "criteria": "不因单厂放宽就改通用阈值，所有例外可追溯。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "7.1",
+              "name": "区分普通过孔、器件孔和盲孔口径",
+              "status": "已完成",
+              "criteria": "常规孔与特殊制程的判据分开。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "7.2",
+              "name": "出现工艺例外时留存豁免依据与复审条件",
+              "status": "待条件",
+              "criteria": "每项豁免有范围、理由和失效条件。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "7.3",
+              "name": "验证两表一致仍可能误收裸测点及漏检换位",
+              "status": "已完成",
+              "criteria": "物料表与坐标表同错能被独立检出。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "后续 · 记录实测差异",
+          "status": "后续",
+          "progress": "不计阶段一。",
+          "need": "无本阶段依赖。",
+          "action": "后续比对设计与样机。",
+          "output": "差异记录",
+          "criteria": "后续每项实测差异均可按原工况复现或解释无法复现的原因。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "8.1",
+              "name": "留存实板工况和波形",
+              "status": "后续",
+              "criteria": "后续原始波形有工况与时间轴。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "8.2",
+              "name": "复现实测差异",
+              "status": "后续",
+              "criteria": "后续复验可解释差异或明确未知。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "讨论与裁决",
+          "status": "积累待审",
+          "progress": "每项工程收尾查重，有新增才记入同一台账。",
+          "need": "候选尚未裁决，不影响当前工程状态。",
+          "action": "以后集中逐条讨论，补充经验后由用户决定入库或暂缓。",
+          "output": "用户裁决、适用范围与例外",
+          "criteria": "候选不参与放行，案例经验不自动成为规则，暂缓写明重启条件。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "9.1",
+              "name": "集中复核待审区及补充工程背景",
+              "status": "待讨论",
+              "criteria": "每项待审经验列明适用范围及反例。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "9.2",
+              "name": "由用户裁决入库或暂缓",
+              "status": "待做",
+              "criteria": "用户裁决有记录且暂缓项有重启条件。",
+              "current": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "规则回写与复验",
+          "status": "待验证",
+          "progress": "暂无本板验证过的新规则。",
+          "need": "缺跨板或计算实测证据、异构挑战和明确批准。",
+          "action": "重放正反例与留出样本，专家确认后将相应版本带回工程。",
+          "output": "版本化规则、ADR 与回归集",
+          "criteria": "新旧结果可复核且采纳范围经专家确认，出现回归可撤回。",
+          "current": false,
+          "tasks": [
+            {
+              "number": "10.1",
+              "name": "重放正反例和留出样本",
+              "status": "待做",
+              "criteria": "新规则能通过正例并挡住坏例。",
+              "current": false,
+              "children": []
+            },
+            {
+              "number": "10.2",
+              "name": "确认规则版本并带回实作",
+              "status": "待做",
+              "criteria": "生效版本与工程回归结果一致。",
+              "current": false,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "RK3588 最小系统核心板",
+  "date": "2026-12-14",
+  "question": "暂无问题，当前无需操作。"
+}

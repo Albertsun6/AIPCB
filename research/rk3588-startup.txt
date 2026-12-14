@@ -1,0 +1,26 @@
+PASS 4 pinned inputs
+PASS ROCK 5B 1.423 32 balls and 8 rail labels
+PASS reject swap SARADC_IN0_BOOT SARADC_IN1
+PASS reject swap UART2_TX_M0 UART2_RX_M0
+PASS reject swap TYPEC0_USB20_OTG_DP TYPEC0_USB20_OTG_DM
+PASS reject swap EMMC_CMD EMMC_CLKOUT
+PASS reject PMUIO2 misidentified as 1V8
+PASS ROCK 5B 1.45 32 balls and 8 rail labels
+PASS reject swap SARADC_IN0_BOOT SARADC_IN1
+PASS reject swap UART2_TX_M0 UART2_RX_M0
+PASS reject swap TYPEC0_USB20_OTG_DP TYPEC0_USB20_OTG_DM
+PASS reject swap EMMC_CMD EMMC_CLKOUT
+PASS reject PMUIO2 misidentified as 1V8
+PASS 14 Rockchip kernel mux fields
+PASS UART2 M0 U-Boot TX/RX
+LEVEL3 ideal V 0.60795 not an approved voltage band
+100 nominal cycles us 25/6 at 24 MHz
+PASS (0, 1000, 100) TWO_LIMITS_ONLY
+PASS (100, 1099, 2000) REJECT
+PASS (0, 2000, 96) REJECT
+PASS (0, 1500, None) UNKNOWN
+PASS (None, 1500, 120) UNKNOWN
+PASS synthetic review: reset limits met + selection UNKNOWN at release
+PASS synthetic known window rejects transition
+PASS cold reset boundary does not establish selection
+PASS known fault despite missing cycles

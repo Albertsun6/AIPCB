@@ -1,0 +1,1485 @@
+{
+  "bom": [
+    {
+      "description": "",
+      "lcsc": "C6969504",
+      "manufacturer": "Keystone",
+      "mpn": "1058",
+      "quantity": 1,
+      "refs": [
+        "BT1"
+      ]
+    },
+    {
+      "description": "",
+      "lcsc": "C6926004",
+      "manufacturer": "Kingbright",
+      "mpn": "WP7113ID",
+      "quantity": 1,
+      "refs": [
+        "D1"
+      ]
+    },
+    {
+      "description": "",
+      "lcsc": "C6300650",
+      "manufacturer": "YAGEO",
+      "mpn": "MFR-25FBF52-100R",
+      "quantity": 1,
+      "refs": [
+        "R1"
+      ]
+    },
+    {
+      "description": "",
+      "lcsc": "C93157",
+      "manufacturer": "Omron Electronics",
+      "mpn": "B3F-1000",
+      "quantity": 1,
+      "refs": [
+        "SW1"
+      ]
+    }
+  ],
+  "build": "default",
+  "checks": [
+    {
+      "against": "JLCPCB process `fabrication`",
+      "key": "manufacturing:fabrication",
+      "label": "Manufacturing rules",
+      "ok": true,
+      "result": "Passed"
+    },
+    {
+      "against": "the design's layout rules",
+      "key": "design",
+      "label": "Design rules",
+      "ok": true,
+      "result": "Passed"
+    },
+    {
+      "against": "the board's physical rules",
+      "key": "physics",
+      "label": "Physics rules",
+      "ok": true,
+      "result": "Passed"
+    },
+    {
+      "against": "the layout rules themselves",
+      "key": "validator",
+      "label": "Rule validation",
+      "ok": true,
+      "result": "Passed"
+    },
+    {
+      "against": "BOM",
+      "key": "placements",
+      "label": "Placements",
+      "ok": true,
+      "result": "4 placed, all in the BOM"
+    }
+  ],
+  "commit": "ce857730e1f7106d0e0e230d1807ffb5835ae971",
+  "fabrication_notes": {
+    "board": {
+      "bottom_mask_color": {
+        "basis": "resolved",
+        "value": "GREEN"
+      },
+      "bottom_silk_color": {
+        "basis": "to_confirm",
+        "value": null
+      },
+      "calculated_thickness_mm": {
+        "basis": "calculated",
+        "value": 1.58
+      },
+      "copper_layers": {
+        "basis": "resolved",
+        "value": 2
+      },
+      "finish": {
+        "basis": "resolved",
+        "value": "LEAD_FREE_HASL"
+      },
+      "h_mm": {
+        "basis": "resolved",
+        "value": 32
+      },
+      "ordered_nominal_thickness_mm": {
+        "basis": "resolved",
+        "value": 1.6
+      },
+      "top_mask_color": {
+        "basis": "resolved",
+        "value": "GREEN"
+      },
+      "top_silk_color": {
+        "basis": "to_confirm",
+        "value": null
+      },
+      "w_mm": {
+        "basis": "resolved",
+        "value": 50
+      }
+    },
+    "build": "default",
+    "buildability_reason": null,
+    "cam_files": [
+      {
+        "archive": {
+          "basis": "resolved",
+          "value": "default.gerber.zip"
+        },
+        "format": "Gerber / Excellon",
+        "members": [
+          "default-front_conductor.gbr",
+          "default-back_conductor.gbr",
+          "default-front_paste.gbr",
+          "default-back_paste.gbr",
+          "default-front_silkscreen.gbr",
+          "default-back_silkscreen.gbr",
+          "default-front_mask.gbr",
+          "default-back_mask.gbr",
+          "default-front_fabrication.gbr",
+          "default-front_courtyard.gbr",
+          "default-edge_cuts.gbr",
+          "default-user_comments.gbr",
+          "default-user_drawings.gbr",
+          "default-PTH.drl",
+          "default-NPTH.drl"
+        ],
+        "scope": "single_board"
+      },
+      {
+        "archive": {
+          "basis": "resolved",
+          "value": "default.odbpp.zip"
+        },
+        "format": "ODB++",
+        "members": [
+          "default/matrix/matrix",
+          "default/steps/pcb/profile"
+        ],
+        "scope": "single_board"
+      }
+    ],
+    "cannot_build": null,
+    "drill_reconciliation": null,
+    "drill_scope": "Gerber / Excellon · Single board",
+    "drills": [
+      {
+        "authored_width_mm": 0.799998,
+        "basis": "resolved",
+        "count": 2,
+        "excellon_tool_mm": 0.8,
+        "from_layer": 1,
+        "origin": "pad",
+        "plating": "plated",
+        "slot_length_mm": null,
+        "span": "through",
+        "to_layer": 2
+      },
+      {
+        "authored_width_mm": 0.999998,
+        "basis": "resolved",
+        "count": 2,
+        "excellon_tool_mm": 1,
+        "from_layer": 1,
+        "origin": "pad",
+        "plating": "plated",
+        "slot_length_mm": null,
+        "span": "through",
+        "to_layer": 2
+      },
+      {
+        "authored_width_mm": 1.100024,
+        "basis": "resolved",
+        "count": 4,
+        "excellon_tool_mm": 1.1,
+        "from_layer": 1,
+        "origin": "pad",
+        "plating": "plated",
+        "slot_length_mm": null,
+        "span": "through",
+        "to_layer": 2
+      }
+    ],
+    "layout_rules": {
+      "basis": "resolved",
+      "value": {
+        "kinds": [],
+        "violations": 0
+      }
+    },
+    "odbpp_drills": {},
+    "open_items": {
+      "finished_hole_tolerances": {
+        "basis": "to_confirm",
+        "value": null
+      },
+      "finished_thickness_tolerance": {
+        "basis": "to_confirm",
+        "value": null
+      },
+      "impedance_targets": {
+        "basis": "to_confirm",
+        "value": null
+      },
+      "ipc_class_acceptance": {
+        "basis": "to_confirm",
+        "value": null
+      },
+      "laminate_grade": {
+        "basis": "to_confirm",
+        "value": null
+      }
+    },
+    "order_status": "review_open_items",
+    "panel": {
+      "delivery": {
+        "basis": "resolved",
+        "value": "single_board"
+      }
+    },
+    "panel_order": {},
+    "process": {
+      "basis": "resolved",
+      "value": "FR4 Process"
+    },
+    "process_buildable": {
+      "basis": "resolved",
+      "value": true
+    },
+    "process_path": {
+      "basis": "resolved",
+      "value": "fabrication"
+    },
+    "profile": {
+      "basis": "resolved",
+      "value": {
+        "height_mm": 32,
+        "rings": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0.000393374,
+              0.971953744
+            ],
+            [
+              0.001573185,
+              0.943929553
+            ],
+            [
+              0.003538506,
+              0.915949475
+            ],
+            [
+              0.00628779,
+              0.888035524
+            ],
+            [
+              0.009818875,
+              0.86020966
+            ],
+            [
+              0.014128981,
+              0.832493777
+            ],
+            [
+              0.01921472,
+              0.804909678
+            ],
+            [
+              0.025072088,
+              0.777479066
+            ],
+            [
+              0.031696478,
+              0.750223522
+            ],
+            [
+              0.039082678,
+              0.723164489
+            ],
+            [
+              0.047224877,
+              0.696323255
+            ],
+            [
+              0.05611667,
+              0.669720938
+            ],
+            [
+              0.06575106,
+              0.643378467
+            ],
+            [
+              0.076120467,
+              0.617316568
+            ],
+            [
+              0.087216735,
+              0.591555743
+            ],
+            [
+              0.099031132,
+              0.566116261
+            ],
+            [
+              0.111554364,
+              0.541018136
+            ],
+            [
+              0.124776578,
+              0.516281113
+            ],
+            [
+              0.138687372,
+              0.491924655
+            ],
+            [
+              0.153275801,
+              0.467967923
+            ],
+            [
+              0.168530388,
+              0.444429767
+            ],
+            [
+              0.184439131,
+              0.421328704
+            ],
+            [
+              0.200989515,
+              0.398682909
+            ],
+            [
+              0.218168518,
+              0.376510198
+            ],
+            [
+              0.235962624,
+              0.354828016
+            ],
+            [
+              0.254357835,
+              0.333653422
+            ],
+            [
+              0.273339678,
+              0.313003074
+            ],
+            [
+              0.292893219,
+              0.292893219
+            ],
+            [
+              0.313003074,
+              0.273339678
+            ],
+            [
+              0.333653422,
+              0.254357835
+            ],
+            [
+              0.354828016,
+              0.235962624
+            ],
+            [
+              0.376510198,
+              0.218168518
+            ],
+            [
+              0.398682909,
+              0.200989515
+            ],
+            [
+              0.421328704,
+              0.184439131
+            ],
+            [
+              0.444429767,
+              0.168530388
+            ],
+            [
+              0.467967923,
+              0.153275801
+            ],
+            [
+              0.491924655,
+              0.138687372
+            ],
+            [
+              0.516281113,
+              0.124776578
+            ],
+            [
+              0.541018136,
+              0.111554364
+            ],
+            [
+              0.566116261,
+              0.099031132
+            ],
+            [
+              0.591555743,
+              0.087216735
+            ],
+            [
+              0.617316568,
+              0.076120467
+            ],
+            [
+              0.643378467,
+              0.06575106
+            ],
+            [
+              0.669720938,
+              0.05611667
+            ],
+            [
+              0.696323255,
+              0.047224877
+            ],
+            [
+              0.723164489,
+              0.039082678
+            ],
+            [
+              0.750223522,
+              0.031696478
+            ],
+            [
+              0.777479066,
+              0.025072088
+            ],
+            [
+              0.804909678,
+              0.01921472
+            ],
+            [
+              0.832493777,
+              0.014128981
+            ],
+            [
+              0.86020966,
+              0.009818875
+            ],
+            [
+              0.888035524,
+              0.00628779
+            ],
+            [
+              0.915949475,
+              0.003538506
+            ],
+            [
+              0.943929553,
+              0.001573185
+            ],
+            [
+              0.971953744,
+              0.000393374
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              49,
+              0
+            ],
+            [
+              49.028046256,
+              0.000393374
+            ],
+            [
+              49.056070447,
+              0.001573185
+            ],
+            [
+              49.084050525,
+              0.003538506
+            ],
+            [
+              49.111964476,
+              0.00628779
+            ],
+            [
+              49.13979034,
+              0.009818875
+            ],
+            [
+              49.167506223,
+              0.014128981
+            ],
+            [
+              49.195090322,
+              0.01921472
+            ],
+            [
+              49.222520934,
+              0.025072088
+            ],
+            [
+              49.249776478,
+              0.031696478
+            ],
+            [
+              49.276835511,
+              0.039082678
+            ],
+            [
+              49.303676745,
+              0.047224877
+            ],
+            [
+              49.330279062,
+              0.05611667
+            ],
+            [
+              49.356621533,
+              0.06575106
+            ],
+            [
+              49.382683432,
+              0.076120467
+            ],
+            [
+              49.408444257,
+              0.087216735
+            ],
+            [
+              49.433883739,
+              0.099031132
+            ],
+            [
+              49.458981864,
+              0.111554364
+            ],
+            [
+              49.483718887,
+              0.124776578
+            ],
+            [
+              49.508075345,
+              0.138687372
+            ],
+            [
+              49.532032077,
+              0.153275801
+            ],
+            [
+              49.555570233,
+              0.168530388
+            ],
+            [
+              49.578671296,
+              0.184439131
+            ],
+            [
+              49.601317091,
+              0.200989515
+            ],
+            [
+              49.623489802,
+              0.218168518
+            ],
+            [
+              49.645171984,
+              0.235962624
+            ],
+            [
+              49.666346578,
+              0.254357835
+            ],
+            [
+              49.686996926,
+              0.273339678
+            ],
+            [
+              49.707106781,
+              0.292893219
+            ],
+            [
+              49.726660322,
+              0.313003074
+            ],
+            [
+              49.745642165,
+              0.333653422
+            ],
+            [
+              49.764037376,
+              0.354828016
+            ],
+            [
+              49.781831482,
+              0.376510198
+            ],
+            [
+              49.799010485,
+              0.398682909
+            ],
+            [
+              49.815560869,
+              0.421328704
+            ],
+            [
+              49.831469612,
+              0.444429767
+            ],
+            [
+              49.846724199,
+              0.467967923
+            ],
+            [
+              49.861312628,
+              0.491924655
+            ],
+            [
+              49.875223422,
+              0.516281113
+            ],
+            [
+              49.888445636,
+              0.541018136
+            ],
+            [
+              49.900968868,
+              0.566116261
+            ],
+            [
+              49.912783265,
+              0.591555743
+            ],
+            [
+              49.923879533,
+              0.617316568
+            ],
+            [
+              49.93424894,
+              0.643378467
+            ],
+            [
+              49.94388333,
+              0.669720938
+            ],
+            [
+              49.952775123,
+              0.696323255
+            ],
+            [
+              49.960917322,
+              0.723164489
+            ],
+            [
+              49.968303522,
+              0.750223522
+            ],
+            [
+              49.974927912,
+              0.777479066
+            ],
+            [
+              49.98078528,
+              0.804909678
+            ],
+            [
+              49.985871019,
+              0.832493777
+            ],
+            [
+              49.990181125,
+              0.86020966
+            ],
+            [
+              49.99371221,
+              0.888035524
+            ],
+            [
+              49.996461494,
+              0.915949475
+            ],
+            [
+              49.998426815,
+              0.943929553
+            ],
+            [
+              49.999606626,
+              0.971953744
+            ],
+            [
+              50,
+              1
+            ],
+            [
+              50,
+              31
+            ],
+            [
+              49.999606626,
+              31.028046256
+            ],
+            [
+              49.998426815,
+              31.056070447
+            ],
+            [
+              49.996461494,
+              31.084050525
+            ],
+            [
+              49.99371221,
+              31.111964476
+            ],
+            [
+              49.990181125,
+              31.13979034
+            ],
+            [
+              49.985871019,
+              31.167506223
+            ],
+            [
+              49.98078528,
+              31.195090322
+            ],
+            [
+              49.974927912,
+              31.222520934
+            ],
+            [
+              49.968303522,
+              31.249776478
+            ],
+            [
+              49.960917322,
+              31.276835511
+            ],
+            [
+              49.952775123,
+              31.303676745
+            ],
+            [
+              49.94388333,
+              31.330279062
+            ],
+            [
+              49.93424894,
+              31.356621533
+            ],
+            [
+              49.923879533,
+              31.382683432
+            ],
+            [
+              49.912783265,
+              31.408444257
+            ],
+            [
+              49.900968868,
+              31.433883739
+            ],
+            [
+              49.888445636,
+              31.458981864
+            ],
+            [
+              49.875223422,
+              31.483718887
+            ],
+            [
+              49.861312628,
+              31.508075345
+            ],
+            [
+              49.846724199,
+              31.532032077
+            ],
+            [
+              49.831469612,
+              31.555570233
+            ],
+            [
+              49.815560869,
+              31.578671296
+            ],
+            [
+              49.799010485,
+              31.601317091
+            ],
+            [
+              49.781831482,
+              31.623489802
+            ],
+            [
+              49.764037376,
+              31.645171984
+            ],
+            [
+              49.745642165,
+              31.666346578
+            ],
+            [
+              49.726660322,
+              31.686996926
+            ],
+            [
+              49.707106781,
+              31.707106781
+            ],
+            [
+              49.686996926,
+              31.726660322
+            ],
+            [
+              49.666346578,
+              31.745642165
+            ],
+            [
+              49.645171984,
+              31.764037376
+            ],
+            [
+              49.623489802,
+              31.781831482
+            ],
+            [
+              49.601317091,
+              31.799010485
+            ],
+            [
+              49.578671296,
+              31.815560869
+            ],
+            [
+              49.555570233,
+              31.831469612
+            ],
+            [
+              49.532032077,
+              31.846724199
+            ],
+            [
+              49.508075345,
+              31.861312628
+            ],
+            [
+              49.483718887,
+              31.875223422
+            ],
+            [
+              49.458981864,
+              31.888445636
+            ],
+            [
+              49.433883739,
+              31.900968868
+            ],
+            [
+              49.408444257,
+              31.912783265
+            ],
+            [
+              49.382683432,
+              31.923879533
+            ],
+            [
+              49.356621533,
+              31.93424894
+            ],
+            [
+              49.330279062,
+              31.94388333
+            ],
+            [
+              49.303676745,
+              31.952775123
+            ],
+            [
+              49.276835511,
+              31.960917322
+            ],
+            [
+              49.249776478,
+              31.968303522
+            ],
+            [
+              49.222520934,
+              31.974927912
+            ],
+            [
+              49.195090322,
+              31.98078528
+            ],
+            [
+              49.167506223,
+              31.985871019
+            ],
+            [
+              49.13979034,
+              31.990181125
+            ],
+            [
+              49.111964476,
+              31.99371221
+            ],
+            [
+              49.084050525,
+              31.996461494
+            ],
+            [
+              49.056070447,
+              31.998426815
+            ],
+            [
+              49.028046256,
+              31.999606626
+            ],
+            [
+              49,
+              32
+            ],
+            [
+              1,
+              32
+            ],
+            [
+              0.971953744,
+              31.999606626
+            ],
+            [
+              0.943929553,
+              31.998426815
+            ],
+            [
+              0.915949475,
+              31.996461494
+            ],
+            [
+              0.888035524,
+              31.99371221
+            ],
+            [
+              0.86020966,
+              31.990181125
+            ],
+            [
+              0.832493777,
+              31.985871019
+            ],
+            [
+              0.804909678,
+              31.98078528
+            ],
+            [
+              0.777479066,
+              31.974927912
+            ],
+            [
+              0.750223522,
+              31.968303522
+            ],
+            [
+              0.723164489,
+              31.960917322
+            ],
+            [
+              0.696323255,
+              31.952775123
+            ],
+            [
+              0.669720938,
+              31.94388333
+            ],
+            [
+              0.643378467,
+              31.93424894
+            ],
+            [
+              0.617316568,
+              31.923879533
+            ],
+            [
+              0.591555743,
+              31.912783265
+            ],
+            [
+              0.566116261,
+              31.900968868
+            ],
+            [
+              0.541018136,
+              31.888445636
+            ],
+            [
+              0.516281113,
+              31.875223422
+            ],
+            [
+              0.491924655,
+              31.861312628
+            ],
+            [
+              0.467967923,
+              31.846724199
+            ],
+            [
+              0.444429767,
+              31.831469612
+            ],
+            [
+              0.421328704,
+              31.815560869
+            ],
+            [
+              0.398682909,
+              31.799010485
+            ],
+            [
+              0.376510198,
+              31.781831482
+            ],
+            [
+              0.354828016,
+              31.764037376
+            ],
+            [
+              0.333653422,
+              31.745642165
+            ],
+            [
+              0.313003074,
+              31.726660322
+            ],
+            [
+              0.292893219,
+              31.707106781
+            ],
+            [
+              0.273339678,
+              31.686996926
+            ],
+            [
+              0.254357835,
+              31.666346578
+            ],
+            [
+              0.235962624,
+              31.645171984
+            ],
+            [
+              0.218168518,
+              31.623489802
+            ],
+            [
+              0.200989515,
+              31.601317091
+            ],
+            [
+              0.184439131,
+              31.578671296
+            ],
+            [
+              0.168530388,
+              31.555570233
+            ],
+            [
+              0.153275801,
+              31.532032077
+            ],
+            [
+              0.138687372,
+              31.508075345
+            ],
+            [
+              0.124776578,
+              31.483718887
+            ],
+            [
+              0.111554364,
+              31.458981864
+            ],
+            [
+              0.099031132,
+              31.433883739
+            ],
+            [
+              0.087216735,
+              31.408444257
+            ],
+            [
+              0.076120467,
+              31.382683432
+            ],
+            [
+              0.06575106,
+              31.356621533
+            ],
+            [
+              0.05611667,
+              31.330279062
+            ],
+            [
+              0.047224877,
+              31.303676745
+            ],
+            [
+              0.039082678,
+              31.276835511
+            ],
+            [
+              0.031696478,
+              31.249776478
+            ],
+            [
+              0.025072088,
+              31.222520934
+            ],
+            [
+              0.01921472,
+              31.195090322
+            ],
+            [
+              0.014128981,
+              31.167506223
+            ],
+            [
+              0.009818875,
+              31.13979034
+            ],
+            [
+              0.00628779,
+              31.111964476
+            ],
+            [
+              0.003538506,
+              31.084050525
+            ],
+            [
+              0.001573185,
+              31.056070447
+            ],
+            [
+              0.000393374,
+              31.028046256
+            ],
+            [
+              0,
+              31
+            ]
+          ]
+        ],
+        "width_mm": 50
+      }
+    },
+    "profile_diagnostics": [],
+    "requirements": {},
+    "stackup": {
+      "layers": [
+        {
+          "color": {
+            "basis": "to_confirm",
+            "value": null
+          },
+          "kind": {
+            "basis": "resolved",
+            "value": "silk_screen"
+          },
+          "label": "Top silk screen",
+          "material": {
+            "basis": "to_confirm",
+            "value": null
+          },
+          "name": "front_silkscreen",
+          "thickness_mm": {
+            "basis": "resolved",
+            "value": 0.01
+          }
+        },
+        {
+          "color": {
+            "basis": "resolved",
+            "value": "GREEN"
+          },
+          "kind": {
+            "basis": "resolved",
+            "value": "solder_mask"
+          },
+          "label": "Top solder mask",
+          "material": {
+            "basis": "resolved",
+            "value": "Liquid Photoimageable"
+          },
+          "name": "front_mask",
+          "thickness_mm": {
+            "basis": "resolved",
+            "value": 0.02
+          }
+        },
+        {
+          "conductor_kind": {
+            "basis": "resolved",
+            "value": "signal"
+          },
+          "kind": {
+            "basis": "resolved",
+            "value": "copper"
+          },
+          "label": "Top copper",
+          "material": {
+            "basis": "resolved",
+            "value": "copper"
+          },
+          "name": "front_conductor",
+          "plating_mm": {
+            "basis": "to_confirm",
+            "value": null
+          },
+          "thickness_mm": {
+            "basis": "resolved",
+            "value": 0.035
+          }
+        },
+        {
+          "er": {
+            "basis": "resolved",
+            "value": 4.5
+          },
+          "kind": {
+            "basis": "resolved",
+            "value": "core"
+          },
+          "label": "Core",
+          "material": {
+            "basis": "resolved",
+            "value": "fr4"
+          },
+          "name": "dielectric_1",
+          "thickness_mm": {
+            "basis": "resolved",
+            "value": 1.51
+          }
+        },
+        {
+          "conductor_kind": {
+            "basis": "resolved",
+            "value": "signal"
+          },
+          "kind": {
+            "basis": "resolved",
+            "value": "copper"
+          },
+          "label": "Bottom copper",
+          "material": {
+            "basis": "resolved",
+            "value": "copper"
+          },
+          "name": "back_conductor",
+          "plating_mm": {
+            "basis": "to_confirm",
+            "value": null
+          },
+          "thickness_mm": {
+            "basis": "resolved",
+            "value": 0.035
+          }
+        },
+        {
+          "color": {
+            "basis": "resolved",
+            "value": "GREEN"
+          },
+          "kind": {
+            "basis": "resolved",
+            "value": "solder_mask"
+          },
+          "label": "Bottom solder mask",
+          "material": {
+            "basis": "resolved",
+            "value": "Liquid Photoimageable"
+          },
+          "name": "back_mask",
+          "thickness_mm": {
+            "basis": "resolved",
+            "value": 0.02
+          }
+        },
+        {
+          "color": {
+            "basis": "to_confirm",
+            "value": null
+          },
+          "kind": {
+            "basis": "resolved",
+            "value": "silk_screen"
+          },
+          "label": "Bottom silk screen",
+          "material": {
+            "basis": "to_confirm",
+            "value": null
+          },
+          "name": "back_silkscreen",
+          "thickness_mm": {
+            "basis": "resolved",
+            "value": 0.01
+          }
+        }
+      ],
+      "name": {
+        "basis": "resolved",
+        "value": "JLC02161H Core"
+      }
+    },
+    "units": "mm",
+    "unsupported_drills": [],
+    "vendor": {
+      "basis": "resolved",
+      "value": "JLCPCB"
+    }
+  },
+  "process": {
+    "options": [
+      {
+        "location": {
+          "line": 44,
+          "path": "src/main.ato"
+        },
+        "name": "orders_solder_mask.color",
+        "source": "code",
+        "value": "GREEN"
+      },
+      {
+        "location": {
+          "line": 45,
+          "path": "src/main.ato"
+        },
+        "name": "orders_surface_finish.finish",
+        "source": "code",
+        "value": "LEAD_FREE_HASL"
+      },
+      {
+        "location": {
+          "line": 47,
+          "path": "src/main.ato"
+        },
+        "name": "orders_vias.covering",
+        "source": "code",
+        "value": "TENTED"
+      },
+      {
+        "location": {
+          "line": 46,
+          "path": "src/main.ato"
+        },
+        "name": "orders_vias.min_drill",
+        "source": "code",
+        "value": "300µm"
+      }
+    ],
+    "process": "FR4 Process",
+    "vendor": "JLCPCB"
+  },
+  "process_coverage": "default.processes.json",
+  "sources": {
+    ".gitattributes": "6af987d1a26c179ba773f20b59ea75caf2ebea2c0f3f7807d59f29f74a7f7b6a",
+    ".gitignore": "cd11cb445016a0e5efedf6ae4985e93695092f871753d1977c74848d187519c1",
+    "README.md": "5497d15de3b4e68c8a1a426ba2d29ea7bd1c805ddd70825eff52daae6c2ba2f5",
+    "ato.yaml": "1ace7cb3b76ba6c657be07108ed70a4f9c5c902082581ceef0359d8f58de79ad",
+    "layouts/default/default.pcb.hl/altium_decorators.ato.json": "c45091d71b9aab299c3a8978b90bd9347bb2167a4c0a28b5df9352ed0f645e89",
+    "layouts/default/default.pcb.hl/assets/3d_models/Footprint_06b5cd08f3384a54acbf965c7106184b/Footprint_06b5cd08f3384a54acbf965c7106184b.3dmodel.glb": "a6ec909031d5503fa11597c9fc926b43c04b182d061843a15a5687639c0047a3",
+    "layouts/default/default.pcb.hl/assets/3d_models/Footprint_06b5cd08f3384a54acbf965c7106184b/Footprint_06b5cd08f3384a54acbf965c7106184b.3dmodel.step": "8d5676fef6bc5bf930f5703788b95ebbbd2d059899179b3345c1f6a7e51ef68a",
+    "layouts/default/default.pcb.hl/assets/3d_models/Footprint_5f84094b803045e8831e75a2458efb36/Footprint_5f84094b803045e8831e75a2458efb36.3dmodel.glb": "4162bc8af1a06f6b5327f91097cd6db938dd1121dcc29cd89ef5da449272cd52",
+    "layouts/default/default.pcb.hl/assets/3d_models/Footprint_5f84094b803045e8831e75a2458efb36/Footprint_5f84094b803045e8831e75a2458efb36.3dmodel.step": "bb958232ccd426632dab38f1b87811bf14e2c4cddbe43f4ec83e68428a62a56f",
+    "layouts/default/default.pcb.hl/assets/3d_models/Footprint_b4ad56f674f94f1491e30a896ba3c021/Footprint_b4ad56f674f94f1491e30a896ba3c021.3dmodel.glb": "68ef14f97b18dedc54fd231ded4c6d34b2c89bc417c901a1d5fc314f7d3d79af",
+    "layouts/default/default.pcb.hl/assets/3d_models/Footprint_b4ad56f674f94f1491e30a896ba3c021/Footprint_b4ad56f674f94f1491e30a896ba3c021.3dmodel.step": "0701f486304ecefdb6c7126a71a3e1fc0be8de06161b94446b6fd1c399c185ed",
+    "layouts/default/default.pcb.hl/assets/3d_models/R_Axial_P7.62/R_Axial_P7.62.3dmodel.glb": "9538d7aafe9b788337eed249f98faf151f6b7cdcac6badc5a96d77dc0a0eb3ab",
+    "layouts/default/default.pcb.hl/assets/3d_models/R_Axial_P7.62/R_Axial_P7.62.3dmodel.step": "7fd139fa997a4d47b37390336baca395a8792cb857ecf56fd376400789686771",
+    "layouts/default/default.pcb.hl/atopile_decorators.ato.json": "23d91a037a95d504063463e7d43a729db720c7f6a8ec040ff086322d3261e965",
+    "layouts/default/default.pcb.hl/cadence_decorators.ato.json": "86b7a5f9607cbea5c3527a32d019f2e00d0bd30947391d86528fe045ed41b4d3",
+    "layouts/default/default.pcb.hl/easyeda_decorators.ato.json": "7e41b3074e92be55f3b6d3c7d1b6e5ac606989fdd9ab64d72f6024f6d634f51b",
+    "layouts/default/default.pcb.hl/electrical.ato.json": "7ab968a79b3254a63ac666f4d4ab458f7c1c7f7c3059c88b8238efdf1c65db1d",
+    "layouts/default/default.pcb.hl/kicad_decorators.ato.json": "a183c0c6eed39b91536cdd22cdcc0ef6800bbe0ebed1f9515babcabaf5484d29",
+    "layouts/default/default.pcb.hl/layout_rules.ato.json": "4891c772f02bed483af9ceffa332e8f9332f4c29b3926fe853bafb6ada2ec298",
+    "layouts/default/default.pcb.hl/manufacturing.ato.json": "5fcaa0892850f96f8fde867ef69004ed702e50e57c34d7fcf4b1c458f32696a6",
+    "layouts/default/default.pcb.hl/project.ato.json": "02680ee8172ac041d0a351170c6ea97a10cf75d61e96dee0ff0b023f8ea10e9e",
+    "layouts/default/default.pcb.hl/shape.ato.json": "fe0776b3e2c8ee133f8ae96398e255dd48a570142e87be8224b18e9dde5f475b",
+    "parts/R_Axial_P7.62_MFR25/YAGEO_MFR_25FBF52_100R.ato": "1e8a2cbca76f184b941dcd538f1dd99bb9a0b8f2464501409d01e5e90037715c",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.ato": "242f1340ba02ed529c25bcb5b3c639cf271d7c94536b6db468b3d32798c652c2",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/altium_decorators.ato.json": "166100889671412f101ea671c83e185624ca64bb03b7912913e9f0f8f2307f89",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/atopile_decorators.ato.json": "1310782d5ad05a17471d469f7a6cbea3e939ad5c9532a65ae174c62d41cf3f47",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/cadence_decorators.ato.json": "ab7a515aa06d7e4c35d23d6b06bbac68a2c81f07e7abdb1d603f2836c0e74614",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/easyeda_decorators.ato.json": "3a3a5dfc1561670e8fa8df50adf57a8d43714559e29d1bd66f264bde142e0e85",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/electrical.ato.json": "9756016b1782fd3fe51ed41dd055d96af76cc89ef8eca71c1588fb504de0aee3",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/kicad_decorators.ato.json": "1030a0be399d31e7021152c17bd06baa787b789fde82c38aebbb8be1380ef5ae",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/layout_rules.ato.json": "baa850d1dadc34878285c30cf7982597e64f330584c0b7b9d5b5cea163101609",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/manufacturing.ato.json": "5b7598041d562d4b24acef120758dca09aeb1c934f237238999fd48e1ade6e54",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/project.ato.json": "df44f7e0b4bc1d1682f64531c99936210d365a1c11eab0be8cbcfb8f00fb3617",
+    "parts/R_Axial_P7.62_MFR25/footprint/Footprint_2915f1f0a54941d7b912decfe617b47f.pcb.hl/shape.ato.json": "83bf5023fc63f3fa3aace32514d0e9277aea20f911b33326d16e6f248ab6f50a",
+    "parts/R_Axial_P7.62_MFR25/footprint/R_Axial_P7.62.3dmodel.glb": "9538d7aafe9b788337eed249f98faf151f6b7cdcac6badc5a96d77dc0a0eb3ab",
+    "parts/R_Axial_P7.62_MFR25/footprint/R_Axial_P7.62.3dmodel.step": "7fd139fa997a4d47b37390336baca395a8792cb857ecf56fd376400789686771",
+    "parts/R_Axial_P7.62_MFR25/part/YAGEO_MFR_25FBF52_100R.sch.hl/electrical.ato.json": "a25a515387b2416304d1cbd760f1fab9ec6ace39fbbdc6604aecd0c645257388",
+    "parts/R_Axial_P7.62_MFR25/part/YAGEO_MFR_25FBF52_100R.sch.hl/project.ato.json": "95d292265881b9609bcf2e629c111c29ae45f85d9301dac56987cb8e5a2d4e31",
+    "parts/R_Axial_P7.62_MFR25/part/YAGEO_MFR_25FBF52_100R.sch.hl/shape.ato.json": "94c86137122efa37cf5abae10446bf78110f98ea6a0c3e3c0d1e2b04ea77d982",
+    "parts/R_Axial_P7.62_MFR25/sources/make_model.py": "91fd06d15fa6c535e03e20462442e3f9a433fba3bef6417c742000bc0da4f519",
+    "parts/R_Axial_P7.62_MFR25/sources/r_axial_p7.62_raw.step": "7fd139fa997a4d47b37390336baca395a8792cb857ecf56fd376400789686771",
+    "parts/R_Axial_P7.62_MFR25/symbol.ato": "0452a776688cb6f2a9ccb8d006917db0a0c60401943e0fd330cb6de894277a7d",
+    "repo.ato.yaml": "641fdd770884850bc6f18bfe2579002a48b0869674bf8a7ca48059a34971f820",
+    "scripts/silkscreen.py": "ebabeb4781a356825a91cde00707c3552caf6c0bf92e67740a9370202de5b90a",
+    "src/main.ato": "4b8d0cbcaf528e67142e434ea4746907716d8e225e7909913d8b1cd7295ac334"
+  },
+  "stackup": {
+    "layers": [
+      {
+        "kind": "silk_screen",
+        "name": "Top silk screen",
+        "thickness_mm": 0.01
+      },
+      {
+        "color": "Green",
+        "kind": "solder_mask",
+        "material": "Liquid Photoimageable",
+        "name": "Top solder mask",
+        "thickness_mm": 0.02
+      },
+      {
+        "kind": "copper",
+        "material": "copper",
+        "name": "Top copper",
+        "thickness_mm": 0.035
+      },
+      {
+        "er": 4.5,
+        "kind": "core",
+        "material": "fr4",
+        "name": "Core",
+        "thickness_mm": 1.51
+      },
+      {
+        "kind": "copper",
+        "material": "copper",
+        "name": "Bottom copper",
+        "thickness_mm": 0.035
+      },
+      {
+        "color": "Green",
+        "kind": "solder_mask",
+        "material": "Liquid Photoimageable",
+        "name": "Bottom solder mask",
+        "thickness_mm": 0.02
+      },
+      {
+        "kind": "silk_screen",
+        "name": "Bottom silk screen",
+        "thickness_mm": 0.01
+      }
+    ],
+    "name": "JLC02161H Core"
+  },
+  "version": 1
+}

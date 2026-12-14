@@ -1,0 +1,5 @@
+功能,核心板端,测试底板端,A1边界,独立冷启,进入下载,串口调试,核心失电,外设失电,待机带请求,未定约束
+调试发送,BR_RX,BRIDGE_RX,J8,Z/Z,Z/Z,O/I,Z/I,Z/Z,Z/I,内部 TX 可继续工作但使能撤销时桥侧必须停止驱动
+调试接收,BR_TX,BRIDGE_TX,J1,Z/Z,Z/Z,I/O,I/Z,Z/Z,I/O,待机带请求按桥仍在驱动考察且 U1.4 必须隔断并核 R29 空闲态
+调试侧电源,VIO_BR,BRIDGE_VIO,J7,Z/Z,Z/Z,I/O,I/O,Z/Z,I/O,底板独立提供桥域电源且不能与 VIO_CORE 或 VBUS 直并
+调试请求,DBG_REQ,BRIDGE_REQ,LOCAL_GATE>J6,Z/Z,Z/Z,I/O,Z/Z,Z/Z,I/O,底板请求经本地许可后才产生 DBG_EN 且请求入口自身须失电耐受

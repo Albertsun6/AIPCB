@@ -1,0 +1,5 @@
+﻿Designator,Footprint,Quantity,Manufacturer,Partnumber,LCSC Part #,Comment
+BT1,-,1,Keystone,1058,C6969504,
+D1,"Plugin,D=5mm",1,Kingbright,WP7113ID,C6926004,
+R1,"Plugin,D2.4xL6.3mm",1,YAGEO,MFR-25FBF52-100R,C6300650,
+SW1,"Plugin-4P,6x6mm",1,Omron Electronics,B3F-1000,C93157,

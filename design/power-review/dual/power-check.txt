@@ -1,0 +1,40 @@
+Master and slave P6 use VCCA in driver, both vcc5v0_sys in DTS. Not a board voltage.
+42 channels: exact sequence 37, master P6 alias -> 4, S-P1/S-P5/S-N4 default OFF, S-P6 unknown.
+EVB1 mem ON additions vs base OFF ['M-B3', 'S-B4', 'S-B7'] effective DTB unknown
+DTS SARADC vref vs schematic AVCC: vcc_1v8_s0
+Six memory supply labels ['vdd_cpu_big0_mem_s0', 'vdd_cpu_big1_mem_s0', 'vdd_cpu_lit_mem_s0', 'vdd_gpu_mem_s0', 'vdd_npu_mem_s0', 'vdd_vdenc_mem_s0']
+122 balls, 44 domains, 29 direct outputs. OSC N27 -> S-P3 separate. No full power signoff.
+DDR DCDC9 feedback/limits and target OTP unknown. M-P1 300 vs 500 mA, M-P3 500 vs 300 mA in figs 61 vs 60.
+M-N3 HDMI figure 750 vs software 837.5 mV. Not allocated here.
+initial partial topology -> SUBSET_ONLY
+REJECT 122 single deletions + 122 same-count substitutions
+wrong candidate N8 to S-B9 -> ENDPOINT
+wrong candidate AA12 to M-B1 -> ENDPOINT
+wrong candidate R27 to S-B7 -> ENDPOINT
+wrong candidate AD3 to M-N1 -> ENDPOINT
+wrong candidate V26 to M-P6 -> ENDPOINT
+wrong candidate AH18 to S-B7 -> ENDPOINT
+early reset -> ORDER
+invalid event -> UNKNOWN
+early USB 3V3 -> ORDER
+CKE late -> ORDER
+absent master P6 -> UNKNOWN
+cross-chip parent late -> ORDER
+suspend loses M-B9 -> RETENTION
+suspend loses M-P6 -> RETENTION
+suspend loses M-P2 -> RETENTION
+suspend loses M-B10 -> LOST_PARENT
+suspend loses M-B7 -> LOST_PARENT
+ROM only USB2, missing combo PHY0 -> MISSING
+cold start without oscillator supply -> MISSING
+base sleep not USB wake -> MISSING
+EVB1 added ON alone not USB wake -> MISSING
+cross-chip IO supply removed, external live -> DOMAIN_REVIEW
+same synthetic case with proven isolation -> SUBSET_ONLY
+external unobserved -> UNKNOWN
+invalid reset -> UNKNOWN
+reset first -> ORDER_ONLY
+power falls before reset -> ORDER
+unrecorded reset -> UNKNOWN
+UNKNOWN: same-slot PMU/PLL to LOGIC, LOGIC to OTP, cores to MEM. OSC N27 outside 122.
+UNKNOWN: VCCA edges, ball electrical limits, AM16 sample, actual DDR retention, simultaneous loads and rise/fall times.

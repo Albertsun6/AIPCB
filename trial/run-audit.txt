@@ -1,0 +1,21 @@
+Initial missing: 6 Initial positions mm: {'1058': (-20.952791691, -4.799762487), 'B3F-1000': (0.0, 0.0), 'MFR-25FBF52-100R': (-31.352682591, -14.627760767), 'WP7113ID': (-21.826780082, -16.602762698)}
+routed.zip positions mm: {'1058': (0.0, 6.5), 'B3F-1000': (-17.0, -10.0), 'WP7113ID': (12.0, -10.0), 'MFR-25FBF52-100R': (-3.0, -10.0)}
+4 logical nets match reference by component groups. Pads: [[['BT1', '1'], ['SW1', '1'], ['SW1', '2']], [['BT1', '2'], ['D1', '2']], [['D1', '1'], ['R1', '2']], [['R1', '1'], ['SW1', '3'], ['SW1', '4']]]
+Router log: {'completed': 6, 'remaining': 0, 'requested': 6} {'tracks': 11, 'vias': 0} {'clearance': 0, 'connectivity': 0, 'edge': 0, 'solder_mask': 0}
+fabrication pass violations 0 unresolved 0
+design unresolved violations 0 unresolved 1
+IPC clearance: the design states no voltage between some nets, so the spacing between them is not checked. Nets with no voltage to the rest of the board: LED_A. Bound each net's voltage: carry it on a rail that states its `.voltag
+physics pass violations 0 unresolved 0
+validator pass violations 0 unresolved 0
+Native reports only. No independent full ERC or DRC.
+final.zip positions mm: {'1058': (0.0, 6.5), 'B3F-1000': (-17.0, -10.0), 'WP7113ID': (12.0, -10.0), 'MFR-25FBF52-100R': (-3.0, -10.0)}
+4 logical nets match reference by component groups. Pads: [[['BT1', '1'], ['SW1', '1'], ['SW1', '2']], [['BT1', '2'], ['D1', '2']], [['D1', '1'], ['R1', '2']], [['R1', '1'], ['SW1', '3'], ['SW1', '4']]]
+Router log: {'completed': 6, 'remaining': 0, 'requested': 6} {'tracks': 11, 'vias': 0} {'clearance': 0, 'connectivity': 0, 'edge': 0, 'solder_mask': 0}
+fabrication pass violations 0 unresolved 0
+design pass violations 0 unresolved 0
+physics pass violations 0 unresolved 0
+validator pass violations 0 unresolved 0
+Native reports only. No independent full ERC or DRC.
+CAM {'cam_discrepancy_count': 0, 'drill_files_checked': 2, 'layers_checked': 2, 'missing_pad_copper_count': 0, 'nets_checked': 4, 'open_count': 0, 'pads_checked': 10, 'short_count': 0, 'status': 'pass'}
+Gerbers and drills ['default-front_conductor.gbr', 'default-back_conductor.gbr', 'default-front_paste.gbr', 'default-back_paste.gbr', 'default-front_silkscreen.gbr', 'default-back_silkscreen.gbr', 'default-front_mask.gbr', 'default-back_mask.gbr', 'default-front_fabrication.gbr', 'default-front_courtyard.gbr', 'default-edge_cuts.gbr', 'default-user_comments.gbr', 'default-user_drawings.gbr', 'default-PTH.drl', 'default-NPTH.drl']
+PASS - 4 BOM/CPL refs, placement centres, 10 pads, CAM result and both archive integrity checks

@@ -1,0 +1,9 @@
+TI DCU pads 8 x 0.85 x 0.30 | pitch 0.50 | row centres 3.10 | nominal adjacent gap 0.20
+Exposed probes 9 x 1.10 | min pitch 1.65 | edge gap 0.55 | fixture tolerance unknown
+6 GND vias | min radial ring 0.150 | min width 0.20 | REJECT fictitious via 0.37/0.30
+CORE_TX mm 3.75 signal vias 0
+CORE_RX mm 3.75 signal vias 0
+BR_TX mm 3.75 signal vias 0
+BR_RX mm 3.75 signal vias 0
+A-B 5pF/10k | tpd_max_ns 15 ten_max_ns 44 tdis_max_ns 62 tpd/UI 2.250% | 20pF: UNKNOWN
+B-A 5pF/10k | tpd_max_ns 19 ten_max_ns 70 tdis_max_ns 71 tpd/UI 2.850% | 20pF: UNKNOWN

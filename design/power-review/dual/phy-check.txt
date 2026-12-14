@@ -1,0 +1,6 @@
+KiCad 10.0.8
+ERC 0 | 9 ports | 10 capacitors | 6 nets | 29 endpoints | excluded from BOM and PCB
+REJECT OTP special pin by XML check, native ERC still clean
+REJECT bypass value by XML check, native ERC still clean
+REJECT same voltage wrong source by XML check, native ERC still clean
+RESTORE clean. No coverage of package, supply presence, PI, SI or assembly.

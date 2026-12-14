@@ -1,0 +1,5 @@
+[] UNKNOWN
+['on'] ENABLE
+['off'] DISABLE
+['off', 'on'] ENABLE
+Conditional on properties reaching this kernel parser together. No DTB or suspend run.

@@ -1,0 +1,9 @@
+REFERENCE ONLY 37 exact normalized rail names out of 42
+DTS only ['avdd_1v2_cam_s0', 'pldo6_s3', 'vcc_1v8_cam_s0', 'vcc_2v8_cam_s0', 'vccio_1v8_s3']
+FIG output only ['vcc_1v8_s3']
+Internal named feed precedes consumer: 14 edges | 4V/5V sources NOT equated
+SYNTHETIC reference ORDER_ONLY
+SYNTHETIC missing DDR UNKNOWN
+SYNTHETIC early reset ORDER_FAULT
+SYNTHETIC LDO feed late ORDER_FAULT
+SYNTHETIC within-group skew ORDER_ONLY

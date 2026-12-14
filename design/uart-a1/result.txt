@@ -1,0 +1,22 @@
+rk3588-a0 C1: supply 2.0642 mm, each GND stub 1.10, via (114.15, 96.25) to (117.35, 94.75) projected 3.5341 mm
+rk3588-a0 C2: supply 2.0642 mm, each GND stub 1.10, via (125.85, 93.75) to (117.35, 94.75) projected 8.5586 mm
+uart-a1 C1: supply 2.0642 mm, each GND stub 1.10, via (115.25, 95.15) to (117.35, 94.75) projected 2.1378 mm
+uart-a1 C2: supply 2.0642 mm, each GND stub 1.10, via (124.75, 94.85) to (117.35, 94.75) projected 7.4007 mm
+9 bare copper probes, no paste, REJECT mirrored fixture relative to x=120 mm
+HYPOTHESIS 0.60 mm tip, 0.20 radial error, nominal margin +0.05 mm
+HYPOTHESIS 0.60 mm tip, 0.30 radial error, nominal margin -0.05 mm
+REJECT A0 BOM and POS both include J1..J9: 13 entries each
+A1 BOM and POS: 4 populated parts each. U1 pin 1 upper left. REJECT these independent mutations:
+ REJECT C1/C2 XY swapped
+ REJECT U1 rotated 180
+ REJECT duplicate part
+ REJECT wrong resistor
+ REJECT bare probe in BOM only
+ REJECT bare probe in POS only
+KiCad 10.0.8 | A1 UART ONLY
+BASE ERC, DRC, open, parity = 0 | 8 nets, 23 endpoints | four values and signal roles match
+REJECT cut CORE_RX: opens = 1
+REJECT bridge VIO_CORE to VIO_BR: ['clearance', 'shorting_items', 'solder_mask_bridge', 'tracks_crossing']
+REJECT schematic-only output mistake: parity violations = 1
+REJECT swap CORE_TX and BR_TX names on BOTH files: native checks still clean, independent endpoint map fails
+RESTORE original hashes unchanged, all baseline checks pass

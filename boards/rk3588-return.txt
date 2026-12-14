@@ -1,0 +1,119 @@
+controls PASS: isolated annulus, alternate hole, polarity, slot, wider window, separate spans, mixed nets
+PLANE1 native split polygons ['GND']
+PLANE2 native split polygons ['GND', 'VCC4V0_SYS']
+native through vias 1909 plated holes 1909
+gap mm L1-2, L3-4, L4-5 0.0994 0.1088 0.55
+nominal Cu midplanes L1-4, L4-6 mm 0.8137 0.6897
+L3 polygon index, net, contains A/B/C 182 VDDQ_DDR [1, 1, 1]
+L3 polygon index, net, contains A/B/C 61 VDDQ_DDR [1, -1, 1]
+L3 polygon index, net, contains A/B/C 65 VCC1V8_PMU_DDR_S3 [-1, 1, -1]
+C refs spanning both rails []
+nearest rail pad to B C304 VCC1V8_PMU_DDR_S3 3.742 mm
+pad C304 GND layer 32 nearest via (21603, 19034) bottom endpoint chain True
+pad C304 VCC1V8_PMU_DDR_S3 layer 32 nearest via (21467, 18845) bottom endpoint chain True
+nearest rail pad to B C332 VDDQ_DDR 1.0692 mm
+pad C332 GND layer 32 nearest via (21145, 20049) bottom endpoint chain True
+pad C332 VDDQ_DDR layer 32 nearest via (21358, 20049) bottom endpoint chain True
+window (45, 38, 61, 54) grid_mm 0.005
+PTH exact 1897 local 113 GND 40
+L 2 anchors >=2 [(1, {'GND': 40})]
+DQ4 projection mm {'void': 0.6073, 'GND': 2.9106}
+DQ5 projection mm {'void': 0.6496, 'GND': 3.1144}
+C304/C332 ground via component ['GND', 'GND']
+L 3 anchors >=2 [(2, {'VDDQ_DDR': 5}), (6, {'VDD2_DDR_S3': 10}), (15, {'VDDQ_DDR': 2}), (13, {'VCC1V8_PMU_DDR_S3': 2})]
+DQ4 L3 segment sample (53.4473, 51.6164) VCC1V8_PMU_DDR_S3
+DQ4 L3 segment sample (54.2994, 51.6164) void
+DQ4 L3 segment sample (54.4243, 51.6164) VDDQ_DDR
+DQ4 L3 segment sample (54.8837, 51.6155) VDDQ_DDR
+DQ4 L3 segment sample (52.8183, 50.9887) VDDQ_DDR
+DQ4 L3 segment sample (53.1026, 51.2729) void
+DQ4 L3 segment sample (53.2332, 51.4036) VCC1V8_PMU_DDR_S3
+DQ4 projection mm {'void': 0.9297, 'VDDQ_DDR': 10.3118, 'VCC1V8_PMU_DDR_S3': 1.1543}
+DQ4 VDDQ_DDR PTH anchors [(21008, 19049), (21358, 20049), (22008, 20469), (22054, 19202), (22342, 20105)]
+DQ4 VCC1V8_PMU_DDR_S3 PTH anchors [(21467, 18845), (22328, 19319)]
+DQ5 projection mm {'VDDQ_DDR': 10.7325, 'void': 0.5536}
+DQ5 VDDQ_DDR PTH anchors [(21008, 19049), (21358, 20049), (22008, 20469), (22054, 19202), (22342, 20105)]
+DQ4 at A,B,C ['VDDQ_DDR', 'VCC1V8_PMU_DDR_S3', 'VDDQ_DDR']
+nearest GND L3 ring ['void', 'void', 'void', 'void']
+L 5 anchors >=2 [(1, {'GND': 40})]
+DQ4 projection mm {'void': 0.62, 'GND': 11.7758}
+DQ5 projection mm {'GND': 10.735, 'void': 0.5511}
+C304/C332 ground via component ['GND', 'GND']
+L5 isolated DQ4-U8 GND rejected with copper ring intact (20808, 17809) alternative (20738, 18609)
+REPLAY baseline -> isolated -> restored 40 39 40 nearest restored (20808, 17809)
+REPLAY L5 SHA256 cc03f255daa8493fe74930265737eec6dc553cf8d07c8f48d624c28334575ae8 26287ba8058d0d711dc087e374a11f8d233937c9dd5c7b83e874ceabc34bab5b cc03f255daa8493fe74930265737eec6dc553cf8d07c8f48d624c28334575ae8
+DQ4-U8 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ4-U8 signal (19875, 17553) joint GND (20808, 17809) distance_mm 2.4573 other GND anchors 39
+DQ4-U9 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ4-U9 signal (22161, 19491) joint GND (22524, 19524) distance_mm 0.9269 other GND anchors 39
+DQ5-U8 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ5-U8 signal (19878, 16924) joint GND (20613, 16334) distance_mm 2.3939 other GND anchors 39
+DQ5-U9 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ5-U9 signal (21902, 19703) joint GND (22394, 19914) distance_mm 1.3598 other GND anchors 39
+window (45, 38, 61, 54) grid_mm 0.0025
+PTH exact 1897 local 113 GND 40
+L 2 anchors >=2 [(1, {'GND': 40})]
+DQ4 projection mm {'void': 0.6148, 'GND': 2.9032}
+DQ5 projection mm {'void': 0.6521, 'GND': 3.1119}
+C304/C332 ground via component ['GND', 'GND']
+L 3 anchors >=2 [(2, {'VDDQ_DDR': 5}), (6, {'VDD2_DDR_S3': 10}), (15, {'VDDQ_DDR': 2}), (13, {'VCC1V8_PMU_DDR_S3': 2})]
+DQ4 L3 segment sample (53.4473, 51.6164) VCC1V8_PMU_DDR_S3
+DQ4 L3 segment sample (54.2994, 51.6164) void
+DQ4 L3 segment sample (54.4318, 51.6164) VDDQ_DDR
+DQ4 L3 segment sample (54.8837, 51.6155) VDDQ_DDR
+DQ4 L3 segment sample (52.8183, 50.9887) VDDQ_DDR
+DQ4 L3 segment sample (53.1026, 51.2729) void
+DQ4 L3 segment sample (53.2368, 51.4071) VCC1V8_PMU_DDR_S3
+DQ4 projection mm {'void': 0.9472, 'VDDQ_DDR': 10.2993, 'VCC1V8_PMU_DDR_S3': 1.1493}
+DQ4 VDDQ_DDR PTH anchors [(21008, 19049), (21358, 20049), (22008, 20469), (22054, 19202), (22342, 20105)]
+DQ4 VCC1V8_PMU_DDR_S3 PTH anchors [(21467, 18845), (22328, 19319)]
+DQ5 projection mm {'VDDQ_DDR': 10.7325, 'void': 0.5536}
+DQ5 VDDQ_DDR PTH anchors [(21008, 19049), (21358, 20049), (22008, 20469), (22054, 19202), (22342, 20105)]
+DQ4 at A,B,C ['VDDQ_DDR', 'VCC1V8_PMU_DDR_S3', 'VDDQ_DDR']
+nearest GND L3 ring ['void', 'void', 'void', 'void']
+L 5 anchors >=2 [(1, {'GND': 40})]
+DQ4 projection mm {'void': 0.6299, 'GND': 11.7659}
+DQ5 projection mm {'GND': 10.7276, 'void': 0.5586}
+C304/C332 ground via component ['GND', 'GND']
+DQ4-U8 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ4-U8 signal (19875, 17553) joint GND (20808, 17809) distance_mm 2.4573 other GND anchors 39
+DQ4-U9 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ4-U9 signal (22161, 19491) joint GND (22524, 19524) distance_mm 0.9269 other GND anchors 39
+DQ5-U8 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ5-U8 signal (19878, 16924) joint GND (20613, 16334) distance_mm 2.3939 other GND anchors 39
+DQ5-U9 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ5-U9 signal (21902, 19703) joint GND (22394, 19914) distance_mm 1.3598 other GND anchors 39
+window (41, 34, 65, 58) grid_mm 0.005
+PTH exact 1897 local 286 GND 115
+L 2 anchors >=2 [(1, {'GND': 115})]
+DQ4 projection mm {'void': 0.6073, 'GND': 2.9106}
+DQ5 projection mm {'void': 0.6496, 'GND': 3.1144}
+C304/C332 ground via component ['GND', 'GND']
+L 3 anchors >=2 [(8, {'VDDQ_DDR': 15}), (7, {'VDD2_DDR_S3': 20}), (9, {'VCC1V8_PMU_DDR_S3': 2}), (11, {'HDMI_VDDA0V85_S0': 5}), (10, {'VDD_GPU_S0': 4}), (14, {'VDDQ_DDR': 5}), (18, {'VCC1V8_PMU_DDR_S3': 4}), (3, {'VDD_DDR_S0': 2})]
+DQ4 L3 segment sample (53.4473, 51.6164) VCC1V8_PMU_DDR_S3
+DQ4 L3 segment sample (54.2994, 51.6164) void
+DQ4 L3 segment sample (54.4243, 51.6164) VDDQ_DDR
+DQ4 L3 segment sample (54.8837, 51.6155) VDDQ_DDR
+DQ4 L3 segment sample (52.8183, 50.9887) VDDQ_DDR
+DQ4 L3 segment sample (53.1026, 51.2729) void
+DQ4 L3 segment sample (53.2332, 51.4036) VCC1V8_PMU_DDR_S3
+DQ4 projection mm {'void': 0.9297, 'VDDQ_DDR': 10.3118, 'VCC1V8_PMU_DDR_S3': 1.1543}
+DQ4 VDDQ_DDR PTH anchors [(18216, 14399), (18397, 14218), (18577, 14037), (18691, 13876), (18921, 13764), (21008, 19049), (21358, 20049), (22008, 20469), (22054, 19202), (22342, 20105), (22380, 21057), (22656, 20768), (22748, 21569), (23621, 20935), (23948, 21659)]
+DQ4 VCC1V8_PMU_DDR_S3 PTH anchors [(21467, 18845), (22328, 19319), (23646, 20668), (24288, 21292)]
+DQ5 projection mm {'VDDQ_DDR': 10.7325, 'void': 0.5536}
+DQ5 VDDQ_DDR PTH anchors [(18216, 14399), (18397, 14218), (18577, 14037), (18691, 13876), (18921, 13764), (21008, 19049), (21358, 20049), (22008, 20469), (22054, 19202), (22342, 20105), (22380, 21057), (22656, 20768), (22748, 21569), (23621, 20935), (23948, 21659)]
+DQ4 at A,B,C ['VDDQ_DDR', 'VCC1V8_PMU_DDR_S3', 'VDDQ_DDR']
+nearest GND L3 ring ['void', 'void', 'void', 'void']
+L 5 anchors >=2 [(1, {'GND': 115})]
+DQ4 projection mm {'void': 0.62, 'GND': 11.7758}
+DQ5 projection mm {'GND': 10.735, 'void': 0.5511}
+C304/C332 ground via component ['GND', 'GND']
+DQ4-U8 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ4-U8 signal (19875, 17553) joint GND (20808, 17809) distance_mm 2.4573 other GND anchors 114
+DQ4-U9 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ4-U9 signal (22161, 19491) joint GND (22524, 19524) distance_mm 0.9269 other GND anchors 114
+DQ5-U8 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ5-U8 signal (19878, 16924) joint GND (20613, 16334) distance_mm 2.3939 other GND anchors 114
+DQ5-U9 L2/L5 ray blocked mm, other antipads [(0.0, []), (0.0, [])]
+DQ5-U9 signal (21902, 19703) joint GND (22394, 19914) distance_mm 1.3598 other GND anchors 114
+PASS: projection net sets and nearest common GND stable

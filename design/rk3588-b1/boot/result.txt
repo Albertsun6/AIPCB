@@ -1,0 +1,10 @@
+Pinned inputs: 16 code471 = FlashData: bin/rk35/rk3588_ddr_lp4_2112MHz_lp5_2400MHz_v1.24.bin
+v2026.01 EVB1 comparator only, HS400 not approved
+lp4 MHz [2112, 528, 1068, 1560] -> [1560, 528, 1068, 1332] nominal headroom MHz [40, 1072, 532, 268]
+REJECT original, stale rescue, missing/short table, any FSP at 1601 MHz
+lp4x MHz [2112, 528, 1068, 1560] -> [1560, 528, 1068, 1332] nominal headroom MHz [40, 1072, 532, 268]
+REJECT original, stale rescue, missing/short table, any FSP at 1601 MHz
+REJECT actual same filename with stale bytes in second directory
+COUNTEREXAMPLE synthetic 1.10x -> 1716 MHz despite matched tables
+Candidate SHA256 (tool inserts time): 4af49d3388a353efa86844cdf576e66904bdb7ac10d12ed3c73ce7502430502e
+UNKNOWN actual cold image, USB loader payload, training, mapping and timing. No device test.

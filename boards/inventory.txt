@@ -1,0 +1,24 @@
+12 层  antmicro-rdimm-ddr5-85de45ca.zip  CRC OK
+PCB  rdimm-ddr5-tester-85de45ca7921ddf26fcff6d561ce1719204d6ddd/data-center-rdimm-ddr5-tester.kicad_pcb
+SCH  rdimm-ddr5-tester-85de45ca7921ddf26fcff6d561ce1719204d6ddd/data-center-rdimm-ddr5-tester.kicad_sch  原理图文件总数 17
+PRO  rdimm-ddr5-tester-85de45ca7921ddf26fcff6d561ce1719204d6ddd/data-center-rdimm-ddr5-tester.kicad_pro
+PCB SHA-256  2d5e5a547689ca3fd14682c21f077e658007f5245c473c6598c4785c8adaa6dc
+layers 第 16 行起，stackup 铜层名称及次序一致  F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, In5.Cu, In6.Cu, In7.Cu, In8.Cu, In9.Cu, In10.Cu, B.Cu
+顶层 segment 记录 15069 条，仅用于确认文件含走线，未计弧线，未判连通性。
+
+4 层  RP-008173-DS-1-CM4IO-KiCAD.zip  CRC OK
+PCB  CM4IOv5.kicad_pcb
+SCH  CM4IOv5.kicad_sch  原理图文件总数 7
+PRO  CM4IOv5.kicad_pro
+PCB SHA-256  ccbe95fe3c0c395f8c5c06342d6724b9e49980a1d74c3f4008a6c4d81f00e0a1
+layers 第 8 行起，stackup 铜层名称及次序一致  F.Cu, In1.Cu, In2.Cu, B.Cu
+顶层 segment 记录 5655 条，仅用于确认文件含走线，未计弧线，未判连通性。
+
+2 层  RP-008296-DS-2-Minimal-KiCAD.zip  CRC OK
+PCB  RPI-RP2040-MINIMAL_R3-S1_public/RPI-RP2040-MINIMAL_R3-S1.kicad_pcb
+SCH  RPI-RP2040-MINIMAL_R3-S1_public/RPI-RP2040-MINIMAL_R3-S1.kicad_sch  原理图文件总数 1
+PRO  RPI-RP2040-MINIMAL_R3-S1_public/RPI-RP2040-MINIMAL_R3-S1.kicad_pro
+PCB SHA-256  f6c8e633a567ca884b269dc7ec934bebbce28534d0fdb84623a007840a01a471
+layers 第 18 行起，stackup 铜层名称及次序一致  F.Cu, B.Cu
+顶层 segment 记录 313 条，仅用于确认文件含走线，未计弧线，未判连通性。
+

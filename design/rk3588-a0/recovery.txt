@@ -1,0 +1,14 @@
+SYNTHETIC ONLY | no K-05 hardware evidence
+blank-conditional CONDITIONAL
+invalid-boot-hangs BLOCK
+removable-external SERVICE_ONLY
+bootable-spi-first BLOCK
+not-writable BLOCK
+wrong-chip-select BLOCK
+jumper-unknown UNKNOWN
+blank-reinserted BLOCK
+missing-media UNKNOWN
+readback-of-old-data BLOCK
+missing-write UNKNOWN
+known-failure-before-gap BLOCK
+UNKNOWN for each of 8 missing fields x 3 missing states x 2 scenarios

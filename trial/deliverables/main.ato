@@ -1,0 +1,122 @@
+/// cr2032-button-led - push-to-light red indicator on a CR2032 coin cell.
+///
+/// BT1 (+) -> SW1 (momentary, NO) -> R1 100 ohm -> D1 anode, D1 cathode -> BT1 (-)
+/// The LED is lit only while SW1 is held. No other parts are fitted.
+
+.ELEC: @STD::Import {
+    .project &= "electronics"
+    .org     &= "atopile"
+}
+
+.GEOM: @STD::Import {
+    .project &= "geometry"
+    .org     &= "atopile"
+}
+
+/// Keystone 1058 SMD CR2032 holder (LCSC C6969504)
+.HOLDER: @STD::Import {
+    .org     &= "jlc"
+    .project &= "C6969504"
+}
+
+/// Omron B3F-1000 6x6 mm THT tactile switch (LCSC C93157)
+.BUTTON: @STD::Import {
+    .org     &= "jlc"
+    .project &= "C93157"
+}
+
+/// YAGEO MFR-25FBF52-100R 100 ohm 1% 0.25 W axial metal film (LCSC C6300650).
+/// Local copy: the catalog footprint uses a 10.3 mm lead pitch; this one is 7.62 mm.
+.RES: @STD::Import { .uri &= "../parts/R_Axial_P7.62_MFR25/YAGEO_MFR_25FBF52_100R.ato" }
+
+/// Kingbright WP7113ID 5 mm steady red LED (LCSC C6926004).
+/// Replaces the proposed WP56BID, a self-blinking LED specified for 3.5..14 V.
+.LAMP: @STD::Import {
+    .org     &= "jlc"
+    .project &= "C6926004"
+}
+
+.App: @type {
+    # ---------------- Board setup ----------------
+    @trait(.pcb): ELEC::PCB::is_pcb { .stackup :=: stackup.stackup }
+    .stackup: ELEC::JLC::PCB::JLC02161H_Core
+    @trait(.fabrication, .pcb): ELEC::JLC::PCB::FR4_Process {
+        .mask.color     &= "GREEN"
+        .finish.finish  &= "LEAD_FREE_HASL"
+        .vias.min_drill &= 0.3mm
+        .vias.covering  &= "TENTED"
+    }
+    .rules:   ELEC::DesignRules::StandardDesignRules
+    .outline: GEOM::RectangularBoardShape {
+        .x             &= 50mm
+        .y             &= 32mm
+        .corner_radius &= 1mm
+    }
+
+    # ---------------- Components ----------------
+    .battery_holder: HOLDER::Keystone_1058
+    @trait(_, .battery_holder): ELEC::has_designator { .designator &= "BT1" }
+
+    .button: BUTTON::Omron_Electronics_B3F_1000
+    @trait(_, .button): ELEC::has_designator { .designator &= "SW1" }
+
+    .current_limit: RES::YAGEO_MFR_25FBF52_100R
+    @trait(_, .current_limit): ELEC::has_designator { .designator &= "R1" }
+
+    .indicator: LAMP::Kingbright_WP7113ID
+    @trait(_, .indicator): ELEC::has_designator { .designator &= "D1" }
+
+    # ---------------- Nets ----------------
+    .vbat:      ELEC::Electrical
+    @trait(_, .vbat):     ELEC::has_net_name_suggestion {
+        .name  &= "VBAT"
+        .level &= ELEC::has_net_name_suggestion::Level.EXPECTED
+    }
+    .gnd:       ELEC::Electrical
+    @trait(_, .gnd):      ELEC::has_net_name_suggestion {
+        .name  &= "GND"
+        .level &= ELEC::has_net_name_suggestion::Level.EXPECTED
+    }
+    .switched:  ELEC::Electrical
+    @trait(_, .switched): ELEC::has_net_name_suggestion {
+        .name  &= "VSW"
+        .level &= ELEC::has_net_name_suggestion::Level.EXPECTED
+    }
+    .led_anode: ELEC::Electrical
+
+    # Voltage bounds for the IPC spacing check: a CR2032 reads <=3.3 V open-circuit.
+    # VSW is the battery rail after SW1; LED_A is bounded through R1.
+    .battery_rail: ELEC::V2::ElectricPowerBus { .voltage &= 0V..3.3V }
+    .switched_rail: ELEC::V2::ElectricPowerBus { .voltage &= 0V..3.3V }
+    .battery_rail.interface.vcc  ~ .vbat
+    .battery_rail.interface.gnd  ~ .gnd
+    .switched_rail.interface.vcc ~ .switched
+    .switched_rail.interface.gnd ~ .gnd
+    # LED_A sits between VSW and GND (1.7..2.0 V while lit), within the switched rail.
+    # (The IPC spacing check reads LED_A's bound from the older ELEC::Interfaces::Signal.)
+    .led_anode_signal: ELEC::Interfaces::Signal
+    .led_anode_signal.line         ~ .led_anode
+    .led_anode_signal.reference.hv ~ .switched
+    .led_anode_signal.reference.lv ~ .gnd
+    .led_anode_signal.reference.voltage &= 0V..3.3V
+    @trait(_, .led_anode): ELEC::has_net_name_suggestion {
+        .name  &= "LED_A"
+        .level &= ELEC::has_net_name_suggestion::Level.EXPECTED
+    }
+
+    # Battery holder pins: verified against the Keystone 1058 drawing (see README)
+    .battery_holder.'1' ~ .vbat
+    .battery_holder.'2' ~ .gnd
+
+    # B3F-1000: pins 1-2 are one internal terminal, 3-4 the other (Omron datasheet)
+    .button.'1' ~ .vbat
+    .button.'2' ~ .vbat
+    .button.'3' ~ .switched
+    .button.'4' ~ .switched
+
+    .current_limit.'1' ~ .switched
+    .current_limit.'2' ~ .led_anode
+
+    .indicator.A ~ .led_anode
+    .indicator.K ~ .gnd
+}

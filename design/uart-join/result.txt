@@ -1,0 +1,30 @@
+Review only | KiCad 10.0.8
+13 roles = 9 inherited + 4 revised/new | 4 x 5 cells + 4 retention cases
+P28 M-P4 3300 mV candidate -> J3 | R27 M-P6 1800 mV separate | J7 bridge only
+REJECT request wired directly to OE
+REJECT shared supply
+REJECT raw TX retained after isolation
+REJECT drive into lost core
+REJECT retention output active
+REJECT missing VIO_BR
+REJECT R27 mistaken for UART voltage
+S0 ERC 0 errors/warnings | 6 abstract parts | 4 nets joined to A1 via X2/X4
+P29 -> R2 -> A1.J5 -> U1.5/8 -> J8 -> BRIDGE_RX
+BRIDGE_TX -> J1 -> U1.1/4 -> A1.J4 -> R3 -> R29
+REJECT ERC clean but swap SoC balls
+REJECT ERC clean but swap A1 ports
+REJECT ERC clean but bypass R2
+Restored copy matches native endpoints and values
+Proposed OE permission 1/81 combinations | no hardware gate in cell
+独立冷启 bridge 0 req 0 OE intent 0 model OUTPUT_HIZ
+进入下载 bridge 0 req 0 OE intent 0 model OUTPUT_HIZ
+串口调试 bridge 1 req 1 OE intent 1 model ENABLED
+核心失电 bridge 1 req 0 OE intent 0 model OUTPUT_HIZ
+外设失电 bridge 0 req 0 OE intent 0 model OUTPUT_HIZ
+待机带请求 bridge 1 req 1 OE intent 0 model OUTPUT_HIZ
+COUNTEREXAMPLE bypassing local gate enables translator in retained sleep
+Rail transition 3.3 0.5 command 0 | actual state UNKNOWN
+Rail transition 0.5 3.3 command 0 | actual state UNKNOWN
+3.3 +/-0.3 V both sides, -40..125 C, 5 pF / 10 kohm, 1.5 Mbaud ONLY
+tpd max 11 ns each way = 1.65% UI | OE enable A/B max 32/29 ns | disable 39/42 ns
+OPEN: target revision/pulls, TVS/load, bridge, powered-off request input, hardware permission, early log and leakage tests

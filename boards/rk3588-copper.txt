@@ -1,0 +1,54 @@
+SuperPixel [('U9', 'CXDB5CCAM-ML'), ('U10', 'CXDB5CCAM-ML'), ('U8', 'SOC_RK3588')]
+Altium layer sequence ['Top Layer', 'Layer 1', 'Layer 3', 'Layer 4', 'Layer 2', 'Bottom Layer']
+Dielectrics (design) [('3.9134mil', '4.100'), ('21.6535mil', '4.410'), ('4.2835mil', '4.100'), ('21.6535mil', '4.410'), ('3.9134mil', '4.100')]
+Plane net declarations GND (Multiple Nets)
+CAM copper [(1, 'GTL'), (2, 'GP1'), (3, 'G1'), (4, 'G2'), (5, 'GP2'), (6, 'GBL')]
+CAM exact endpoint pairs L1 262 / 262
+CAM within one output tick per axis 262 / 262
+CAM exact endpoint pairs L4 160 / 162
+CAM within one output tick per axis 162 / 162
+Drill XY match 16 / 16
+Drill within one output tick per axis 16 / 16
+GND through vias 691 - nearest XY centre distances only, mm
+DQ1 [0.5524, 0.8026]
+DQ3 [1.2837, 0.8125]
+DQ4 [0.9269, 2.4573]
+DQ5 [1.3598, 2.3939]
+DQ6 [1.826, 1.0818]
+DQS0P [1.4633, 0.9521]
+DQS0N [0.9468, 0.9758]
+DM0 [0.6598, 0.7319]
+name pads match traces vias layers planar_mm endpoint_chain
+DQ0 {'U8': 'U1', 'U9': 'B2'} True 55 0 [1] 17.9844 True
+DQ1 {'U8': 'T2', 'U9': 'C2'} True 41 2 [1, 3] 16.1082 True
+DQ2 {'U8': 'T1', 'U9': 'E2'} True 43 0 [1] 18.4676 True
+DQ3 {'U8': 'R2', 'U9': 'F2'} True 39 2 [1, 3] 16.0052 True
+DQ4 {'U8': 'W1', 'U9': 'F4'} True 17 2 [1, 3] 15.9137 True
+DQ5 {'U8': 'V2', 'U9': 'E4'} True 37 2 [1, 3] 15.0501 True
+DQ6 {'U8': 'V1', 'U9': 'C4'} True 25 2 [1, 3] 14.1669 True
+DQ7 {'U8': 'U2', 'U9': 'B4'} True 32 0 [1] 18.5162 True
+DQS0P {'U8': 'U5', 'U9': 'D3'} True 24 2 [1, 3] 17.5244 True
+DQS0N {'U8': 'U4', 'U9': 'E3'} True 26 2 [1, 3] 17.0763 True
+DM0 {'U8': 'Y4', 'U9': 'C3'} True 19 2 [1, 3] 13.9366 True
+CLKP {'U8': 'N2', 'U9': 'J8'} True 39 0 [1] 24.5974 True
+CLKN {'U8': 'N1', 'U9': 'J9'} True 27 0 [1] 24.1485 True
+REJECT DQ1 with via edges removed
+Barebones layer sequence ['F.Cu', 'In1.Cu', 'In2.Cu', 'In3.Cu', 'In4.Cu', 'In5.Cu', 'In6.Cu', 'In7.Cu', 'In8.Cu', 'B.Cu']
+U33 K4UCE3Q4AA-MGCL
+U1 RK3588
+U32 K4UCE3Q4AA-MGCL
+name pads match traces vias layers planar_mm endpoint_chain
+DQ0 {'U1': 'U1', 'U32': 'B2'} True 4 0 ['F.Cu'] 13.1084 True
+DQ1 {'U1': 'T2', 'U32': 'C2'} True 5 3 ['In2.Cu'] 13.6459 False
+DQ2 {'U1': 'T1', 'U32': 'E2'} True 4 0 ['F.Cu'] 12.574 True
+DQ3 {'U1': 'R2', 'U32': 'F2'} True 5 3 ['F.Cu', 'In2.Cu'] 13.2285 True
+DQ4 {'U1': 'W1', 'U32': 'F4'} True 9 0 ['F.Cu'] 23.6435 True
+DQ5 {'U1': 'V2', 'U32': 'E4'} True 10 3 ['F.Cu', 'In2.Cu'] 23.5983 True
+DQ6 {'U1': 'V1', 'U32': 'C4'} True 8 0 ['F.Cu'] 20.2888 True
+DQ7 {'U1': 'U2', 'U32': 'B4'} True 4 3 ['In2.Cu'] 15.1957 False
+DQS0P {'U1': 'U5', 'U32': 'D3'} True 0 3 [] 0 False
+DQS0N {'U1': 'U4', 'U32': 'E3'} True 0 3 [] 0 False
+DM0 {'U1': 'Y4', 'U32': 'C3'} True 0 1 [] 0 False
+CLKP {'U1': 'N2', 'U32': 'J8'} True 6 3 ['In2.Cu'] 18.8002 False
+CLKN {'U1': 'N1', 'U32': 'J9'} True 6 3 ['In2.Cu'] 18.8623 False
+REJECT DQ3 with via edges removed

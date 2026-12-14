@@ -1,0 +1,24 @@
+A0 19 unique mux pins only | no ball or electrical release
+GPIO0_A5 spi2_clk_m2 1
+GPIO0_A6 spi2_mosi_m2 1
+GPIO0_B0 spi2_cs1_m2 1
+GPIO0_B1 spi2_cs0_m2 1
+GPIO0_B3 spi2_miso_m2 1
+GPIO0_B5 uart2_tx_m0 10
+GPIO0_B6 uart2_rx_m0 10
+GPIO2_A0 emmc_cmd 1
+GPIO2_A1 emmc_clkout 1
+GPIO2_A2 emmc_data_strobe 1
+GPIO2_A3 emmc_rstn 1
+GPIO2_D0 emmc_d0 1
+GPIO2_D1 emmc_d1 1
+GPIO2_D2 emmc_d2 1
+GPIO2_D3 emmc_d3 1
+GPIO2_D4 emmc_d4 1
+GPIO2_D5 emmc_d5 1
+GPIO2_D6 emmc_d6 1
+GPIO2_D7 emmc_d7 1
+CONFLICT fspim0_pins 2_A0:emmc_cmd/fspi_clk_m0 2_D0:emmc_d0/fspi_d0_m0 2_D1:emmc_d1/fspi_d1_m0 2_D2:emmc_d2/fspi_d2_m0 2_D3:emmc_d3/fspi_d3_m0 2_D6:emmc_d6/fspi_cs0n_m0
+CONFLICT jtagm2_pins 0_B5:uart2_tx_m0/jtag_tck_m2 0_B6:uart2_rx_m0/jtag_tms_m2
+CONFLICT i2c1m0_xfer 0_B5:uart2_tx_m0/i2c1_scl_m0 0_B6:uart2_rx_m0/i2c1_sda_m0
+CONFLICT i2c1m1_xfer 0_B0:spi2_cs1_m2/i2c1_scl_m1 0_B1:spi2_cs0_m2/i2c1_sda_m1

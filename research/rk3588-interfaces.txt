@@ -1,0 +1,27 @@
+PROPOSAL 96a6d3c826ab39dcf755d30be3dddf2443c64862ace93182e874b760f86715f5 11 roles x 5 states
+REJECT GND delete 接口缺项
+REJECT BOOT_OBS delete 接口缺项
+REJECT ROM_REQ 测试底板端 端点配对
+REJECT OTG0_DP 测试底板端 重复端点
+REJECT OTG0_DM 进入下载 OTG0_DM 进入下载
+REJECT RESET_REQ 进入下载 双驱动
+REJECT UART_TX 串口调试 双驱动
+REJECT UART_RX 核心失电 UART_RX 核心失电
+REJECT ROM_REQ 独立冷启 ROM_REQ 独立冷启
+REJECT HOST_PRESENT 外设失电 HOST_PRESENT 外设失电
+REJECT OTG0_DM 未定约束 未定约束缺失或列错位
+REJECT USB DP/DM swap with unique endpoints
+REJECT synthetic requirement for absent sleep state
+RELOAD unchanged role checks after 13 cases | pending: 11
+Toybrick explicit numbers 310 unlisted [310, 312, 313, 314]
+67 RESET_L M31 1V8
+77 UART2_TX_M0 P29 3V3
+79 UART2_RX_M0 R29 3V3
+193 SARADC_VIN1_KEY/RECOVERY AL16 1V8
+199 PWRON_L from RK806
+233 TYPEC0_USB20_VBUSDET AM14
+241 TYPEC0_OTG_DM AM12
+243 TYPEC0_OTG_DP AL12
+307 VCC4V0_SYS
+308 VCC4V0_SYS
+AM16 SOC column []

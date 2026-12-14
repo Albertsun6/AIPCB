@@ -1,0 +1,11 @@
+Net,Designator,Pad,Pin function,Pad type,X_mm,Y_mm,Drill_mm
+VBAT,BT1,1,Holder + contact,SMD (front),-14.70,6.50,
+VBAT,SW1,1,Terminal pair A (1-2 internally joined),THT,-20.25,-7.75,1.10
+VBAT,SW1,2,Terminal pair A (1-2 internally joined),THT,-13.75,-7.75,1.10
+VSW,SW1,3,Terminal pair B (3-4 internally joined),THT,-20.25,-12.25,1.10
+VSW,SW1,4,Terminal pair B (3-4 internally joined),THT,-13.75,-12.25,1.10
+VSW,R1,1,Resistor lead,THT,-6.81,-10.00,0.80
+LED_A,R1,2,Resistor lead,THT,0.81,-10.00,0.80
+LED_A,D1,1,Anode (A),THT,10.73,-10.00,1.00
+GND,D1,2,Cathode (K / flat side),THT,13.27,-10.00,1.00
+GND,BT1,2,Holder - contact,SMD (front),14.70,6.50,

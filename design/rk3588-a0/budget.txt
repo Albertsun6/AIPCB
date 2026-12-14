@@ -1,0 +1,24 @@
+HYPOTHETICAL | Vsrc loop_ohm aggregate_output_W eff => Vload A I2R_W conversion_W
+4 0.03 10 0.9 => 3.9149 2.8382 0.2417 1.1111
+4 0.03 20 0.9 => 3.8257 5.8086 1.0122 2.2222
+4 0.03 25 0.9 => 3.7795 7.3496 1.6205 2.7778
+5 0.03 10 0.9 => 4.9324 2.2527 0.1522 1.1111
+5 0.03 20 0.9 => 4.8629 4.5697 0.6265 2.2222
+5 0.03 25 0.9 => 4.8274 5.7542 0.9933 2.7778
+5 .50 10 .80 => LIMIT
+5 .50 10.01 .80 => NO_DC_SOLUTION
+Individually feasible, simultaneous overload:
+6 W alone feasible, two simultaneous 6 W loads NO_DC_SOLUTION
+HOLD vdd_gpu_s0 FIG4V_DTS5V+POWER_MISMATCH
+HOLD vdd_ddr_s0 FIG4V_DTS5V+NO_HEADROOM
+OE model 1.8 3.3 1 ENABLED
+OE model 1.8 3.3 0 OUTPUT_HIZ
+OE model 0 3.3 1 OUTPUT_HIZ
+OE model 1.8 0 1 OUTPUT_HIZ
+OE model 0.1 3.3 1 UNKNOWN
+OE model 0.5 3.3 1 UNKNOWN
+OE model 0 0 0 UNKNOWN
+OE model 1.8 3.3 None UNKNOWN
+OE model 1.8 3.3 0.5 UNKNOWN
+OE model nan 3.3 1 UNKNOWN
+OE model 1.8 nan 0 UNKNOWN
