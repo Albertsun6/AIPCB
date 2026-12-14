@@ -114,6 +114,7 @@ C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于�
 - [design/esp32c3-e3/sources.csv](design/esp32c3-e3/sources.csv)
 - [design/esp32c3-e3/validate.py](design/esp32c3-e3/validate.py)
 - [design/esp32c3-e3/verify_sheet.py](design/esp32c3-e3/verify_sheet.py)
+- [design/esp32c3-e3/window3.txt](design/esp32c3-e3/window3.txt)
 
 ## design/esp32c3-r1
 

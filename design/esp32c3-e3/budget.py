@@ -78,3 +78,36 @@ for pf in (3300,1000):
 qmax=264*(.95*4.715-.03-.15-.61*.017-3.733)-.61*80
 print('eFuse replacement reverse charge allowance %.1fuC; 20A for 1us vs 10us'%(qmax))
 assert 20<qmax<200
+# Necessary window for guaranteed no static crossing AND specified trigger overdrive.
+# Optimistic lateness check: ignore Cmon and EN fall, co-locate monitor and module.
+# Resistance in ohms, edge in ns, load duration in us. Do not infer that a
+# crossing inevitably causes a reset, or that every comparator waits for 50mV.
+def window(edge,us):
+    deadline=3+1.3*9.2/edge
+    normal=step(us) if us else head
+    low=(deadline-2.435)/(.999*(2.435/1001-5e-6))
+    high=(normal-2.515)/(1.001*(2.515/999+5e-6))
+    # Independent nodal check at every integer resistance from 1 to 1000.
+    good=[]
+    for r in range(1,1001):
+        a,b=r*.999,r*1.001
+        decision=(deadline/a+5e-6)/(1/a+1/1001)
+        quiet=(normal/b-5e-6)/(1/b+1/999)
+        ok=decision<=2.435 and quiet>2.515
+        assert ok==(low<=r<high)
+        if ok: good.append(r)
+    print('R11 %dns %dus low %.3f high %.3f span %+.3fohm integer choices %d'%(edge,us,low,high,high-low,len(good)))
+    return high-low,good
+assert 261 in window(1000,1)[1]
+assert window(1000,6)[0]<0
+assert window(100,0)[0]<0
+assert window(100,6)[0]<0
+# Alternative stimulus only. Keep M1 total rail current bounded by the same 550mA.
+althigh=2.515*(1+243*1.001/999)+5e-6*243*1.001
+altaux=aux+vo*(1/(1243*.999)-1/(1261*.999))
+assert load-altaux>.5
+for count in (8,9):
+    quiet=step(6,count*cap('C5'))-althigh
+    i=src+(q+(count-6)*12.65*vo)/1000
+    print('Trial 243ohm %d caps quiet %+.3fmV, J1 at 1ms %.4fA, M1 %.3fmA'%(count,quiet*1000,i,(load-altaux)*1000))
+    assert (quiet>0)==(count==9) and i>2

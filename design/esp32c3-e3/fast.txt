@@ -11,3 +11,41 @@ sense point +50mV
 fall 100ns low 2.90V dwell 500ns EN 10pF detector 4.5ns margin +6.069ns peak EN-rail 0.144V MR 584.0ns
 fall 100ns low 2.90V dwell 500ns EN 10pF detector 4.5ns margin +6.069ns peak EN-rail 0.144V MR 2245.2ns overlap 277.0ns
 50ns fast pulse, 220pF through 673.2ohm, best-case residual 3.639V. No crossing at 0.89V.
+Alternative R11 243ohm, local sensing unless noted. No CAD change.
+fall 1000ns low 2.00V dwell 999000ns EN 10pF detector 4.5ns margin +7.854ns peak EN-rail 0.061V steady hold active
+fall 1000ns low 2.00V dwell 999000ns EN 100pF detector 4.5ns margin +1.165ns peak EN-rail 0.230V steady hold active
+fall 1000ns low 2.00V dwell 999000ns EN 10pF detector 4.5ns margin -30.746ns peak EN-rail 0.061V steady hold active
+sense point +50mV
+fall 100ns low 2.00V dwell 999900ns EN 10pF detector 4.5ns margin -9.084ns peak EN-rail 0.297V steady hold active
+243ohm adversarial normal, Vsense minimum for a 6us load deficit
+C 38.00000uF measured 2.51457209V exact margin -0.4279mV
+C 38.25000uF measured 2.51498705V exact margin -0.0129mV
+C 38.26000uF measured 2.51500354V exact margin +0.0035mV
+C 38.27000uF measured 2.51502001V exact margin +0.0200mV
+C 38.50000uF measured 2.51539662V exact margin +0.3966mV
+C 39.00000uF measured 2.51620001V exact margin +1.2000mV
+C 39.50000uF measured 2.51698306V exact margin +1.9831mV
+C 40.00000uF measured 2.51774653V exact margin +2.7465mV
+C 40.50000uF measured 2.51849115V exact margin +3.4911mV
+C 41.00000uF measured 2.51921761V exact margin +4.2176mV
+C 41.50000uF measured 2.51992656V exact margin +4.9266mV
+C 42.00000uF measured 2.52061864V exact margin +5.6186mV
+C 42.38406uF measured 2.52113915V exact margin +6.1391mV
+C 42.50000uF measured 2.52129443V exact margin +6.2944mV
+C 43.00000uF measured 2.52195450V exact margin +6.9545mV
+243ohm falling sense, deadline 221.569ns from start of ramp
+Cp 0pF crossing 212.070ns margin +9.499ns
+Cp 5pF crossing 213.047ns margin +8.522ns
+Cp 10pF crossing 214.024ns margin +7.545ns
+Cp 15pF crossing 215.001ns margin +6.568ns
+Cp 20pF crossing 215.978ns margin +5.591ns
+Cp 25pF crossing 216.954ns margin +4.615ns
+Cp 30pF crossing 217.931ns margin +3.638ns
+Cp 35pF crossing 218.908ns margin +2.661ns
+Cp 40pF crossing 219.885ns margin +1.684ns
+Cp 45pF crossing 220.862ns margin +0.707ns
+Cp 48pF crossing 221.448ns margin +0.121ns
+Cp 49pF crossing 221.643ns margin -0.074ns
+Cp 50pF crossing 221.839ns margin -0.270ns
+Cp 55pF crossing 222.816ns margin -1.247ns
+Cp 60pF crossing 223.793ns margin -2.224ns

@@ -22,7 +22,7 @@ compare('pins.txt',python('verify_sheet.py'))
 compare('budget.txt',python('budget.py'))
 for name,items in {
     'before':['-29.925us','21.934mA','0.6930V'],
-    'fast':['+41.254ns','-5.679ns','-3.842ns','0.352V','584.0ns','2245.2ns'],
+    'fast':['+41.254ns','-5.679ns','-3.842ns','0.352V','584.0ns','2245.2ns','+1.165ns','-30.746ns','-0.0129mV','+0.0035mV','-0.074ns'],
     'rail':['292.837us','110.742us','-253.9679ms','-5.9572ms','412.377ms'],
     'port':['1.1772mA','390.06ns/V','3.813mA','0.693V','2.084us']}.items():
     for item in items: assert item in (d/(name+'.txt')).read_text(),(name,item)

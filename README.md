@@ -6,9 +6,9 @@
 
 |2026-12-14 · 4.2.2|监控候选|
 |---|---|
-|当前|E3 局部图 54 个符号、164 个端点，ERC 零违规。1 µs 急降近端试算提前 41 ns，100 ns 时仍晚 5.7 ns。|
-|阻塞|6 µs 负载可误复位。高热阻、1 ms 浪涌、部分失电反灌与缓慢 TX 边沿未解决。|
-|下一步|核检测负载、有效储能和回充边界，补动态热与端口模型，再决定 R2。|
+|当前|E3 局部图 ERC 零违规，复核 164 端点。1 µs 急降与 6 µs 正常负载的 R11 试算范围相差 5.90 Ω，4000 点复算。|
+|阻塞|243 Ω 加九只电容仍有远端迟到和浪涌风险。高热阻、部分失电和高阻串口边沿未解决。|
+|下一步|取得模组端阶跃包络、最迟检测和注入上界，核受控回充与板级散热后再定 R2。|
 |完成标准|在模组端给出不迟到且不误触发的复位边界，含保持、再启动和按键。|
 
 [当前目标](GOAL-ESP32-C3.md) · [双环看板](看板.md) · [公开网页](https://albertsun6.github.io/AIPCB/) · [R1 工程](design/esp32c3-r1/README.md) · [E3 电气复验](design/esp32c3-e3/README.md) · [局部原理图](design/esp32c3-e3/cad/control.pdf) · [E2 联合下载与电气复验](design/esp32c3-e2/README.md) · [E3 回归 #5](https://github.com/Albertsun6/AIPCB/pull/5) · [R1 整板评审 #3](https://github.com/Albertsun6/AIPCB/pull/3) · [E1 电气与外设验证](design/esp32c3-e1/README.md) · [设计决策](docs/adr/README.md) · [经验待审](docs/讨论记录.md) · [发布说明](publication/README.md)

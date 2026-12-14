@@ -18,3 +18,9 @@ fixed R min 2.550ohm to limit to 2A, max 1.960ohm even without D2
 eFuse 3300pF 1.286V/ms min rise trial 3.965ms peak 1.217A vs 1.8A +0.583A switch P0 6.01W E 11.91mJ
 eFuse 1000pF 4.244V/ms min rise trial 1.202ms peak 2.503A vs 1.8A -0.703A switch P0 12.56W E 7.55mJ
 eFuse replacement reverse charge allowance 98.0uC; 20A for 1us vs 10us
+R11 1000ns 1us low 237.908 high 267.047 span +29.139ohm integer choices 30
+R11 1000ns 6us low 237.908 high 232.007 span -5.901ohm integer choices 0
+R11 100ns 0us low 282.293 high 278.015 span -4.278ohm integer choices 0
+R11 100ns 6us low 282.293 high 232.007 span -50.286ohm integer choices 0
+Trial 243ohm 8 caps quiet -1.214mV, J1 at 1ms 3.1788A, M1 516.139mA
+Trial 243ohm 9 caps quiet +7.634mV, J1 at 1ms 3.2210A, M1 516.139mA
