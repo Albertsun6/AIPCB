@@ -271,9 +271,9 @@
         {
           "name": "公开交付",
           "status": "分项核对",
-          "progress": "整板评审 PR #3 开放，匿名验过 5 张图和 34 个链接。",
+          "progress": "R1 评审 #3 的 6 份文件和 E2 的 21 份文件匿名回读一致。#4 远端拒绝 8 个反例。",
           "need": "原生 Project 缺 project 权限，独立批准另计。",
-          "action": "匿名回读 E2，复验公开清单和 CI。",
+          "action": "保留开放 PR，授权后关联 Project。",
           "output": "公开链接与清单",
           "criteria": "免登录回读同版资料。",
           "current": false,
@@ -298,6 +298,14 @@
                   "name": "E1 证据发布",
                   "status": "已完成",
                   "criteria": "匿名取回电气计算、寄存器和程序并复算。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "6.1.3",
+                  "name": "E2 证据和整板评审",
+                  "status": "已完成",
+                  "criteria": "匿名取回评审图文与实验记录，复算结果并核对远端检查。",
                   "current": false,
                   "children": []
                 }

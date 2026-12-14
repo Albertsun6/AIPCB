@@ -38,3 +38,11 @@
 从 [78f756c](https://github.com/Albertsun6/AIPCB/commit/78f756ccf829a9df368b81f1a2e18ec840d23b88) 匿名下载完整快照并核对 312 项仓库清单、102 项 R1 清单与 16 份 E1 原始文件。使用公开脚本，在空目录重算[电气预算与复位电路](../design/esp32c3-e1/README.md)，从固定摘要的三份外取资料重新读图。三份结果均与快照一致。公开网页首批 26 个入口可读，360 px 视口打开 12 个阶段和 37 条任务。[清单 CI](https://github.com/Albertsun6/AIPCB/actions/runs/49196670401)和 [Pages 部署](https://github.com/Albertsun6/AIPCB/actions/runs/49196669036)成功。
 
 [PR #2](https://github.com/Albertsun6/AIPCB/pull/2) 单独提交 E1 只读 CI。[远端实跑](https://github.com/Albertsun6/AIPCB/actions/runs/49196851122)重算纯 Python 预算、检查存档并在临时副本中将 0x5 的 50 ms 样本改为虚构的 8 帧应答。快照断言确实拒绝改动。[公开文件检查](https://github.com/Albertsun6/AIPCB/actions/runs/49196851081)另行通过。此提案暂未合并。自动检查未运行模拟器、PDF 读图或 ngspice。跨模型复核结果见 [E1](../design/esp32c3-e1/README.md)和[联合下载诊断](../design/esp32c3-e1/uart.md)，GitHub 未有独立批准。
+
+## R1 整板评审与 E2 联合下载
+
+[PR #3 整板设计评审](https://github.com/Albertsun6/AIPCB/pull/3) 增加评审文档、装配和四层铜图，设计早已在 main。清单中评审条目与变化的看板摘要相邻，发布 E2 后出现冲突，仅将六条摘要移到清单开头，文件不变。[复查](https://github.com/Albertsun6/AIPCB/actions/runs/49202521177)通过。评审包保留当时未通过项，最新模型进展见 [E2](../design/esp32c3-e2/README.md)。旧版单包失败仍在。
+
+从 [ee09d32](https://github.com/Albertsun6/AIPCB/commit/ee09d3234f3d7a7763bd2504e2fd61d46ee81848) 匿名取回 333 项仓库清单与 R1 的 102 项清单，逐项校验。另逐字节比对 21 份 E2 文件及 [9d548c3 的评审资料](https://github.com/Albertsun6/AIPCB/tree/9d548c332197882cb7f7fed6bafc89552b5f6f78/review/esp32c3-r1) 共 6 份。重新运行离线回归与 ngspice 47。将下载的装载程序和适配器应用于另取的上游输入，生成的 ROM 与三份适配后源码均与仿真用文件一致。原厂输入不随项目再分发。
+
+[PR #4](https://github.com/Albertsun6/AIPCB/pull/4) 单独增加只读 CI。[远端实跑](https://github.com/Albertsun6/AIPCB/actions/runs/49202402580)核对两组记录和电气计算，拒绝 8 个反例。CI 没有重跑 QEMU 或 ngspice。[独立算例复核](../design/esp32c3-e2/README.md)与 GitHub 审批分别记录。两份 PR 未合并，不能作为投产许可。
