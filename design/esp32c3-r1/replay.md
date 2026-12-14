@@ -22,6 +22,22 @@ sh firmware/mutations.sh
 
 可用 KICAD_CLI 和 NGSPICE 指定程序，默认调用 kicad-cli 与 ngspice。实测 ngspice 47，只使用内置线性元件和电压控制开关。BOM 是单独受控的物料表，改料时同时更新原图、PCB 值、BOM、独立核对表和装配说明，不从同一表自动重建验收值。初排与布线失败报告只供历史比对。
 
+### 重建整板，比较差异
+
+在 R1 根目录完成上面的 Python 依赖和原厂封装下载后运行。新目录必须不存在。脚本从 R1 读取工程规则 c3.kicad_pro 和导出程序，**不读取现有原理图、网表、PCB、库或 BOM 来生成新板**。先绘制符号和电路，由 KiCad 导出中间网表，再依据封装、摆位和显式走线坐标构建 PCB。KiCad 重填铺铜、保存并导出。交付文件均留在原处。
+
+```sh
+root="$PWD"
+python3 -B rebuild_cad.py "$work/rebuilt"
+"$work/check/bin/python" -B compare_cad.py "$work/rebuilt"
+(cd "$work/rebuilt" && "$work/check/bin/python" -B "$root/verify.py" "$work/official.mod")
+```
+
+- [生成源](rebuild_cad.py)里的 ic、dev 定义符号引脚和逐件网络。原理图用 1.27 mm 网格，布局用相对板左上角的 mm 坐标，y 向下。packet 给出本体朝向下的焊盘，pin 应用旋转，route 和 via 逐段记录实际布线。贴片输出坐标再转到板左下角。改用其他型号时先更新独立验收端点和厂商依据，不要把旧引脚表当作新板真值。
+- [比较器](compare_cad.py)用于检查**本版**能否重建。先逐字节比对原理图、符号、两份库表、11 个封装、BOM 和两份坐标。网表和钻孔略过时间戳。PCB 排除 UUID 和顶层顺序，保留路径、数量、几何和内部顺序。Gerbonara 按毫米图元及可读属性逐项计数，不按光圈编号判断。仅支持本版全深色绘制对象，遇到需考虑先后顺序的清除对象会停止。PDF 和编辑会话未做二进制等价判断。
+- [实际重建](reports/cad-rebuild.txt)通过后再独立核对[铜层连通与装配](verify.py)。改版会使同版比较失败，先分清有意变更和附带漂移，再为新版建立单独基线。直接在 KiCad 编辑的改动不会自动回传到生成程序。
+- **故障复验**　在独立副本里保留制造文件不动，把 PCB 第一段 segment 的起点 X 从 106.775 改成 106.776 mm。比较器应报 PCB 差异，verify.py 应在走线和 Gerber 的端点比对失败。比较器另在内存中将丝印一条线的端点挪动 1 µm，数量不变也要检出。复验完保留对照结果，不把错误工件混入主板。
+
 ## 软件与数字路径
 
 [PlatformIO](https://platformio.org/platforms/espressif32) Core 6.2.0，Python 3.12.13，espressif32 6.10.0，Arduino 3.20017.241212+sha.dcc1105b，GCC 8.4.0+2021r2-patch5，esptool 4.5.1。板级定义 esp32-c3-devkitm-1 仅提供构建配置，显式选择 UART0 和本板引脚、容量与模式。第一次在 ARM Mac 遇到 x86 编译器 Bad CPU type，改用[乐鑫 IDF v4.4.7 工具清单](https://github.com/espressif/esp-idf/blob/v4.4.7/tools/tools.json)中校验通过的同版 macOS ARM64 编译器。应在独立工具目录按宿主选择对应发行包。

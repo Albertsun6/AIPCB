@@ -1,0 +1,14 @@
+PASS exact schematic, symbols, library tables, 11 footprints, BOM and both placement tables
+PASS PCB 222 top-level records excluding UUIDs and top-level order
+PASS netlist, drill tool and coordinate program, Gerber job excluding dates
+PASS c3-B_Cu.gbr 65 primitives
+PASS c3-B_Mask.gbr 22 primitives
+PASS c3-Edge_Cuts.gbr 4 primitives
+PASS c3-F_Cu.gbr 289 primitives
+PASS c3-F_Mask.gbr 134 primitives
+PASS c3-F_Paste.gbr 112 primitives
+PASS c3-F_Silkscreen.gbr 716 primitives
+REJECT 1 um change in one silk line endpoint, unchanged object count
+PASS c3-In1_Cu.gbr 60 primitives
+PASS c3-In2_Cu.gbr 60 primitives
+PASS rebuilt ERC, DRC, unrouted, schematic parity all zero. Compare physical connectivity separately with verify.py.

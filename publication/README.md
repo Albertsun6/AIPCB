@@ -28,3 +28,5 @@
 ### 公开回读实证
 
 在 5d64a1b 快照用未携带登录凭据的下载重新计算仓库清单 266 项和当时 R1 清单 72 项，全部匹配。另直接对比 PCB、钻孔、装配 PDF、ROM 日志和验证文档，逐字节相同。浏览器 360 px 视口打开 12 个阶段、25 个任务与验收条目，无脚本或横向溢出错误。24 个匿名入口均可读，包括 [PR](https://github.com/Albertsun6/AIPCB/pull/1)、[检查](https://github.com/Albertsun6/AIPCB/actions/runs/49188193964)与制品页面。[主分支清单检查](https://github.com/Albertsun6/AIPCB/actions/runs/49190271293)和 [Pages 部署](https://github.com/Albertsun6/AIPCB/actions/runs/49190269639)成功。后续快照增加独立模拟器证据，文件总数以当版清单为准。
+
+在 [0fd7510](https://github.com/Albertsun6/AIPCB/commit/0fd75107e7b9875a47b9f05b2d7798434fbeb8ab) 更正 N4X 模拟修订适用性。匿名下载对照 286 项仓库清单与 92 项 R1 清单，全部相同。另核 16 份源文件和制品、24 个网页入口。手机宽度 360 px 下 12 个阶段和 28 个任务均显示验收文字。公开 state.json 与本次导出一致。[清单检查](https://github.com/Albertsun6/AIPCB/actions/runs/49192253089)和 [Pages](https://github.com/Albertsun6/AIPCB/actions/runs/49192252043) 成功，不能据此关闭联合下载与电源验证项。

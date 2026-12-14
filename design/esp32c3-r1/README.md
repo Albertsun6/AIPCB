@@ -16,6 +16,8 @@
 
 ## 验收与复用
 
+**下一版从这里开始**　[空目录重建与对照步骤](replay.md) · [整板生成源](rebuild_cad.py) · [异同检查](compare_cad.py) · [实跑记录](reports/cad-rebuild.txt)。R1 的可编辑 KiCad 文件是本版基线。脚本另建新目录，不回写工程。
+
 [分项证据、失败样本和最小解除条件](evidence.md) · [复跑指南](replay.md) · [装配及电气接口](assembly/README.md) · [选型与回退](../../docs/adr/0019-C3接口与工艺.md) · [来源版本](sources.csv) · [版本清单](SHA256SUMS) · [经验候选](../../docs/讨论记录.md)
 
 |路径|当前证据|
