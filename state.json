@@ -106,21 +106,38 @@
         },
         {
           "name": "数字验证",
-          "status": "分项核对",
-          "progress": "乐鑫工具生成的 v1.1 配置冷启和应答通过，按键联合下载仍为 0/20。",
-          "need": "两版 QEMU 转换 ROM 均异常。板级热阻、瞬态与失电注入待证。",
-          "action": "取得可核的 v1.1 联合下载模型与电源边界，复验损坏恢复。",
+          "status": "待证据",
+          "progress": "E1 复核电容、桥端和复位。两路输入收齐字节，边沿计数仍不变。",
+          "need": "300 ms 慢升反例、断电注入、有效电容界限和联合下载未解决。",
+          "action": "补适用电气保证和可观测 UART 模型，再按 0x5、0x7 分组复验。",
           "output": "数字报告",
           "criteria": "三条路径和约束有独立判定。",
-          "current": true,
+          "current": false,
           "tasks": [
             {
               "number": "4.1",
               "name": "供电及热裕量",
-              "status": "待证据",
+              "status": "分项核对",
               "criteria": "核输入范围、压差和结温限制。",
               "current": false,
-              "children": []
+              "children": [
+                {
+                  "number": "4.1.1",
+                  "name": "逐料号核电容有效值",
+                  "status": "分项核对",
+                  "criteria": "区分偏压、温度和 ESR 典型数据与保证边界。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.1.2",
+                  "name": "压差与结温",
+                  "status": "待证据",
+                  "criteria": "负载、瞬态和板级热阻有适用上限。",
+                  "current": false,
+                  "children": []
+                }
+              ]
             },
             {
               "number": "4.2",
@@ -128,15 +145,49 @@
               "status": "分项核对",
               "criteria": "核建立、保持和低电平时间。",
               "current": false,
-              "children": []
+              "children": [
+                {
+                  "number": "4.2.1",
+                  "name": "R1 复位边界",
+                  "status": "待证据",
+                  "criteria": "慢上电和瞬断反例有可接受的解决方案。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.2.2",
+                  "name": "监控候选",
+                  "status": "分项核对",
+                  "criteria": "核门限、负载、跌落检测和按键复位。",
+                  "current": false,
+                  "children": []
+                }
+              ]
             },
             {
               "number": "4.3",
               "name": "双向串口和掉电",
-              "status": "待证据",
+              "status": "分项核对",
               "criteria": "电平门限和失电电流边界均有记录。",
               "current": false,
-              "children": []
+              "children": [
+                {
+                  "number": "4.3.1",
+                  "name": "外接桥电平与电流",
+                  "status": "分项核对",
+                  "criteria": "四个方向的电平余量和电源额定值均有数值。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.3.2",
+                  "name": "上下电与反灌",
+                  "status": "分项核对",
+                  "criteria": "双端失电、单端掉电和交错过渡均核对。",
+                  "current": false,
+                  "children": []
+                }
+              ]
             },
             {
               "number": "4.4",
@@ -166,7 +217,15 @@
                   "name": "联合下载与恢复复验",
                   "status": "待证据",
                   "criteria": "验证 v1.1 和按键对应的联合模式，20/20 同步，损坏后写回并重启应答。",
-                  "current": true,
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.4.4",
+                  "name": "收字节和边沿计数对照",
+                  "status": "已完成",
+                  "criteria": "独立程序比对两条输入和两套模型，保留前后计数。",
+                  "current": false,
                   "children": []
                 }
               ]
@@ -204,20 +263,37 @@
         {
           "name": "公开交付",
           "status": "分项核对",
-          "progress": "匿名重建整板与独立回读一致，24 个入口可读，PR #1 两类 CI 通过。",
-          "need": "原生 GitHub Project 缺 project 权限。",
-          "action": "授权后查重并关联公开项目与 PR。",
+          "progress": "R1 的 102 项清单不变，E1 已在独立目录复算。",
+          "need": "原生 Project 仍缺 project 权限。",
+          "action": "同步证据与待审记录，匿名取回复算。",
           "output": "公开链接与清单",
           "criteria": "免登录回读同版资料。",
-          "current": false,
+          "current": true,
           "tasks": [
             {
               "number": "6.1",
               "name": "公开版本与入口",
-              "status": "已完成",
+              "status": "分项核对",
               "criteria": "匿名核对仓库和网页。",
               "current": false,
-              "children": []
+              "children": [
+                {
+                  "number": "6.1.1",
+                  "name": "R1 匿名重建",
+                  "status": "已完成",
+                  "criteria": "公开文件同版重建和回读一致。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "6.1.2",
+                  "name": "E1 证据发布",
+                  "status": "分项核对",
+                  "criteria": "匿名取回电气计算、寄存器和程序并复算。",
+                  "current": true,
+                  "children": []
+                }
+              ]
             },
             {
               "number": "6.2",
@@ -353,9 +429,9 @@
         {
           "name": "待审与发布",
           "status": "已完成",
-          "progress": "D-011 至 D-013 留存 ROM、孔位与重建反例，均待审。",
-          "need": "未共同裁决。",
-          "action": "下版复验。",
+          "progress": "E1 补充 D-006、008、011，新增 D-014、015。",
+          "need": "仍为候选待审。",
+          "action": "下一板先复验适用条件。",
           "output": "证据与待审经验",
           "criteria": "新发现留在待审区。",
           "current": false,

@@ -1,0 +1,29 @@
+R1 inputs pinned. REJECT changed C5 and reversed J2 TX contact.
+C1 V33 typical=0.10096uF sensitivity=0.07494uF
+C2 V33 typical=6.45600uF sensitivity=4.70934uF
+C3 EN typical=0.87710uF sensitivity=0.64803uF
+C4 VIN5 typical=4.73700uF sensitivity=3.39430uF
+C5 V33 typical=6.45600uF sensitivity=4.70934uF
+C6 V33 typical=0.10096uF sensitivity=0.07494uF
+C7 VBR typical=0.10096uF sensitivity=0.07494uF
+100kHz 0V ESR mOhm C5=4.280 ideal pair=2.140 sensitivity=1.585..2.889
+1MHz 0V ESR mOhm C5=2.710 ideal pair=1.355 sensitivity=1.004..1.829
+CONDITIONAL 0.5A 20mOhm C2+C5 9.4187uF rail 1us 3.1372V 6us 2.8718V time to 3V 3.585us
+CONDITIONAL EN constant C window 0.4088..6.0119uF. Zero-bias 1.265uF trial exceeds old 1.2uF; UNKNOWN C(V,T,time) and leakage.
+CONDITIONAL J1 side V33 M1 DC budget 534.862mA, 1ms charge 85.603mA; simultaneous 500mA trial short by 50.740mA
+CONDITIONAL J1 at 550mA + 3mA IGND, 1ms VIN ramp C4 adds 64.515mA. Source trial 617.515mA.
+CONDITIONAL headroom 20.3mV; loss 1.0601W; theta limit 80.18K/W; Tj(40C/60.1,85C/60.1,40C/85) 103.71 148.71 130.11C
+REJECT VIN forced to zero with charged output. UNKNOWN reverse current, dropout, thermal and loop response.
+CONDITIONAL paired TX H/L, RX H/L mV 240.5 340.5 400.0 400.0
+REJECT 300mV noise, split rails with 50mV error (TX H 9.5mV before error), internal LDO as VBR guarantee
+CONDITIONAL TX sink 84.47uA RX load trial 31.10uA; J2 net 20mA steady trial 8.784mA spare 11.216mA
+C7 slew limit 88.66V/ms; total 100/20/10us 13.168/30.701/52.617mA. REJECT 20us even though tRMP to 2.2V exceeds 10us.
+V33/VBR 0.0/0.0 M1_RX/BR_RX X/X
+V33/VBR 0.0/3.3 M1_RX/BR_RX X/H
+V33/VBR 3.3/0.0 M1_RX/BR_RX H/X
+V33/VBR 3.3/3.3 M1_RX/BR_RX DATA/DATA
+REJECT treating 20mA gross including 9.5mA typical bridge as 20mA net, even at 100us.
+USB 4.75..5.25V divider ideal ratio for VIH >=0.6032 vs absolute-off <=0.4762; supplier current-limit caveat required.
+REJECT if U3 input held 3.3V with its supply 0.0V; excess 2.80V; separate resistor-only trial 0.071mA at R=46530.00ohm
+REJECT if U3 input held 3.3V with its supply 0.0V; excess 2.80V; separate resistor-only trial 6.680mA at R=494.01ohm
+4 sequence pairs screened. UNKNOWN actual timing, injection, USB suspend and non-static loads.

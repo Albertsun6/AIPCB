@@ -1,0 +1,9 @@
+file,version,url,sha256
+GRM21BR61C106KE15L.pdf,Murata GRM21BR61C106KE15# 10/11/2020 pp1-4,https://app.mectronic.com/dsheet/GRM21BR61C106KE15K_MURATA.pdf,cbff15f882492b271b56fdd0d5db0c078c37f51006c38dc79092709062c5b6cc
+GRM188R71C105KA12D.pdf,Murata GRM188R71C105KA12# 2020/04/28 pp1-4,https://static.chipdip.ru/lib/893/DOC031893305.pdf,1996f0056211c611e5b55c6349836863c4cbd42a475de4243bdf141f744896d5
+GRM188R71H104KA93D.pdf,Murata GRM188R71H104KA93# 07/20/2024 pp1-4,https://pf.unikeyic.com/datasheet/44/b1/b56b/44b1b56b56c10755ed7757364bb2a9ce.pdf,55e47836e62f2b06400ad3670516239e56b9bc2a3ba75965097047f3231fd92a
+CP.pdf,Silicon Labs Rev 1.5 pp6-15 and 29-30,https://cdn-learn.adafruit.com/assets/assets/000/111/712/original/cp2102n-datasheet.pdf,70ea7a01045ccfb0c69f35f37bd65160a1080b54169cac1806416e482c796b53
+tps3703.pdf,TI SBVS249B 7.3 7.5 7.6 8.4 12.1,https://www.ti.com/lit/ds/symlink/tps3703.pdf,cc65714774e50c97dca9a1bf094489b17350cc70fa16068880e108e320f8a6ea
+tps3840.pdf,TI SNVSB03E VIT- and VHYS,https://www.ti.com/lit/ds/symlink/tps3840.pdf,463f6e9b612f5821dd778044c326bc06b22465c08f457b5b55ec2e6f18e01756
+esp32c3_uart.c,Espressif QEMU 9.2.2 20261109,https://raw.githubusercontent.com/espressif/qemu/esp-develop-9.2.2-20261109/hw/char/esp32c3_uart.c,8dcba1a5542d5fe2a0b3dda4560fa57cb72335298d3deab191a1c5fc1760ea03
+esp32_uart.c,Espressif QEMU 9.2.2 20261109,https://raw.githubusercontent.com/espressif/qemu/esp-develop-9.2.2-20261109/hw/char/esp32_uart.c,55d315ac0691582e1d8f78f1d0a8068cb0bfad5b00260e2e189d0be796e99aa2

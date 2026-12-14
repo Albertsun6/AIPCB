@@ -1,6 +1,6 @@
 # 各版制品与记录
 
-[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/1)
+[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [E1 电气](design/esp32c3-e1/README.md) · [UART 诊断](design/esp32c3-e1/uart.md) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/1)
 
 C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于目标板。版本以 Git 提交与 [SHA-256 清单](SHA256SUMS) 为准。
 
@@ -39,6 +39,25 @@ C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于�
 - [dashboard/README.md](dashboard/README.md)
 - [dashboard/index.html](dashboard/index.html)
 - [dashboard/serve.py](dashboard/serve.py)
+
+## design/esp32c3-e1
+
+- [design/esp32c3-e1/README.md](design/esp32c3-e1/README.md)
+- [design/esp32c3-e1/autobaud.cpp](design/esp32c3-e1/autobaud.cpp)
+- [design/esp32c3-e1/caps.csv](design/esp32c3-e1/caps.csv)
+- [design/esp32c3-e1/check.py](design/esp32c3-e1/check.py)
+- [design/esp32c3-e1/counter.txt](design/esp32c3-e1/counter.txt)
+- [design/esp32c3-e1/joint.txt](design/esp32c3-e1/joint.txt)
+- [design/esp32c3-e1/monitor.py](design/esp32c3-e1/monitor.py)
+- [design/esp32c3-e1/monitor.txt](design/esp32c3-e1/monitor.txt)
+- [design/esp32c3-e1/read_caps.py](design/esp32c3-e1/read_caps.py)
+- [design/esp32c3-e1/report.txt](design/esp32c3-e1/report.txt)
+- [design/esp32c3-e1/review-input.txt](design/esp32c3-e1/review-input.txt)
+- [design/esp32c3-e1/sources.csv](design/esp32c3-e1/sources.csv)
+- [design/esp32c3-e1/uart-review.txt](design/esp32c3-e1/uart-review.txt)
+- [design/esp32c3-e1/uart.md](design/esp32c3-e1/uart.md)
+- [design/esp32c3-e1/uart_probe.py](design/esp32c3-e1/uart_probe.py)
+- [design/esp32c3-e1/validate.py](design/esp32c3-e1/validate.py)
 
 ## design/esp32c3-r1
 

@@ -1,0 +1,18 @@
+TPS3703A5330 widened UV 3.11190..3.15810V release 3.12124..3.18336V, headroom 16.94mV; OV >=3.44074V return >=3.41322V
+REJECT guaranteed release with 20mV extra path loss; 10mV ripple exceeds minimum hysteresis. TPS3840 3.1V worst release 3.3715V.
+R=10000 min low-state trial mA @3.2003/2/1.7V 0.2921 0.1733 0.1436; max @1.7V 0.1717
+R=5360 min low-state trial mA @3.2003/2/1.7V 0.5450 0.3233 0.2678; max @1.7V 0.3204
+R=4700 min low-state trial mA @3.2003/2/1.7V 0.6215 0.3687 0.3055; max @1.7V 0.3654
+REJECT 10k as proof of 0.3mA minimum. 4.7k trial improves load; timing no longer at TI test point. REJECT 140ms option with 100ms BOOT hold.
+At 3V overdrive 3.60..5.01%; at 2V 35.73..36.67%. Reference-only slew to catch 3V in 30us 3.730V/ms.
+UNKNOWN 3V detection, pulse <=30us, 2V actual delay, startup bound and low-VDD clamp.
+ngspice ramp 30ms tD 7ms EN leaves low 35.375ms high(2.475V) 35.375ms margin 5.325ms
+ngspice ramp 30ms tD 13ms EN leaves low 41.940ms high(2.475V) 41.940ms margin 11.890ms
+ngspice ramp 300ms tD 7ms EN leaves low 290.749ms high(2.475V) 290.749ms margin -9.301ms
+ngspice ramp 1000ms tD 7ms EN leaves low 952.829ms high(2.475V) 952.829ms margin -47.221ms
+Earliest-release crossing to full settling must be <=6.95ms; linear 3.3V limit 128.30ms.
+ngspice 1ms dip edge 1.0us C 10pF peak EN-rail 0.1300V; below-3V before low 29.925us; low >=7970.73us; post-ramp 6999.89us
+ngspice 1ms dip edge 0.1us C 10pF peak EN-rail 0.8228V; below-3V before low 30.002us; low >=7970.08us; post-ramp 7000.01us
+ngspice 1ms dip edge 1.0us C 100pF peak EN-rail 0.8218V; below-3V before low 30.020us; low >=7970.83us; post-ramp 7000.08us
+ngspice SW1 stable 50ms: low 50.000ms, SW2 hold margin 97.000ms. UNKNOWN bounce.
+NO RELEASE. Timed switch model only; supervisor, LDO and ESP internals not simulated.

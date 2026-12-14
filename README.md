@@ -1,17 +1,17 @@
 # AIPCB · ESP32-C3-MINI-1 最小系统板
 
-**[打开交互看板](https://albertsun6.github.io/AIPCB/)** · [双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/1)
+**[打开交互看板](https://albertsun6.github.io/AIPCB/)** · [双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [E1 电气](design/esp32c3-e1/README.md) · [UART 诊断](design/esp32c3-e1/uart.md) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/1)
 
 **开发中 · 尚未通过整板数字验收，不可投产。** 公开版按里程碑同步。[ADR-0018](docs/adr/0018-首板改用ESP32-C3模组.md) 冻结 RK3588，分开验收。
 
-|2026-12-14 · 4.4.3|联合下载与恢复复验|
+|2026-12-14 · 6.1.2|E1 证据发布|
 |---|---|
-|当前|乐鑫工具生成的 v1.1 配置冷启和应答通过，按键联合下载仍为 0/20。|
-|阻塞|两版 QEMU 转换 ROM 均异常。板级热阻、瞬态与失电注入待证。|
-|下一步|取得可核的 v1.1 联合下载模型与电源边界，复验损坏恢复。|
-|完成标准|验证 v1.1 和按键对应的联合模式，20/20 同步，损坏后写回并重启应答。|
+|当前|R1 的 102 项清单不变，E1 已在独立目录复算。|
+|阻塞|原生 Project 仍缺 project 权限。|
+|下一步|同步证据与待审记录，匿名取回复算。|
+|完成标准|匿名取回电气计算、寄存器和程序并复算。|
 
-[当前目标](GOAL-ESP32-C3.md) · [双环看板](看板.md) · [公开网页](https://albertsun6.github.io/AIPCB/) · [R1 工程](design/esp32c3-r1/README.md) · [设计决策](docs/adr/README.md) · [经验待审](docs/讨论记录.md) · [发布说明](publication/README.md)
+[当前目标](GOAL-ESP32-C3.md) · [双环看板](看板.md) · [公开网页](https://albertsun6.github.io/AIPCB/) · [R1 工程](design/esp32c3-r1/README.md) · [E1 电气与外设验证](design/esp32c3-e1/README.md) · [设计决策](docs/adr/README.md) · [经验待审](docs/讨论记录.md) · [发布说明](publication/README.md)
 
 现行范围见 [ADR-0018](docs/adr/0018-首板改用ESP32-C3模组.md)。验证包括闪存启动、双向 UART0 和不依赖原应用的手动 ROM 下载。数字验证不代表实物通过。未下单或上电。
 
