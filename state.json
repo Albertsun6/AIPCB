@@ -271,9 +271,9 @@
         {
           "name": "公开交付",
           "status": "分项核对",
-          "progress": "R1 评审 #3 的 6 份文件和 E2 的 21 份文件匿名回读一致。#4 远端拒绝 8 个反例。",
-          "need": "原生 Project 缺 project 权限，独立批准另计。",
-          "action": "保留开放 PR，授权后关联 Project。",
+          "progress": "E3 公开快照 d3328b0 的 29 个文件匿名回读一致，重建与仿真复跑匹配。#5 两项 PR 检查通过。",
+          "need": "原生 Project 缺 project 权限，#3、#4、#5 均保留评审。",
+          "action": "取得授权后关联 Project。变更时按里程碑复验。",
           "output": "公开链接与清单",
           "criteria": "免登录回读同版资料。",
           "current": false,
@@ -306,6 +306,14 @@
                   "name": "E2 证据和整板评审",
                   "status": "已完成",
                   "criteria": "匿名取回评审图文与实验记录，复算结果并核对远端检查。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "6.1.4",
+                  "name": "E3 局部复验",
+                  "status": "已完成",
+                  "criteria": "匿名重建局部图，复现原失败和新增反例，核对 PR 检查。",
                   "current": false,
                   "children": []
                 }
