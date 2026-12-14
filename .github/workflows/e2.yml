@@ -1,0 +1,16 @@
+name: E2 offline regression
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  replay-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check published hashes, links, board state and focus
+        run: python3 -IB publication/check.py
+      - name: Check UART traces, negative controls and electrical arithmetic
+        run: python3 -IB design/esp32c3-e2/check.py
