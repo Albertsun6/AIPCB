@@ -1,0 +1,28 @@
+N4X v1.1 ROM ELF override
+ESP-Emulator 1.5.0; esptool 4.5.1, no stub; virtual UART0
+Synthetic wafer 0.3 SHA256 2c59420d07f114caf9e51f8492e3ac6dcf8a3bb00f4b1fedb05c1d5b0e08f1bc
+ESP-ROM:esp32c3-eco7-20230720
+0x2 control ROM readback, simulated chip revision 0.3
+ESP-ROM:esp32c3-eco7-20230720
+PASS 0xd READY, PING, ECHO, LED ON/OFF
+1 FAIL No serial data received. unclassified
+2 FAIL No serial data received. unclassified
+3 FAIL No serial data received. unclassified
+4 FAIL No serial data received. unclassified
+5 FAIL No serial data received. unclassified
+6 FAIL No serial data received. unclassified
+7 FAIL No serial data received. unclassified
+8 FAIL No serial data received. unclassified
+9 FAIL No serial data received. unclassified
+10 FAIL No serial data received. unclassified
+11 FAIL No serial data received. unclassified
+12 FAIL No serial data received. unclassified
+13 FAIL No serial data received. unclassified
+14 FAIL No serial data received. unclassified
+15 FAIL No serial data received. unclassified
+16 FAIL No serial data received. unclassified
+17 FAIL No serial data received. unclassified
+18 FAIL No serial data received. unclassified
+19 FAIL No serial data received. unclassified
+20 FAIL No serial data received. unclassified
+0x5 SYNC 0 / 20

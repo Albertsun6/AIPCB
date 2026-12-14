@@ -20,8 +20,8 @@
 
 |路径|当前证据|
 |---|---|
-|闪存冷启与 UART0|[模拟器实跑](reports/rom.txt)到 READY，回读命令、错误和恢复后的应答。|
-|应用损坏后 ROM 恢复|完整写回有成功样本。[目标绑带](reports/sync-target.txt)同步 13/20，[UART 控制组](reports/sync-control.txt) 20/20。[独立模拟器](reports/cross.txt) 0/20。稳定性未通过。|
+|闪存冷启与 UART0|[ESP-Emulator 1.5.0](reports/match-sync.txt) 读回模拟修订 v1.1，原厂 rev101 ROM 下 READY、PING、ECHO 和灯命令通过。[QEMU 转换试验](reports/qemu-match-boot.txt) 未到 READY，交叉核验未完成。|
+|应用损坏后 ROM 恢复|按键对应的联合模式[进入下载后无应答](reports/match-recovery.txt)。[0x5](reports/match-sync.txt) 和 [0x7](reports/gpio3-high.txt) 各 0/20。[0x2 完整恢复](reports/match-control.txt)只作工具对照。旧 ROM 成功样本不计入 N4X 验收。|
 |制造文件|[独立解析和断线注入](reports/readback.txt)通过设计名义几何，未包含制造误差与实物射频。|
 |供电和信号|[边界与 ngspice](reports/electrical.txt)按限定条件成立。具体瞬态、热和掉电参数未齐。|
 |协作与发布|[PR #1](https://github.com/Albertsun6/AIPCB/pull/1) 未合并。自动测试和跨模型意见分开记录。|

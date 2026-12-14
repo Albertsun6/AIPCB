@@ -107,9 +107,9 @@
         {
           "name": "数字验证",
           "status": "分项核对",
-          "progress": "程序冷启与应答通过。联合下载同步 13/20，另一模拟器 0/20。",
-          "need": "目标模式复跑失败，热阻、瞬态和掉电注入待证。",
-          "action": "核对 N4X 芯片修订、ROM 和联合下载模型，补电源边界。",
+          "progress": "N4X v1.1 ROM 与模拟修订号核对后，冷启应答通过，联合下载同步 0/20。",
+          "need": "QEMU 转换 ROM 冷启异常。热阻、瞬态与失电注入待证。",
+          "action": "核实联合下载的 UART 与 USB 模型，补电源边界。",
           "output": "数字报告",
           "criteria": "三条路径和约束有独立判定。",
           "current": true,
@@ -148,8 +148,8 @@
                 {
                   "number": "4.4.1",
                   "name": "闪存启动",
-                  "status": "已完成",
-                  "criteria": "两套模拟器从 0xD 走 ROM 到测试程序 READY。",
+                  "status": "分项核对",
+                  "criteria": "两套适配 v1.1 的模拟器从 0xD 走 ROM 到测试程序 READY。",
                   "current": false,
                   "children": []
                 },
@@ -165,7 +165,7 @@
                   "number": "4.4.3",
                   "name": "联合下载与恢复复验",
                   "status": "待证据",
-                  "criteria": "目标绑带同步 20/20，损坏后写回并重启应答。",
+                  "criteria": "验证 v1.1 和按键对应的联合模式，20/20 同步，损坏后写回并重启应答。",
                   "current": true,
                   "children": []
                 }
@@ -353,7 +353,7 @@
         {
           "name": "待审与发布",
           "status": "已完成",
-          "progress": "D-011、D-012 去重待审，PR 检查与独立意见分列。",
+          "progress": "D-011 补 ROM、修订与绑带对照，D-012 留孔位反例。均待审。",
           "need": "未共同裁决。",
           "action": "下版复验。",
           "output": "证据与待审经验",

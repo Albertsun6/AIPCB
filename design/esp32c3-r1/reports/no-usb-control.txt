@@ -1,0 +1,31 @@
+N4X v1.1 ROM ELF override
+ESP-Emulator 1.5.0; esptool 4.5.1, no stub; virtual UART0
+CONTROL ONLY: temporary virtual metadata with USB download disabled
+Synthetic wafer 1.1 SHA256 ff9c3725e1307b8653ac1f136c332c4dddb1f79e380608d0646f8794e153ac6f
+ESP-ROM:esp32c3-eco7-20230720
+0x2 control ROM readback, simulated chip revision 1.1
+Virtual DIS_USB_SERIAL_JTAG_DOWNLOAD_MODE 1
+ESP-ROM:esp32c3-eco7-20230720
+PASS 0xd READY, PING, ECHO, LED ON/OFF
+0x5 DOWNLOAD joint, 20 fresh instances, UART0 only
+1 FAIL No serial data received. unclassified
+2 FAIL No serial data received. unclassified
+3 FAIL No serial data received. unclassified
+4 FAIL No serial data received. unclassified
+5 FAIL No serial data received. unclassified
+6 FAIL No serial data received. unclassified
+7 FAIL No serial data received. unclassified
+8 FAIL No serial data received. unclassified
+9 FAIL No serial data received. unclassified
+10 FAIL No serial data received. unclassified
+11 FAIL No serial data received. unclassified
+12 FAIL No serial data received. unclassified
+13 FAIL No serial data received. unclassified
+14 FAIL No serial data received. unclassified
+15 FAIL No serial data received. unclassified
+16 FAIL No serial data received. unclassified
+17 FAIL No serial data received. unclassified
+18 FAIL No serial data received. unclassified
+19 FAIL No serial data received. unclassified
+20 FAIL No serial data received. unclassified
+0x5 SYNC 0 / 20

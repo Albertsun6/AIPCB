@@ -1,0 +1,11 @@
+sdkconfig SHA256 e740eb16af1ad13ff574638f646a163f03aa8e80003d19240c3d0a49d2f06c55
+CONFIG_ESP32C3_REV_MIN_FULL=3
+CONFIG_ESP32C3_REV_MAX_FULL=199
+# CONFIG_SPI_FLASH_ROM_IMPL is not set
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_UART_NUM=0
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200
+bootloader min_rev_full 0 max_rev_full 65535 SHA256 551199f81b3cc7d8dee7f7ec71679c499780a94aed306c39fda6351587918f01
+firmware min_rev_full 0 max_rev_full 65535 SHA256 eced08d28520529a791ddac71321c5fdbeada664683bf7b8a3c165feaf643753
+App descriptor ESP-IDF v4.4.7-dirty
+PASS expected R1 build metadata only. ROM, eFuse model, patches and hardware remain separate checks.

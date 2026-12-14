@@ -1,0 +1,31 @@
+default emulator ROM
+ESP-Emulator 1.5.0; esptool 4.5.1, no stub; virtual UART0
+CONTROL ONLY: mismatched ROM and wafer
+Synthetic wafer 1.1 SHA256 bf7538b275d5bc7c84f047c88f4a1a78c08bf15a2baa85935bc9e77fda601959
+ESP-ROM:esp32c3-api1-20210207
+0x2 control ROM readback, simulated chip revision 1.1
+Virtual DIS_USB_SERIAL_JTAG_DOWNLOAD_MODE 0
+ESP-ROM:esp32c3-api1-20210207
+PASS 0xd READY, PING, ECHO, LED ON/OFF
+0x5 DOWNLOAD joint, 20 fresh instances, UART0 only
+1 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+2 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+3 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+4 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+5 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+6 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+7 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+8 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+9 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+10 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+11 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+12 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+13 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+14 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+15 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+16 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+17 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+18 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+19 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+20 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+0x5 SYNC 0 / 20

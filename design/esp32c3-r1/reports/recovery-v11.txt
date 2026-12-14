@@ -1,0 +1,15 @@
+N4X v1.1 ROM ELF override
+ESP-Emulator 1.5.0; esptool 4.5.1, no stub; virtual UART0
+ESP-ROM:esp32c3-eco7-20230720
+PASS 0xd READY, PING, ECHO, LED ON/OFF
+TARGET 0x5
+REJECT damaged image, repeated software resets without READY
+ESP-ROM:esp32c3-eco7-20230720
+Build:Jul 20 2023
+rst:0x1 (POWERON),boot:0x5 (DOWNLOAD(USB/UART0))
+waiting for download
+FAIL SYNC 1 No serial data received.
+FAIL SYNC 2 No serial data received.
+FAIL SYNC 3 No serial data received.
+FAIL SYNC 4 No serial data received.
+FAIL SYNC 5 No serial data received.

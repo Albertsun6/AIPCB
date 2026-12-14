@@ -1,0 +1,17 @@
+N4X v1.1 ROM ELF override
+ESP-Emulator 1.5.0; esptool 4.5.1, no stub; virtual UART0
+Synthetic wafer 1.1 SHA256 bf7538b275d5bc7c84f047c88f4a1a78c08bf15a2baa85935bc9e77fda601959
+ESP-ROM:esp32c3-eco7-20230720
+0x2 control ROM readback, simulated chip revision 1.1
+Virtual DIS_USB_SERIAL_JTAG_DOWNLOAD_MODE 0
+ESP-ROM:esp32c3-eco7-20230720
+PASS 0xd READY, PING, ECHO, LED ON/OFF
+CONTROL ONLY 0x2
+REJECT damaged image, repeated software resets without READY
+ESP-ROM:esp32c3-eco7-20230720
+Build:Jul 20 2023
+rst:0x1 (POWERON),boot:0x2 (UART0_BOOT)
+wait uart0 download
+Took 0.00s to erase flash block
+PASS ROM MD5 after 265 blocks, awaiting emulator state save
+FLASH EQUAL, READY and PONG after restart uart-control

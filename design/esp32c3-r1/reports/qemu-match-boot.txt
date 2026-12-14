@@ -1,0 +1,10 @@
+TARGET 0x5 joint download
+N4X v1.1 ROM override
+QEMU emulator version 9.2.2 (esp_develop_9.2.2_20260417)
+Synthetic wafer SHA256 bf7538b275d5bc7c84f047c88f4a1a78c08bf15a2baa85935bc9e77fda601959
+0x2 control ROM readback, simulated chip revision (1, 1)
+ESP-ROM:esp32c3-eco7-20230720
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+Guru Meditation Error: Core 0 panic'ed (Load access fault)
+PC      : 0x4004e72a  RA      : 0x4004f54c  SP      : 0x3fcde6d0  GP      : 0x00000000
+FAIL missing b'AIPCB C3 R1 READY\r\n'

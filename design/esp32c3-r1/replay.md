@@ -34,6 +34,9 @@ python -m pip install platformio==6.2.0 esptool==4.5.1
 export PLATFORMIO_CORE_DIR="$work/pio"
 sh firmware/build.sh
 python -B firmware/check.py firmware/images
+python -B firmware/revision.py "$PLATFORMIO_CORE_DIR/packages/framework-arduinoespressif32/tools/sdk/esp32c3/sdkconfig"
+# 以下默认 ROM 仅供历史对照
+unset C3_ROM_DIR C3_ROM_ELF
 python -B firmware/emulate.py
 python -B firmware/emulate.py --uart-control
 python -B firmware/emulate.py --uart-control --probe
@@ -51,4 +54,58 @@ python -B firmware/emulate.py --probe
 - [Murata 型号清单](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/dynamic-model/component-list-d-mlcc-2506.ashx?cvid=20250805040419000000&la=en)核对基本料号。C1/C6/C7 为 0603 100 nF 50 V X7R，C3 为 0603 1 µF 16 V X7R，C2/C4/C5 为 0805 10 µF 16 V X5R。包装后缀、在售批次和实际偏压曲线须在冻结采购前再核。R1～R9 选 0603、1% 厚膜系列，例见 [499 Ω 原厂页](https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07499RL)。
 - 器件引脚按顶视图，重新对照实物方向标、贴装库零角、模组天线方向和稳压器裸焊盘。所有外部手册与模型均保持来源边界。
 
-另一实现使用 [ESP-Emulator v1.5.0](https://github.com/espressif/esp-emulator/blob/v1.5.0/docs/guides/FLASHING.md)。在上述构建副本和工具环境中设置 ESP_EMU 为校验后的 esp-emu 程序路径，执行 `python -B firmware/cross.py`。它只通过本机回环连接自己创建的虚拟 UART，检查冷启动和 20 次 0x5 握手。任一失败都会非零退出。当前版本未通过。
+## 复现实验与移植 · 从料号走到恢复
+
+先看[分组结果](evidence.md)，再在上述构建副本内单独运行各组。装好 [ESP-Emulator 1.5.0](https://github.com/espressif/esp-emulator/releases/tag/v1.5.0) 并用 ESP_EMU 指向程序，或将 esp-emu 放在 PATH。锁定版本，关闭自动更新。只创建本机回环虚拟 UART 和临时模拟闪存，脚本不接实物。以下模拟数据不是出厂 eFuse 文件，不得用于硬件。
+
+### 先确认 ROM 文件
+
+从[原厂发布](https://github.com/espressif/esp-rom-elfs/releases/tag/20260528)取得指定 ELF。只提取所需成员，[来源表](sources.csv)留存下载包散列。若校验失败立即停用该输入。记录中 ESP-Emulator 的默认 ROM 由工具包版本、包哈希和启动标识共同定位，未单独取得其内嵌 ROM 文件。
+
+```sh
+curl -fsSL https://github.com/espressif/esp-rom-elfs/releases/download/20260528/esp-rom-elfs-20260528.tar.gz -o "$work/rom.tar.gz"
+echo "caa463d3cbef2430a5a35847c1d9f2f152403b17a802050927ff60c8da54fe46  $work/rom.tar.gz" | shasum -a 256 -c -
+export C3_ROM_ELF="$work/esp32c3_rev101_rom.elf"
+tar -xOf "$work/rom.tar.gz" esp32c3_rev101_rom.elf > "$C3_ROM_ELF"
+echo "9495e1453f36f7eec4112714ea1dca22d77808776adffa93dda7dda4393e8336  $C3_ROM_ELF" | shasum -a 256 -c -
+python -B firmware/cross.py --identity
+python -B firmware/cross.py --identity --wafer 1.1
+```
+
+第一条读回默认 v0.3，第二条读回模拟 v1.1。修订字段按 [esptool 4.5.1](https://github.com/espressif/esptool/blob/v4.5.1/esptool/targets/esp32c3.py) 和[字段定义](https://github.com/espressif/esptool/blob/v4.5.1/espefuse/efuse/esp32c3/mem_definition.py)生成。在相同 336 字节临时模板中只改变模拟芯片修订位。用 0x2 独立进程读回字段后，再启动目标模式的新进程，核验 UART 上的 ROM 标识和 boot 值。这个对照无法证明完整出厂配置。QEMU 的默认修订另见[对应实现](https://github.com/espressif/qemu/blob/esp-develop-9.2.2-20260417/hw/nvram/esp32c3_efuse.c)。
+
+### 分别执行，每行留退出码和日志
+
+以下有预期失败，逐行运行，禁止将失败转成通过。若标识缺失或 ROM 不匹配，记录为无效试次并单列，不能计作协议失败。0x5 或 0x7 应出现联合下载提示并在 20 个全新实例都握手成功。每次探针收到提示后等约 10 ms。同一损坏镜像的恢复试验在一个下载实例内最多试五次，每次发送前等约 50 ms。这五次不能算作五个独立实例。宿主调度与虚拟时钟未锁定，次数只描述当次观测。
+
+```sh
+python -B firmware/cross.py --wafer 1.1
+python -B firmware/cross.py --wafer 1.1 --gpio3-high
+python -B firmware/cross.py --wafer 1.1 --recovery joint
+python -B firmware/cross.py --wafer 1.1 --recovery uart-control
+python -B firmware/cross.py --wafer 0.3
+python -B firmware/cross.py --wafer 1.1 --no-usb-control
+python -B firmware/cross.py
+python -B firmware/cross.py --recovery joint
+python -B firmware/cross.py --recovery uart-control
+env -u C3_ROM_ELF python -B firmware/cross.py --wafer 1.1
+env -u C3_ROM_ELF python -B firmware/cross.py
+```
+
+前两项正常启动和四组应答通过，随后均因同步数未达标退出非零。第三项损坏后进入联合模式但握手失败。第四项仅为 UART 专用控制，应见整片相等、重启 READY 及 PONG。其余试次用于分离版本和默认值。no-usb-control 只改变本地模拟 metadata 的 USB 下载允许位，不能关闭整个 USB 模型。无论结果如何，都不改变板级验收输入。
+
+### QEMU 文件格式诊断
+
+仅供比较。使用与构建相同的 RISC-V objcopy。早期 rev3 ELF 转换与工具自带 ROM 的长度及部分内容不同，因此下列 rev101 转换也不能预设可替换。默认 ROM 的历史命令见前文，转换版另在子 shell 运行，逐行记录。
+
+```sh
+mkdir -p "$work/romdir"
+"$PLATFORMIO_CORE_DIR/packages/toolchain-riscv32-esp/bin/riscv32-esp-elf-objcopy" -O binary "$C3_ROM_ELF" "$work/romdir/esp32c3-rom.bin"
+echo "6b7eb12b8f9249908bf8bcffe987a1f3f0ec4265cb7c23eb71638668e89b62b6  $work/romdir/esp32c3-rom.bin" | shasum -a 256 -c -
+C3_ROM_DIR="$work/romdir" python -B firmware/emulate.py
+C3_ROM_DIR="$work/romdir" python -B firmware/emulate.py --probe
+C3_ROM_DIR="$work/romdir" python -B firmware/emulate.py --wafer11
+C3_ROM_DIR="$work/romdir" python -B firmware/emulate.py --wafer11 --probe
+```
+
+QEMU 9.2.2 中变更模拟修订号前后均在正常启动时访问异常，另跑同步检查也未通过。只有原厂认可的加载布局和适配的联合模式外设可消除这项疑问。下版从精确后缀重新查证，保留早期失败和成功样本，按当版映像哈希、工具、可达绑带和出厂状态重分组。详见[讨论台账 D-011](../../docs/讨论记录.md)。
