@@ -1,0 +1,7 @@
+0x0 bootloader 12464 551199f81b3cc7d8dee7f7ec71679c499780a94aed306c39fda6351587918f01
+0x8000 partitions 3072 148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1
+0xe000 boot_app0 8192 f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0
+0x10000 firmware 271104 eced08d28520529a791ddac71321c5fdbeada664683bf7b8a3c165feaf643753
+REFUTED corrupt app accepted
+PASS ESP32-C3 4MB DIO 40MHz, checksum + SHA, partition ranges + MD5, offline reflash equality
+NOT TESTED ROM execution, OTA selection at runtime, radio, physical flash or UART.

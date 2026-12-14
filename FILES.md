@@ -1,8 +1,8 @@
 # 各版制品与记录
 
-[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions)
+[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions)
 
-整板 BOM、Gerber、钻孔、贴装与装配包尚未交付。试验板文件不适用于目标板。版本以 Git 提交与 [SHA-256 清单](SHA256SUMS) 为准。
+C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于目标板。版本以 Git 提交与 [SHA-256 清单](SHA256SUMS) 为准。
 
 ## .agents
 
@@ -43,9 +43,50 @@
 ## design/esp32c3-r1
 
 - [design/esp32c3-r1/README.md](design/esp32c3-r1/README.md)
+- [design/esp32c3-r1/assembly/all.csv](design/esp32c3-r1/assembly/all.csv)
+- [design/esp32c3-r1/assembly/assembly.pdf](design/esp32c3-r1/assembly/assembly.pdf)
+- [design/esp32c3-r1/assembly/copper.pdf](design/esp32c3-r1/assembly/copper.pdf)
+- [design/esp32c3-r1/assembly/schematic.pdf](design/esp32c3-r1/assembly/schematic.pdf)
+- [design/esp32c3-r1/assembly/smt.csv](design/esp32c3-r1/assembly/smt.csv)
+- [design/esp32c3-r1/bom.csv](design/esp32c3-r1/bom.csv)
+- [design/esp32c3-r1/cad/C3.kicad_sym](design/esp32c3-r1/cad/C3.kicad_sym)
+- [design/esp32c3-r1/cad/C3.pretty/B3F.kicad_mod](design/esp32c3-r1/cad/C3.pretty/B3F.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/C0603.kicad_mod](design/esp32c3-r1/cad/C3.pretty/C0603.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/C0805.kicad_mod](design/esp32c3-r1/cad/C3.pretty/C0805.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/DGN8.kicad_mod](design/esp32c3-r1/cad/C3.pretty/DGN8.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/H2.kicad_mod](design/esp32c3-r1/cad/C3.pretty/H2.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/H4.kicad_mod](design/esp32c3-r1/cad/C3.pretty/H4.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/H8.kicad_mod](design/esp32c3-r1/cad/C3.pretty/H8.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/LED0603.kicad_mod](design/esp32c3-r1/cad/C3.pretty/LED0603.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/MINI1.kicad_mod](design/esp32c3-r1/cad/C3.pretty/MINI1.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/R0603.kicad_mod](design/esp32c3-r1/cad/C3.pretty/R0603.kicad_mod)
+- [design/esp32c3-r1/cad/C3.pretty/SO8.kicad_mod](design/esp32c3-r1/cad/C3.pretty/SO8.kicad_mod)
+- [design/esp32c3-r1/cad/c3.kicad_pcb](design/esp32c3-r1/cad/c3.kicad_pcb)
+- [design/esp32c3-r1/cad/c3.kicad_pro](design/esp32c3-r1/cad/c3.kicad_pro)
+- [design/esp32c3-r1/cad/c3.kicad_sch](design/esp32c3-r1/cad/c3.kicad_sch)
+- [design/esp32c3-r1/cad/c3.xml](design/esp32c3-r1/cad/c3.xml)
+- [design/esp32c3-r1/cad/fp-lib-table](design/esp32c3-r1/cad/fp-lib-table)
+- [design/esp32c3-r1/cad/sym-lib-table](design/esp32c3-r1/cad/sym-lib-table)
+- [design/esp32c3-r1/export.sh](design/esp32c3-r1/export.sh)
+- [design/esp32c3-r1/fab/c3-B_Cu.gbr](design/esp32c3-r1/fab/c3-B_Cu.gbr)
+- [design/esp32c3-r1/fab/c3-B_Mask.gbr](design/esp32c3-r1/fab/c3-B_Mask.gbr)
+- [design/esp32c3-r1/fab/c3-Edge_Cuts.gbr](design/esp32c3-r1/fab/c3-Edge_Cuts.gbr)
+- [design/esp32c3-r1/fab/c3-F_Cu.gbr](design/esp32c3-r1/fab/c3-F_Cu.gbr)
+- [design/esp32c3-r1/fab/c3-F_Mask.gbr](design/esp32c3-r1/fab/c3-F_Mask.gbr)
+- [design/esp32c3-r1/fab/c3-F_Paste.gbr](design/esp32c3-r1/fab/c3-F_Paste.gbr)
+- [design/esp32c3-r1/fab/c3-F_Silkscreen.gbr](design/esp32c3-r1/fab/c3-F_Silkscreen.gbr)
+- [design/esp32c3-r1/fab/c3-In1_Cu.gbr](design/esp32c3-r1/fab/c3-In1_Cu.gbr)
+- [design/esp32c3-r1/fab/c3-In2_Cu.gbr](design/esp32c3-r1/fab/c3-In2_Cu.gbr)
+- [design/esp32c3-r1/fab/c3-job.gbrjob](design/esp32c3-r1/fab/c3-job.gbrjob)
+- [design/esp32c3-r1/fab/c3.drl](design/esp32c3-r1/fab/c3.drl)
+- [design/esp32c3-r1/firmware/check.py](design/esp32c3-r1/firmware/check.py)
 - [design/esp32c3-r1/firmware/platformio.ini](design/esp32c3-r1/firmware/platformio.ini)
 - [design/esp32c3-r1/firmware/src/main.cpp](design/esp32c3-r1/firmware/src/main.cpp)
 - [design/esp32c3-r1/firmware/src/protocol.h](design/esp32c3-r1/firmware/src/protocol.h)
+- [design/esp32c3-r1/firmware/test.cpp](design/esp32c3-r1/firmware/test.cpp)
+- [design/esp32c3-r1/reports/drc.json](design/esp32c3-r1/reports/drc.json)
+- [design/esp32c3-r1/reports/erc.txt](design/esp32c3-r1/reports/erc.txt)
+- [design/esp32c3-r1/reports/images.txt](design/esp32c3-r1/reports/images.txt)
 
 ## design/power-review
 

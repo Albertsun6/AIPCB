@@ -1,15 +1,15 @@
 # AIPCB · ESP32-C3-MINI-1 最小系统板
 
-**[打开交互看板](https://albertsun6.github.io/AIPCB/)** · [双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions)
+**[打开交互看板](https://albertsun6.github.io/AIPCB/)** · [双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions)
 
 **开发中 · 尚未通过整板数字验收，不可投产。** 公开版按里程碑同步。[ADR-0018](docs/adr/0018-首板改用ESP32-C3模组.md) 冻结 RK3588，分开验收。
 
-|2026-12-14 · 2.1.1|核对引脚与封装|
+|2026-12-14 · 4.1|供电及热裕量|
 |---|---|
-|当前|正在核对模组、电源、串口与按键封装并构建程序。|
-|阻塞|需独立核查引脚与固件。|
-|下一步|绘制同版 KiCad 图板。|
-|完成标准|官方封装尺寸、针脚和旋转方向可逐项核对。|
+|当前|独立评审指出慢上电、瞬断与串口带电拔插风险。|
+|阻塞|板级热阻和瞬态压降无实测。|
+|下一步|复算角点并执行反例。|
+|完成标准|核输入范围、压差和结温限制。|
 
 [当前目标](GOAL-ESP32-C3.md) · [双环看板](看板.md) · [公开网页](https://albertsun6.github.io/AIPCB/) · [R1 工程](design/esp32c3-r1/README.md) · [设计决策](docs/adr/README.md) · [经验待审](docs/讨论记录.md) · [发布说明](publication/README.md)
 

@@ -33,13 +33,13 @@
         },
         {
           "name": "原理图与固件",
-          "status": "进行中",
-          "progress": "正在核对模组、电源、串口与按键封装并构建程序。",
-          "need": "需独立核查引脚与固件。",
-          "action": "绘制同版 KiCad 图板。",
+          "status": "分项核对",
+          "progress": "原理图 25 器件，ERC 零违规，应用构建并校验。",
+          "need": "功能端点和方向待独立回读。",
+          "action": "对照原厂图纸。",
           "output": "工程、原生网表与源码",
           "criteria": "引脚与网络逐项一致，固件构建完成。",
-          "current": true,
+          "current": false,
           "tasks": [
             {
               "number": "2.1",
@@ -51,15 +51,15 @@
                 {
                   "number": "2.1.1",
                   "name": "核对引脚与封装",
-                  "status": "进行中",
+                  "status": "分项核对",
                   "criteria": "官方封装尺寸、针脚和旋转方向可逐项核对。",
-                  "current": true,
+                  "current": false,
                   "children": []
                 },
                 {
                   "number": "2.1.2",
                   "name": "完整绘图与 ERC",
-                  "status": "待做",
+                  "status": "已完成",
                   "criteria": "全板原理图、库和网表可重开且 ERC 清零。",
                   "current": false,
                   "children": []
@@ -69,7 +69,7 @@
             {
               "number": "2.2",
               "name": "构建测试固件",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "生成正确芯片、容量和模式的映像。",
               "current": false,
               "children": []
@@ -78,10 +78,10 @@
         },
         {
           "name": "布局布线",
-          "status": "待做",
-          "progress": "选板边放置天线。",
-          "need": "未核铜面与地回流。",
-          "action": "布置接头和走线。",
+          "status": "分项核对",
+          "progress": "48 × 41 mm 四层已布通，DRC、未连、图板差异均为零。",
+          "need": "天线位置与过孔须独立核实。",
+          "action": "交叉核对输出几何。",
           "output": "PCB 与库",
           "criteria": "图板一致且无违规、无未连。",
           "current": false,
@@ -89,7 +89,7 @@
             {
               "number": "3.1",
               "name": "完成布局与布线",
-              "status": "待做",
+              "status": "分项核对",
               "criteria": "天线越过边缘且电源回流有依据。",
               "current": false,
               "children": []
@@ -97,7 +97,7 @@
             {
               "number": "3.2",
               "name": "复核原生 DRC",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "无未连线和未处置错误。",
               "current": false,
               "children": []
@@ -106,20 +106,20 @@
         },
         {
           "name": "数字验证",
-          "status": "待做",
-          "progress": "按原厂条件制定。",
-          "need": "缺本板验证记录。",
-          "action": "构造最差工况。",
+          "status": "进行中",
+          "progress": "独立评审指出慢上电、瞬断与串口带电拔插风险。",
+          "need": "板级热阻和瞬态压降无实测。",
+          "action": "复算角点并执行反例。",
           "output": "数字报告",
           "criteria": "三条路径和约束有独立判定。",
-          "current": false,
+          "current": true,
           "tasks": [
             {
               "number": "4.1",
               "name": "供电及热裕量",
-              "status": "待做",
+              "status": "进行中",
               "criteria": "核输入范围、压差和结温限制。",
-              "current": false,
+              "current": true,
               "children": []
             },
             {
@@ -150,10 +150,10 @@
         },
         {
           "name": "制造与装配",
-          "status": "待做",
-          "progress": "等待同版板文件。",
-          "need": "未核实导出数据。",
-          "action": "由 KiCad 输出后独立回读。",
+          "status": "分项核对",
+          "progress": "已输出九层 Gerber、钻孔及装配文件。",
+          "need": "需独立回读。",
+          "action": "核对焊盘、孔和贴装。",
           "output": "制造资料",
           "criteria": "层、孔、贴装和物料逐项对照。",
           "current": false,
@@ -161,7 +161,7 @@
             {
               "number": "5.1",
               "name": "输出装配及制造文件",
-              "status": "待做",
+              "status": "已完成",
               "criteria": "同版导出齐全。",
               "current": false,
               "children": []
