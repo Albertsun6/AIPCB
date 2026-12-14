@@ -55,10 +55,16 @@
 |同一 rev101，工具默认设置|0xD 通过|[0x5，0/20](reports/cross-v11.txt)|[读回仍为 v0.3](reports/identity.txt)。[损坏后无应答](reports/recovery-v11.txt)，[专用对照成功](reports/control-v11.txt)。|
 |ESP-Emulator 默认 ROM，模拟 v1.1|0xD 通过|[0x5，0/20](reports/oldrom-wafer11.txt)，访问异常|故意让旧 ROM 与模拟修订不匹配，错误表现改变。|
 |ESP-Emulator 默认 ROM，默认修订|0xD 通过|[0x5，0/20](reports/cross.txt)，访问异常|旧基线，没有覆盖 N4X。|
-|QEMU 9.2.2，rev101 转换，模拟 v1.1|[0xD 访问异常](reports/qemu-match-boot.txt)|[0x5，0/20](reports/qemu-match-sync.txt)，访问异常|0x2 预检读回 v1.1。转换文件未证明与仿真器所需 ROM 布局一致。|
-|QEMU 9.2.2，rev101 转换，默认修订|[未到 READY](reports/qemu-v11-boot.txt)|[0x5，0/20](reports/qemu-v11-sync.txt)|故障在加载适配未确认的组合中出现。|
-|QEMU 9.2.2，默认 ROM|[0xD 通过](reports/rom.txt)，含错误后应答|[0x5，13/20](reports/sync-target.txt)|[早期完整恢复](reports/rom-first.txt)和后续单次成功保留供回归。|
+|ESP-Emulator 1.5.0，rev101，原厂脚本生成模拟 v1.1|0xD 通过|[0x5，0/20](reports/vendor-sync.txt)|[破坏后 5 次无应答](reports/vendor-recovery.txt)，使用工具的默认虚拟地址与校准标志。|
+|QEMU 9.2.2，20261109，rev101 转换，模拟 v1.1|[冷启访问异常](reports/qemu-nov-boot.txt)|[0x5，0/20](reports/qemu-nov-sync.txt)|同一构建的[默认 ROM](reports/qemu-nov-stock.txt) 2/20，只测同步。|
+|QEMU 9.2.2，20260417，rev101 转换，模拟 v1.1|[0xD 访问异常](reports/qemu-match-boot.txt)|[0x5，0/20](reports/qemu-match-sync.txt)，访问异常|0x2 预检读回 v1.1。转换文件未证明与仿真器所需 ROM 布局一致。|
+|QEMU 9.2.2，20260417，rev101 转换，默认修订|[未到 READY](reports/qemu-v11-boot.txt)|[0x5，0/20](reports/qemu-v11-sync.txt)|故障在加载适配未确认的组合中出现。|
+|QEMU 9.2.2，20260417，默认 ROM|[0xD 通过](reports/rom.txt)，含错误后应答|[0x5，13/20](reports/sync-target.txt)|[早期完整恢复](reports/rom-first.txt)和后续单次成功保留供回归。|
 |QEMU 9.0.0，同一默认 ROM|本次只比较同步|[0x5，6/20](reports/sync-9.0.txt)|仅变更仿真器版本就观察到不同计数。未固定宿主时序，不能推断概率。|
+
+**对照原厂工具**　[模拟器说明](https://github.com/espressif/esp-emulator/blob/v1.5.0/docs/guides/CLI.md)的示例默认值与本次读回结果不同，以实际 ROM 读取为准。用同版 make-efuse 脚本分别生成包含默认虚拟地址和全零虚拟地址的 v1.1 文件。后一份与本项目 336 字节模拟输入完全相同。前一份只在地址字段有差异，冷启仍通过，联合模式仍无应答。它不包含实物出厂数据。
+
+**对照加载格式**　取同一发布包的 rev3 ELF 做可证伪测试。转换后与三套 QEMU 自带的相同 ROM 对比，重合区 1022 个字节不同，另外短 5432 字节，补零仍不相等。[比较记录](reports/rom-format.txt)也显示在两个 QEMU 9.2.2 构建上，rev101 转换版冷启错误地址落在 spi_dummy_len_fix 符号范围，各 20 次同步异常地址均落在 UartConnCheck 范围。该定位仅供模型适配排查。它不能证明 rev101 缺哪段数据，更不能据此拼接或修改原厂内容。
 
 **控制组能说明什么**　ESP-Emulator 用 rev101 和模拟 v1.1，在 [0x2](reports/match-control.txt) 将同一损坏应用写回 265 块，ROM MD5、整片内容、重启后 READY 和 PONG 均通过。QEMU 默认 ROM 的 [0x2 同步](reports/sync-control.txt)为 20/20，也有[写回样本](reports/uart-control.txt)。这能排查写回链和主机端协议，不能补上按键进入的联合模式。早期一次虚拟端口接入过迟，只收到启动末段，未确认 ROM 标识即停止，未计入上述握手样本。
 

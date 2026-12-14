@@ -20,3 +20,5 @@ RC0603FR-07499RL.data.pdf,https://yageogroup.com/component-documentation/downloa
 esp-emu-1.5.0-aarch64-apple-darwin.tar.gz,https://github.com/espressif/esp-emulator/releases/download/v1.5.0/esp-emu-1.5.0-aarch64-apple-darwin.tar.gz,92be71a6952934ce0c44dd96754fe94b30156b3e7212edd185ad48de076f3336
 ar2024-009_en.pdf,https://documentation.espressif.com/ar2024-009_en.pdf,0a75c84b1df1164bb8e31a535f48e433f9064cfd344725eec13829656448be42
 esp-rom-elfs-20260528.tar.gz,https://github.com/espressif/esp-rom-elfs/releases/download/20260528/esp-rom-elfs-20260528.tar.gz,caa463d3cbef2430a5a35847c1d9f2f152403b17a802050927ff60c8da54fe46
+latestq.tar.xz,https://github.com/espressif/qemu/releases/download/esp-develop-9.2.2-20261109/qemu-riscv32-softmmu-esp_develop_9.2.2_20261109-aarch64-apple-darwin.tar.xz,18b6b9dc75463abce3a2f4c41feb93cc3c400938ced7d60e2cd7634622e250d7
+make-efuse.py,https://raw.githubusercontent.com/espressif/esp-emulator/v1.5.0/tools/make-efuse.py,5685ff8ab7f32471beeacee820377e86645b913bb870a1be107685dfc0d88d44

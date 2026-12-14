@@ -1,0 +1,8 @@
+rev 3 raw bytes 387784 SHA256 3336ae473a063be8dae6790bd45fee4506f2cf273aa36f3dfd9e0495ecb665cc
+QEMU default 393216 bytes. Overlap mismatch 1022 range 0x59590 0x59ac0
+Extra tail 5432 bytes, nonzero 3258
+REFUTED: converting the earlier ELF yields the bundled ROM, even with zero padding.
+rev 101 raw bytes 388288 SHA256 6b7eb12b8f9249908bf8bcffe987a1f3f0ec4265cb7c23eb71638668e89b62b6
+Observed in both QEMU builds: boot 0x4004e72a within spi_dummy_len_fix samples per build 1
+Observed in both QEMU builds: sync 0x4004ce00 within UartConnCheck samples per build 20
+Only symbol ranges and a conversion counterexample. No cause or native v1.1 ROM equivalence inferred.

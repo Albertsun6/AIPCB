@@ -18,6 +18,8 @@ args=parser.parse_args()
 spi=15 if args.gpio3_high else 13
 joint=7 if args.gpio3_high else 5
 assert spi & 13 == 13 and joint & 13 == 5
+fixture=os.getenv('C3_EMU_PROFILE')
+if fixture:assert args.wafer=='1.1' and not args.no_usb_control and os.getenv('C3_ROM_ELF')
 if args.no_usb_control:assert args.wafer=='1.1' and os.getenv('C3_ROM_ELF') and not args.recovery
 assert not (args.identity and args.recovery)
 
@@ -69,6 +71,12 @@ with tempfile.TemporaryDirectory() as tmp:
         fields[24+12:24+16]=(minor<<18).to_bytes(4,'little')
         fields[24+20:24+24]=(major<<24).to_bytes(4,'little')
         fields[48+16]=1
+        if fixture:
+            official=Path(fixture).read_bytes()
+            assert hashlib.sha256(official).hexdigest()=='7c19efa6ecf5025a7ba704ad5428de040ba77698e837d56f2cc96eff76cb9a42'
+            fields[24:30]=official[24:30]
+            assert fields==official
+            print('ESP-Emulator v1.5.0 make-efuse virtual profile, default simulated MAC')
         if args.no_usb_control:
             print('CONTROL ONLY: temporary virtual metadata with USB download disabled')
             fields[16]=16

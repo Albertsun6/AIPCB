@@ -52,7 +52,7 @@ sh firmware/build.sh
 python -B firmware/check.py firmware/images
 python -B firmware/revision.py "$PLATFORMIO_CORE_DIR/packages/framework-arduinoespressif32/tools/sdk/esp32c3/sdkconfig"
 # 以下默认 ROM 仅供历史对照
-unset C3_ROM_DIR C3_ROM_ELF
+unset C3_ROM_DIR C3_ROM_ELF C3_EMU_PROFILE
 python -B firmware/emulate.py
 python -B firmware/emulate.py --uart-control
 python -B firmware/emulate.py --uart-control --probe
@@ -124,4 +124,29 @@ C3_ROM_DIR="$work/romdir" python -B firmware/emulate.py --wafer11
 C3_ROM_DIR="$work/romdir" python -B firmware/emulate.py --wafer11 --probe
 ```
 
-QEMU 9.2.2 中变更模拟修订号前后均在正常启动时访问异常，另跑同步检查也未通过。只有原厂认可的加载布局和适配的联合模式外设可消除这项疑问。下版从精确后缀重新查证，保留早期失败和成功样本，按当版映像哈希、工具、可达绑带和出厂状态重分组。详见[讨论台账 D-011](../../docs/讨论记录.md)。
+QEMU 9.2.2 中变更模拟修订号前后均在正常启动时访问异常，另跑同步检查也未通过。下一次需核对加载布局及联合模式的 UART0、USB 外设实现。下版从精确后缀重新查证，保留早期失败和成功样本，按当版映像哈希、工具、可达绑带和出厂状态重分组。详见[讨论台账 D-011](../../docs/讨论记录.md)。
+
+### 原厂配置与第二个 QEMU 9.2.2 构建
+
+[原厂临时配置工具](https://github.com/espressif/esp-emulator/blob/v1.5.0/tools/make-efuse.py)只在空目录生成供模拟器读取的文件。检查代码与哈希后运行，未向任何物理设备写入。cross.py 接受指定散列的默认模拟配置，另核对除模拟地址外的全部内容。以下各组分开执行，带 ROM 下载的目标命令当前预期非零，前置校验若失败应中止该组。
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/espressif/esp-emulator/v1.5.0/tools/make-efuse.py -o "$work/make-efuse.py"
+echo "5685ff8ab7f32471beeacee820377e86645b913bb870a1be107685dfc0d88d44  $work/make-efuse.py" | shasum -a 256 -c -
+python -IB "$work/make-efuse.py" --chip esp32c3 --chip-rev 1.1 -o "$work/sim11.efuse"
+python -IB "$work/make-efuse.py" --chip esp32c3 --chip-rev 1.1 --mac 00:00:00:00:00:00 -o "$work/zero11.efuse"
+shasum -a 256 "$work/sim11.efuse" "$work/zero11.efuse"
+C3_EMU_PROFILE="$work/sim11.efuse" python -B firmware/cross.py --wafer 1.1
+C3_EMU_PROFILE="$work/sim11.efuse" python -B firmware/cross.py --wafer 1.1 --recovery joint
+```
+
+保持 C3_ROM_ELF 不变，勿全局设置 C3_EMU_PROFILE。两个散列分别见[原厂脚本组](reports/vendor-sync.txt)及[模拟 v1.1 组](reports/match-sync.txt)。误把全零地址文件作为原厂脚本默认组输入会被拒绝。
+
+将 QEMU 指向 [9.2.2 20261109](https://github.com/espressif/qemu/releases/tag/esp-develop-9.2.2-20261109) 的 qemu-system-riscv32，在该版本和 20260417 两个版本都保留 rev101 转换试验记录。下列最后一条命令只比较公开文件与报告中的程序计数器范围。若发行包目录不同，按实际位置指定工具自带的 ROM 文件。
+
+```sh
+env -u C3_ROM_DIR python -B firmware/emulate.py --probe
+C3_ROM_DIR="$work/romdir" python -B firmware/emulate.py --wafer11
+C3_ROM_DIR="$work/romdir" python -B firmware/emulate.py --wafer11 --probe
+python -B firmware/rom_format.py "$work/rom.tar.gz" "$(dirname "$QEMU")/../share/qemu/esp32c3-rom.bin" "$PLATFORMIO_CORE_DIR/packages/toolchain-riscv32-esp/bin"
+```
