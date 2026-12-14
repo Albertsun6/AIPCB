@@ -32,3 +32,9 @@
 在 [0fd7510](https://github.com/Albertsun6/AIPCB/commit/0fd75107e7b9875a47b9f05b2d7798434fbeb8ab) 更正 N4X 模拟修订适用性。匿名下载对照 286 项仓库清单与 92 项 R1 清单，全部相同。另核 16 份源文件和制品、24 个网页入口。手机宽度 360 px 下 12 个阶段和 28 个任务均显示验收文字。公开 state.json 与本次导出一致。[清单检查](https://github.com/Albertsun6/AIPCB/actions/runs/49192253089)和 [Pages](https://github.com/Albertsun6/AIPCB/actions/runs/49192252043) 成功，不能据此关闭联合下载与电源验证项。
 
 从 [a869836 的公开压缩包](https://github.com/Albertsun6/AIPCB/archive/a8698363f62ffc481a5f31c0bb2cd61a146fa27b.zip) 匿名取回 289 项仓库清单和 95 项 R1 清单，逐文件校验后仅提取 R1 受控文件。在空目录按[重建步骤](../design/esp32c3-r1/replay.md)重新出图和制造资料，比较报告与独立回读输出均与公开记录逐字节一致。另抽取 19 份原始文件单独核验，24 个入口和网页任务交互均通过。[主分支检查](https://github.com/Albertsun6/AIPCB/actions/runs/49192812785)和 [Pages 部署](https://github.com/Albertsun6/AIPCB/actions/runs/49192811340)成功。后续 ROM 诊断不改变该版铜层、物料或固件。
+
+## E1 电气和外设证据
+
+从 [78f756c](https://github.com/Albertsun6/AIPCB/commit/78f756ccf829a9df368b81f1a2e18ec840d23b88) 匿名下载完整快照并核对 312 项仓库清单、102 项 R1 清单与 16 份 E1 原始文件。使用公开脚本，在空目录重算[电气预算与复位电路](../design/esp32c3-e1/README.md)，从固定摘要的三份外取资料重新读图。三份结果均与快照一致。公开网页首批 26 个入口可读，360 px 视口打开 12 个阶段和 37 条任务。[清单 CI](https://github.com/Albertsun6/AIPCB/actions/runs/49196670401)和 [Pages 部署](https://github.com/Albertsun6/AIPCB/actions/runs/49196669036)成功。
+
+[PR #2](https://github.com/Albertsun6/AIPCB/pull/2) 单独提交 E1 只读 CI。[远端实跑](https://github.com/Albertsun6/AIPCB/actions/runs/49196851122)重算纯 Python 预算、检查存档并在临时副本中将 0x5 的 50 ms 样本改为虚构的 8 帧应答。快照断言确实拒绝改动。[公开文件检查](https://github.com/Albertsun6/AIPCB/actions/runs/49196851081)另行通过。此提案暂未合并。自动检查未运行模拟器、PDF 读图或 ngspice。跨模型复核结果见 [E1](../design/esp32c3-e1/README.md)和[联合下载诊断](../design/esp32c3-e1/uart.md)，GitHub 未有独立批准。

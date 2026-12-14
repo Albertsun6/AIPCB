@@ -1,15 +1,15 @@
 # AIPCB · ESP32-C3-MINI-1 最小系统板
 
-**[打开交互看板](https://albertsun6.github.io/AIPCB/)** · [双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [E1 电气](design/esp32c3-e1/README.md) · [UART 诊断](design/esp32c3-e1/uart.md) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/1)
+**[打开交互看板](https://albertsun6.github.io/AIPCB/)** · [双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [E1 电气](design/esp32c3-e1/README.md) · [UART 诊断](design/esp32c3-e1/uart.md) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [协议 PR](https://github.com/Albertsun6/AIPCB/pull/1) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/2)
 
 **开发中 · 尚未通过整板数字验收，不可投产。** 公开版按里程碑同步。[ADR-0018](docs/adr/0018-首板改用ESP32-C3模组.md) 冻结 RK3588，分开验收。
 
-|2026-12-14 · 6.1.2|E1 证据发布|
+|2026-12-14 · 4.4.3|联合下载与恢复复验|
 |---|---|
-|当前|R1 的 102 项清单不变，E1 已在独立目录复算。|
-|阻塞|原生 Project 仍缺 project 权限。|
-|下一步|同步证据与待审记录，匿名取回复算。|
-|完成标准|匿名取回电气计算、寄存器和程序并复算。|
+|当前|E1 已发布。两种输入收齐字节，自动波特率计数未变，联合模式未应答。|
+|阻塞|尚缺 v1.1 联合下载外设模型。电容、热和反灌缺上界，300 ms 慢升仍提前。|
+|下一步|核对 FIFO 与边沿时序及 USB 仲裁，补电气保证后复验。|
+|完成标准|验证 v1.1 和按键对应的联合模式，20/20 同步，损坏后写回并重启应答。|
 
 [当前目标](GOAL-ESP32-C3.md) · [双环看板](看板.md) · [公开网页](https://albertsun6.github.io/AIPCB/) · [R1 工程](design/esp32c3-r1/README.md) · [E1 电气与外设验证](design/esp32c3-e1/README.md) · [设计决策](docs/adr/README.md) · [经验待审](docs/讨论记录.md) · [发布说明](publication/README.md)
 

@@ -107,12 +107,12 @@
         {
           "name": "数字验证",
           "status": "待证据",
-          "progress": "E1 复核电容、桥端和复位。两路输入收齐字节，边沿计数仍不变。",
-          "need": "300 ms 慢升反例、断电注入、有效电容界限和联合下载未解决。",
-          "action": "补适用电气保证和可观测 UART 模型，再按 0x5、0x7 分组复验。",
+          "progress": "E1 已发布。两种输入收齐字节，自动波特率计数未变，联合模式未应答。",
+          "need": "尚缺 v1.1 联合下载外设模型。电容、热和反灌缺上界，300 ms 慢升仍提前。",
+          "action": "核对 FIFO 与边沿时序及 USB 仲裁，补电气保证后复验。",
           "output": "数字报告",
           "criteria": "三条路径和约束有独立判定。",
-          "current": false,
+          "current": true,
           "tasks": [
             {
               "number": "4.1",
@@ -217,7 +217,7 @@
                   "name": "联合下载与恢复复验",
                   "status": "待证据",
                   "criteria": "验证 v1.1 和按键对应的联合模式，20/20 同步，损坏后写回并重启应答。",
-                  "current": false,
+                  "current": true,
                   "children": []
                 },
                 {
@@ -263,17 +263,17 @@
         {
           "name": "公开交付",
           "status": "分项核对",
-          "progress": "R1 的 102 项清单不变，E1 已在独立目录复算。",
-          "need": "原生 Project 仍缺 project 权限。",
-          "action": "同步证据与待审记录，匿名取回复算。",
+          "progress": "匿名核对 312 项清单和 16 份 E1 文件，复算一致。PR #2 拦住假应答。",
+          "need": "原生 Project 缺 project 权限。两份 PR 均未获独立批准。",
+          "action": "有权限后关联公开 Project，复审 CI 提案。",
           "output": "公开链接与清单",
           "criteria": "免登录回读同版资料。",
-          "current": true,
+          "current": false,
           "tasks": [
             {
               "number": "6.1",
               "name": "公开版本与入口",
-              "status": "分项核对",
+              "status": "已完成",
               "criteria": "匿名核对仓库和网页。",
               "current": false,
               "children": [
@@ -288,9 +288,9 @@
                 {
                   "number": "6.1.2",
                   "name": "E1 证据发布",
-                  "status": "分项核对",
+                  "status": "已完成",
                   "criteria": "匿名取回电气计算、寄存器和程序并复算。",
-                  "current": true,
+                  "current": false,
                   "children": []
                 }
               ]
@@ -381,9 +381,9 @@
         {
           "name": "异构复核",
           "status": "已完成",
-          "progress": "两模型复核，串口边界变体由漏检转为检出。",
-          "need": "无 GitHub 独立批准。",
-          "action": "检查对应工程项。",
+          "progress": "电气与 UART 两题均经独立模型复核，补测 1 s 慢升和三种同步延迟。",
+          "need": "GitHub 审批另计。",
+          "action": "有新外设模型再挑战因果。",
           "output": "证据与待审经验",
           "criteria": "记录模型和适用边界。",
           "current": false,
@@ -429,7 +429,7 @@
         {
           "name": "待审与发布",
           "status": "已完成",
-          "progress": "E1 补充 D-006、008、011，新增 D-014、015。",
+          "progress": "E1 补充 D-006、D-008、D-011，新增 D-014、D-015。",
           "need": "仍为候选待审。",
           "action": "下一板先复验适用条件。",
           "output": "证据与待审经验",
