@@ -25,3 +25,18 @@ jobs:
           if "$RUNNER_TEMP/bad" 2>"$RUNNER_TEMP/log"; then exit 1; fi
           grep -Fq 'strcmp' "$RUNNER_TEMP/log"
           echo 'Expected corrupted PONG rejected. Host parser only.'
+      - name: Check input capacity and kill a one-byte overrun mutant
+        working-directory: design/esp32c3-r1/firmware
+        shell: bash
+        run: |
+          set -eu
+          ulimit -c 0
+          flags=(-std=c++11 -Wall -Wextra -Werror -fsanitize=undefined,bounds -fno-sanitize-recover=all)
+          g++ "${flags[@]}" boundary.cpp -o "$RUNNER_TEMP/boundary"
+          "$RUNNER_TEMP/boundary"
+          mkdir -p "$RUNNER_TEMP/over/src"
+          cp boundary.cpp "$RUNNER_TEMP/over/"
+          sed 's/sizeof(buf)-1/sizeof(buf)/' src/protocol.h > "$RUNNER_TEMP/over/src/protocol.h"
+          g++ "${flags[@]}" "$RUNNER_TEMP/over/boundary.cpp" -o "$RUNNER_TEMP/overrun"
+          if "$RUNNER_TEMP/overrun" 2>"$RUNNER_TEMP/expected"; then exit 1; fi
+          grep -Fq 'index 32 out of bounds' "$RUNNER_TEMP/expected"
