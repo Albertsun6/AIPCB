@@ -1,0 +1,33 @@
+a0
+** Found 7 DRC violations **
+** Found 145 unconnected pads **
+** Found 0 Footprint errors **
+a1
+** Found 45 DRC violations **
+** Found 0 unconnected pads **
+** Found 0 Footprint errors **
+a2
+** Found 4 DRC violations **
+** Found 0 unconnected pads **
+** Found 0 Footprint errors **
+a3
+** Found 0 DRC violations **
+** Found 0 unconnected pads **
+** Found 0 Footprint errors **
+a4
+** Found 0 DRC violations **
+** Found 0 unconnected pads **
+** Found 0 Footprint errors **
+a5
+** Found 0 DRC violations **
+** Found 0 unconnected pads **
+** Found 0 Footprint errors **
+AssertionError: DYD pad centre
+C9 3300pF, U2 500us, HOLD 1.2862V/ms, Icap 0.7420+0.5179A, U1 1.8400A (-0.0400), J1 1.9436A (+0.0564)
+C9 3300pF, U2 550us, HOLD 1.2862V/ms, Icap 0.7420+0.4709A, U1 1.7929A (+0.0071), J1 1.8965A (+0.1035)
+C9 3300pF, U2 500us, HOLD 1.2862V/ms, Icap 0.7420+0.5179A, U1 1.8400A (-0.0400), J1 1.9436A (+0.0564)
+AssertionError: insufficient startup margin
+R1 image challenged with R2 identity:
+    assert b'AIPCB C3 R2 READY' in data[65536] and b'PONG R2' in data[65536]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,21 @@
+REJECT M1 shifted inward 0.10mm
+PASS 61 lands vs Espressif, EP chamfer, antenna nominal overlap 0mm, nominal free gap 0.050 mm
+REJECT shared semantic swap RX/TX
+PASS pin intent 199 logical pins 55 nets including NC
+REJECT wrong UART variant
+REJECT U2 rotation +180
+PASS BOM and coordinates 53 / SMT 47
+REJECT C4 reversed
+REJECT sense tied to HOLD
+REJECT bridge bias reversed
+PASS orientation, SMT aperture count 187 component holes 24 vias 72
+REJECT missing L2
+REJECT wrong thermal chamfer, same envelope
+PASS U2 thermal land, mask, paste, offset and both chamfers
+NOTE Excellon G90 after %; second check reads absolute coordinates.
+Drill max per axis error 0.0005 mm
+REJECT first hole shifted 1um
+REJECT hole shifted 0.2mm
+PASS 9 layers; outline centerline 76 x 41 mm; drill 96 track segments 224
+REJECT open LED trace in rendered copper
+PASS 4-layer nominal polygon connectivity, independent from X2 labels; no fabrication tolerance model.

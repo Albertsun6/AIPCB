@@ -1,0 +1,42 @@
+bridge TX to U7 VT+ 1.87 VT- 0.84 margins H/L +0.515/+0.190V
+bridge TX to U7 VT+ 2.74 VT- 1.41 margins H/L -0.355/+0.760V
+M1 TX to U3 H/L +0.572/+0.462V
+M1 TX to U3 H/L -0.248/+1.082V
+U3 to U6 H/L +1.031/+0.650V; U7 to M1 RX +0.645V at 100uA
+10pF U3 input release via 504ohm 4.27ns/V near 2V. U6 input now driven; its edge still unknown.
+10pF U3 input release via 47470ohm 402.10ns/V near 2V. U6 input now driven; its edge still unknown.
+U6 released leakage 10uA high margin +0.528V
+U6 released leakage 250uA high margin -0.006V
+U6 low margin 0.150V. 0.55V point leaves -0.000V. Pull current ceiling 1.591mA.
+line 100pF rise 0.417us vs 0.868us, slack +0.451us
+line 500pF rise 2.084us vs 0.868us, slack -1.215us
+unplugged VIO 100pF under .84V after 5.296us for +5uA
+unplugged VIO 500pF under .84V after 26.479us for +5uA
+logic VIO TX -> RX 1 1 1
+logic VIO TX -> RX 1 0 0
+logic VIO TX -> RX 0 1 1
+logic VIO TX -> RX 0 0 1
+J2 100us 100pF/line load 3.813mA slack +16.187mA
+J2 100us 500pF/line load 3.855mA slack +16.145mA
+J2 0.05us 100pF/line load 24.593mA slack -4.593mA
+J2 0.05us 500pF/line load 107.753mA slack -87.753mA
+conditional 30uA to off V33 with R9 only 16.97mV; 3x5uA board-to-cable upper trial 15.00uA
+hypothetical 0.6V + 1ohm clamp, rail 0.300V injection 1.1772mA
+hypothetical 0.6V + 1ohm clamp, rail 3.181V injection 0.0000mA
+fall -20us peak mismatch 0.693V, U7 pin 3.465V, assumed 1k clamp in 100us 50.57nC
+fall +0us peak mismatch 0.000V, U7 pin 3.465V, assumed 1k clamp in 100us 94.94nC
+fall +20us peak mismatch 0.693V, U7 pin 3.465V, assumed 1k clamp in 100us 146.24nC
+rise -20us peak mismatch 0.693V, U7 pin 3.465V, assumed 1k clamp in 100us 146.24nC
+rise +0us peak mismatch 0.000V, U7 pin 3.465V, assumed 1k clamp in 100us 94.94nC
+rise +20us peak mismatch 0.693V, U7 pin 3.465V, assumed 1k clamp in 100us 50.57nC
+bridge offset -120us board/bridge exposed sample counts 0/80 (potential differences only)
+bridge offset -20us board/bridge exposed sample counts 0/80 (potential differences only)
+bridge offset +0us board/bridge exposed sample counts 0/0 (potential differences only)
+bridge offset +20us board/bridge exposed sample counts 84/0 (potential differences only)
+bridge offset +120us board/bridge exposed sample counts 84/0 (potential differences only)
+two 30mV returns exhaust 50mV budget by 10mV
+bridge TX rise at 4.64mA net and 100pF needs >=74.69ns (charge only)
+bridge TX rise at 4.64mA net and 500pF needs >=373.47ns (charge only)
+zero-at-zero adversary 1.259mA peak, 56.602nC, tail 0.000uA
+partial-power 0.6V clamp, floating rail and R9 560: 1.046mA -> 0.586V
+partial-power 0.6V clamp, floating rail and R9 565.6: 1.044mA -> 0.591V

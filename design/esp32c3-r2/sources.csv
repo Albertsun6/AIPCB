@@ -1,0 +1,29 @@
+input,URL,SHA256_or_access
+tps25947,https://www.ti.com/lit/ds/symlink/tps25947.pdf,8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4
+tlv757p,https://www.ti.com/lit/ds/symlink/tlv757p.pdf,fdbe6910bd18cade7163343995beae40029172c2ec531a940271f8e40eac24f0
+tps3703,https://www.ti.com/lit/ds/symlink/tps3703.pdf,cc65714774e50c97dca9a1bf094489b17350cc70fa16068880e108e320f8a6ea
+sn74lvc1g17,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,008258178704e94bd61b81ca2bf082cc16c0ba765e1afaab6a1019812e1b27b9
+sn74lvc1g07,https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf,771bc49a138ebfe0adbb87aeffbfab1112cb74a742da38323331dd085cdbc4b1
+sn74lvc1g97,https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf,e329ed48af78c08ebbb3be8954a1a44fc44741718c26281891e5ed0e5a17a943
+C9 GRM1885C1H472JA01D (Murata mirror),https://www.micro-semiconductor.com/datasheet/82-GRM1885C1H472JA01D.pdf,62a72ccb1fc47583d938f88b3f7f4caf5b24e089e225f11b251cc8fa1681370d
+C4 6SEPC470M NRFND,https://industrial.panasonic.com/ww/products/pt/os-con/models/6SEPC470M,HTML 2026-12-14
+RC0603FR-071K65L,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071K65L,4467b9beeb84de0ad014d1db96fb89427ec7834c4cb2a278cf1e230ab42af912
+RC0603FR-0726K1L,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0726K1L,98e7ce7f6386f8de0d3f3977e523fc7bf1edbec22bd847e97d0e001caa7fd4b9
+RC0603FR-072K2L,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K2L,8d53b950bcc9cece9817210e3ff3a3377cbca5af32606bffc25bd83d0a2dc0a7
+RC0603FR-0733KL,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0733KL,f136f3a3ac92ed920a2e25ca3e8c5e721467b6f71cb351b41de57c5fcf856ad7
+RC0603FR-0739KL,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0739KL,b2d3f5474a10c779c8adb87a64adc8356e400c0d3425ae684031ed6a54a787f1
+RC0603FR-07560RL,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07560RL,2f7bf5d64c48e9669adcdf74f6ac37b963826a5d3a29f1fe528586d3d3258524
+RC1206FR-07270RL,https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07270RL,9a2f7da204925b790bc28aca64f428148baaf23894f85b3fea718f63c5e714c2
+esp32-c3-mini-1.pdf,https://documentation.espressif.com/esp32-c3-mini-1_datasheet_en.pdf,bf5e94014aaf13d09be3e03dac458c1406a8d79810730bf90c70755960f958c6
+official.mod,https://raw.githubusercontent.com/espressif/kicad-libraries/d5b68fd9269c639b3a60681e00b91df33b4db4a3/footprints/Espressif.pretty/ESP32-C3-MINI-1.kicad_mod,f1899b54ab6c007d50e76334f3fb8f340a827bc1d26f1ba24003333c214a7626
+switch.pdf,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf,be9cf69e5f43fb7689448a2097c19858e5643c0e2e49cd77d018881543e27a1f
+TSW.data.pdf,https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf,264658121ff2dad25ebd6259e726b123bf1ea31f9145bc695607999181af028f
+light.pdf,https://www.micro-semiconductor.com/datasheet/24-LTST-C190KRKT.pdf,41e63179c31a9f95b74cca9500f8bda43d4517b479617b2f37be580e5ec29742
+RC0603FR-07100RL.data.pdf,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07100RL,b45c90b5272f828834bd5fcc17a3a28eba210d097b9b07443d32807a5c0cb2f5
+RC0603FR-0710KL.data.pdf,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL,dd18025f7e8d170c030355fd9465640b5df358684d88f17b9074359e4ef61d74
+RC0603FR-071KL.data.pdf,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL,729424e0546bcb70925ec73d8e461f495699796b7e317a2eda417ef4ad16416e
+RC0603FR-0747KL.data.pdf,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0747KL,7b7e23da4a9f801d1d297d40ff6f6f8efce696ca8994d2b57e551a52ec59105a
+RC0603FR-07499RL.data.pdf,https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07499RL,8d4ab449e169c3bb1c565552a6d7b8f6243e0f99ab6974dbc7ca9ed9d15d2cad
+GRM21BR61C106KE15L.pdf,https://app.mectronic.com/dsheet/GRM21BR61C106KE15K_MURATA.pdf,cbff15f882492b271b56fdd0d5db0c078c37f51006c38dc79092709062c5b6cc
+GRM188R71H104KA93D.pdf,https://pf.unikeyic.com/datasheet/44/b1/b56b/44b1b56b56c10755ed7757364bb2a9ce.pdf,55e47836e62f2b06400ad3670516239e56b9bc2a3ba75965097047f3231fd92a
+CP.pdf,https://cdn-learn.adafruit.com/assets/assets/000/111/712/original/cp2102n-datasheet.pdf,70ea7a01045ccfb0c69f35f37bd65160a1080b54169cac1806416e482c796b53

@@ -1,0 +1,30 @@
+name: C3 R2 evidence and fault regression
+on:
+  pull_request:
+    paths:
+      - 'design/esp32c3-r2/**'
+      - '.github/workflows/r2.yml'
+permissions:
+  contents: read
+jobs:
+  r2-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    defaults:
+      run:
+        working-directory: design/esp32c3-r2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check archive, negative fixtures and calculations
+        run: |
+          sha256sum -c SHA256SUMS
+          python3 -IB validate.py
+          sh firmware/mutations.sh
+      - name: Exercise transient and UART counterexamples (conditional models)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ngspice
+          ngspice -v
+          python3 -IB validate.py --spice

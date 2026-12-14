@@ -1,0 +1,7 @@
+r1 overhang 5.420, nominal gap 0.020, copper 0.280mm, sum 0.300
+r2 overhang 5.450, nominal gap 0.050, copper 0.250mm, sum 0.300
+cut 0.000 XY 0.000 datum 0.000 yaw 0.00deg -> gap +0.0500, Cu 0.2500, Cu spare to .2 +0.0500mm
+cut 0.020 XY 0.010 datum 0.000 yaw 0.10deg -> gap +0.0085, Cu 0.2300, Cu spare to .2 +0.0300mm
+cut 0.050 XY 0.050 datum 0.000 yaw 0.20deg -> gap -0.0731, Cu 0.2000, Cu spare to .2 +0.0000mm
+cut 0.100 XY 0.050 datum 0.150 yaw 0.50deg -> gap -0.3077, Cu 0.1500, Cu spare to .2 -0.0500mm
+REJECT simultaneous .05 cut, .05 placement and .20 finished copper clearance with straight edge

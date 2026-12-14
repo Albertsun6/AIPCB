@@ -1,0 +1,27 @@
+V33 auxiliary 30.982mA, module allocation 519.018mA, R9 5.676mA min
+VIN static 0.6192A, each bleed 0.0973W; HOLD reserve after U2 5mA, polymer and both supervisors 24.394mA
+Rtop 26100 rise 4.2069..4.4822V fall 3.8261..4.0902V
+Rtop 39000 rise 5.7014..6.0930V fall 5.1854..5.5603V
+input window recovery 4.8233..5.1733V, OVLO cannot guarantee HOLD <=5.5V under supply fault
+U2 3.21055..3.38945V, HOLD floor 3.88945V, monitor release 3.18336V, drop budget 27.185mV, trial spare -2.815mV
+U2 1.0647W, theta ceiling 79.83 K/W, U1 loss at 150mV 0.0901W
+theta 60.3 Tj 104.20C spare +20.80K, Imax 0.733A
+theta 92.5 Tj 138.48C spare -13.48K, Imax 0.473A
+C9 3300pF, U2 500us, HOLD 1.2862V/ms, Icap 0.7420+0.5179A, U1 1.8400A (-0.0400), J1 1.9436A (+0.0564)
+C9 4700pF, U2 550us, HOLD 0.9031V/ms, Icap 0.5210+0.4709A, U1 1.5718A (+0.2282), J1 1.6755A (+0.3245)
+C9 4700pF, U2 500us, HOLD 0.9031V/ms, Icap 0.5210+0.5179A, U1 1.6189A (+0.1811), J1 1.7226A (+0.2774)
+C9 4700pF, U2 250us, HOLD 0.9031V/ms, Icap 0.5210+1.0359A, U1 2.1369A (-0.3369), J1 2.2406A (-0.2406)
+U1 ramp 5.647ms, linear+rated load energy screen 17.18mJ, mean 3.041W
+U1 ramp 32.552ms, linear+rated load energy screen 56.97mJ, mean 1.750W
+raw simultaneous 1ms J1 3.885A, fault retry 2.2A + bleeds >2A
+C 28.2560uF 1.0us deficit 3.15285V: floor +152.85mV, high trip -5.25mV
+C 28.2560uF 6.0us deficit 3.06438V: floor +64.38mV, high trip -93.72mV
+C 28.2560uF 15.0us deficit 2.90512V: floor -94.88mV, high trip -252.98mV
+C 24.0176uF 1.0us deficit 3.14973V: floor +149.73mV, high trip -8.37mV
+C 24.0176uF 6.0us deficit 3.04564V: floor +45.64mV, high trip -112.46mV
+C 24.0176uF 15.0us deficit 2.85828V: floor -141.72mV, high trip -299.82mV
+6us: C to 3V 17.590uF, to trip 240.964uF; Tdischarge(V33 to .3V, R9 only) 104.781ms
+conditional EN CT 411.376..876.991ms, 1.0V POR requires 75.8uA at .25V vs test 15uA
+output forced 3.3->2V in 1us: 36.73A net at 28.256uF; low lead at trip -29.9139us, overdrive -30.0336us
+output forced 3.3->2V in 0.1us: 367.33A net at 28.256uF; low lead at trip -29.9914us, overdrive -30.0034us
+BLOCKED: overload, early reset, restart, hot corner, partial power and assembly remain separate gates.
