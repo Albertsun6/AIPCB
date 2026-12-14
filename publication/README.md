@@ -24,3 +24,7 @@
 [PR #1](https://github.com/Albertsun6/AIPCB/pull/1) 审查 C3 命令协议 CI。工作流只读，未使用付费评审。独立模型在最小公开材料上提出反例，和仓库协作者审批分开。PR 保留开放，不自批、不自动合并。主分支仍有公开清单校验，新增协议工作流通过 PR 实测，未自动启用于主分支。
 
 原生 GitHub Project 暂缺授权。GraphQL viewer.projectsV2 返回 INSUFFICIENT_SCOPES，连 title 的 read:project 权限都没有。仓库写入和 Pages 权限不能代替 Projects。需要账户本人给现有 GitHub CLI 授予 project 后，先查重，再创建或关联公开 AIPCB，把实际 PR 和任务加入，最后无登录复核。当前交付入口为网页和仓库。
+
+### 公开回读实证
+
+在 5d64a1b 快照用未携带登录凭据的下载重新计算仓库清单 266 项和当时 R1 清单 72 项，全部匹配。另直接对比 PCB、钻孔、装配 PDF、ROM 日志和验证文档，逐字节相同。浏览器 360 px 视口打开 12 个阶段、25 个任务与验收条目，无脚本或横向溢出错误。24 个匿名入口均可读，包括 [PR](https://github.com/Albertsun6/AIPCB/pull/1)、[检查](https://github.com/Albertsun6/AIPCB/actions/runs/49188193964)与制品页面。[主分支清单检查](https://github.com/Albertsun6/AIPCB/actions/runs/49190271293)和 [Pages 部署](https://github.com/Albertsun6/AIPCB/actions/runs/49190269639)成功。后续快照增加独立模拟器证据，文件总数以当版清单为准。

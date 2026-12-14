@@ -1,0 +1,23 @@
+ESP-Emulator 1.5.0; esptool 4.5.1, no stub; virtual UART0
+PASS 0xd READY, PING, ECHO, LED ON/OFF
+1 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+2 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+3 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+4 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+5 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+6 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+7 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+8 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+9 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+10 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+11 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+12 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+13 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+14 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+15 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+16 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+17 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+18 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+19 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+20 FAIL Invalid head of packet (0x47): Possible serial noise or corruption. load fault
+0x5 SYNC 0 / 20

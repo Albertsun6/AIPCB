@@ -21,7 +21,7 @@
 |路径|当前证据|
 |---|---|
 |闪存冷启与 UART0|[模拟器实跑](reports/rom.txt)到 READY，回读命令、错误和恢复后的应答。|
-|应用损坏后 ROM 恢复|完整写回有成功样本。[目标绑带](reports/sync-target.txt)同步 13/20，[UART 控制组](reports/sync-control.txt) 20/20。稳定性未通过。|
+|应用损坏后 ROM 恢复|完整写回有成功样本。[目标绑带](reports/sync-target.txt)同步 13/20，[UART 控制组](reports/sync-control.txt) 20/20。[独立模拟器](reports/cross.txt) 0/20。稳定性未通过。|
 |制造文件|[独立解析和断线注入](reports/readback.txt)通过设计名义几何，未包含制造误差与实物射频。|
 |供电和信号|[边界与 ngspice](reports/electrical.txt)按限定条件成立。具体瞬态、热和掉电参数未齐。|
 |协作与发布|[PR #1](https://github.com/Albertsun6/AIPCB/pull/1) 未合并。自动测试和跨模型意见分开记录。|

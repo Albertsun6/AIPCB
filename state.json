@@ -107,9 +107,9 @@
         {
           "name": "数字验证",
           "status": "分项核对",
-          "progress": "冷启、应答与恢复有完整样本。联合下载同步 13/20，对照组 20/20。",
-          "need": "目标绑带下 ROM 复跑失败，热阻、瞬态和掉电注入待证。",
-          "action": "用独立联合下载模型复验并核实电源边界。",
+          "progress": "程序冷启与应答通过。联合下载同步 13/20，另一模拟器 0/20。",
+          "need": "目标模式复跑失败，热阻、瞬态和掉电注入待证。",
+          "action": "核对 N4X 芯片修订、ROM 和联合下载模型，补电源边界。",
           "output": "数字报告",
           "criteria": "三条路径和约束有独立判定。",
           "current": true,
@@ -142,9 +142,34 @@
               "number": "4.4",
               "name": "冷启、应答及 ROM 恢复",
               "status": "分项核对",
-              "criteria": "目标绑带同步 20/20，损坏后写回并重启应答。",
-              "current": true,
-              "children": []
+              "criteria": "三条路径分别记录，失效不以对照组替代。",
+              "current": false,
+              "children": [
+                {
+                  "number": "4.4.1",
+                  "name": "闪存启动",
+                  "status": "已完成",
+                  "criteria": "两套模拟器从 0xD 走 ROM 到测试程序 READY。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.4.2",
+                  "name": "命令与应答",
+                  "status": "已完成",
+                  "criteria": "PING、ECHO、灯控制命令在虚拟 UART 上得到预期应答。",
+                  "current": false,
+                  "children": []
+                },
+                {
+                  "number": "4.4.3",
+                  "name": "联合下载与恢复复验",
+                  "status": "待证据",
+                  "criteria": "目标绑带同步 20/20，损坏后写回并重启应答。",
+                  "current": true,
+                  "children": []
+                }
+              ]
             }
           ]
         },
@@ -179,9 +204,9 @@
         {
           "name": "公开交付",
           "status": "分项核对",
-          "progress": "仓库和网页已公开，PR #1 已提，CI 已实测，跨模型意见单列。",
-          "need": "原生 Projects 尚缺授权。",
-          "action": "匿名回读最新整板文件和清单。",
+          "progress": "匿名回读 24 个入口，R1 发布清单已核，PR #1 两类 CI 通过。",
+          "need": "原生 GitHub Project 缺 project 权限。",
+          "action": "授权后查重并关联公开项目与 PR。",
           "output": "公开链接与清单",
           "criteria": "免登录回读同版资料。",
           "current": false,
@@ -189,7 +214,7 @@
             {
               "number": "6.1",
               "name": "公开版本与入口",
-              "status": "分项核对",
+              "status": "已完成",
               "criteria": "匿名核对仓库和网页。",
               "current": false,
               "children": []

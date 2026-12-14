@@ -50,3 +50,5 @@ python -B firmware/emulate.py --probe
 - [Lite-On LTST-C190KRKT](https://www.mouser.com/datasheet/2/239/LTST_C190KRKT-1141828.pdf) 的焊盘见文档第 7 页，镜像文件只留来源和哈希。LED 电流用 1 kΩ 约束，按正向压降为零的极端值上限 3.64 mA。未用 20 mA 下的光强保证小电流亮度。
 - [Murata 型号清单](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/dynamic-model/component-list-d-mlcc-2506.ashx?cvid=20250805040419000000&la=en)核对基本料号。C1/C6/C7 为 0603 100 nF 50 V X7R，C3 为 0603 1 µF 16 V X7R，C2/C4/C5 为 0805 10 µF 16 V X5R。包装后缀、在售批次和实际偏压曲线须在冻结采购前再核。R1～R9 选 0603、1% 厚膜系列，例见 [499 Ω 原厂页](https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07499RL)。
 - 器件引脚按顶视图，重新对照实物方向标、贴装库零角、模组天线方向和稳压器裸焊盘。所有外部手册与模型均保持来源边界。
+
+另一实现使用 [ESP-Emulator v1.5.0](https://github.com/espressif/esp-emulator/blob/v1.5.0/docs/guides/FLASHING.md)。在上述构建副本和工具环境中设置 ESP_EMU 为校验后的 esp-emu 程序路径，执行 `python -B firmware/cross.py`。它只通过本机回环连接自己创建的虚拟 UART，检查冷启动和 20 次 0x5 握手。任一失败都会非零退出。当前版本未通过。
