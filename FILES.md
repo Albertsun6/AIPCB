@@ -1,6 +1,6 @@
 # 各版制品与记录
 
-[双环任务](看板.md) · [阶段判据](docs/RK3588最小系统核心板.md) · [目标板 B1](design/rk3588-b1/README.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions)
+[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions)
 
 整板 BOM、Gerber、钻孔、贴装与装配包尚未交付。试验板文件不适用于目标板。版本以 Git 提交与 [SHA-256 清单](SHA256SUMS) 为准。
 
@@ -16,8 +16,11 @@
 
 - [01-方案排名.md](01-%E6%96%B9%E6%A1%88%E6%8E%92%E5%90%8D.md)
 - [02-atopile实测.md](02-atopile%E5%AE%9E%E6%B5%8B.md)
+- [GOAL-ESP32-C3.md](GOAL-ESP32-C3.md)
 - [GOAL-phase1.md](GOAL-phase1.md)
 - [README.md](README.md)
+- [RK3588-总纲.md](RK3588-%E6%80%BB%E7%BA%B2.md)
+- [RK3588-看板.md](RK3588-%E7%9C%8B%E6%9D%BF.md)
 
 ## boards
 
@@ -36,6 +39,13 @@
 - [dashboard/README.md](dashboard/README.md)
 - [dashboard/index.html](dashboard/index.html)
 - [dashboard/serve.py](dashboard/serve.py)
+
+## design/esp32c3-r1
+
+- [design/esp32c3-r1/README.md](design/esp32c3-r1/README.md)
+- [design/esp32c3-r1/firmware/platformio.ini](design/esp32c3-r1/firmware/platformio.ini)
+- [design/esp32c3-r1/firmware/src/main.cpp](design/esp32c3-r1/firmware/src/main.cpp)
+- [design/esp32c3-r1/firmware/src/protocol.h](design/esp32c3-r1/firmware/src/protocol.h)
 
 ## design/power-review
 
@@ -173,6 +183,7 @@
 - [docs/adr/0015-首版运行范围与工程委托.md](docs/adr/0015-%E9%A6%96%E7%89%88%E8%BF%90%E8%A1%8C%E8%8C%83%E5%9B%B4%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%A7%94%E6%89%98.md)
 - [docs/adr/0016-首阶段整板数字交付.md](docs/adr/0016-%E9%A6%96%E9%98%B6%E6%AE%B5%E6%95%B4%E6%9D%BF%E6%95%B0%E5%AD%97%E4%BA%A4%E4%BB%98.md)
 - [docs/adr/0017-公开交付与资料边界.md](docs/adr/0017-%E5%85%AC%E5%BC%80%E4%BA%A4%E4%BB%98%E4%B8%8E%E8%B5%84%E6%96%99%E8%BE%B9%E7%95%8C.md)
+- [docs/adr/0018-首板改用ESP32-C3模组.md](docs/adr/0018-%E9%A6%96%E6%9D%BF%E6%94%B9%E7%94%A8ESP32-C3%E6%A8%A1%E7%BB%84.md)
 - [docs/adr/README.md](docs/adr/README.md)
 - [docs/adr/模板.md](docs/adr/%E6%A8%A1%E6%9D%BF.md)
 - [docs/行业与复用.md](docs/%E8%A1%8C%E4%B8%9A%E4%B8%8E%E5%A4%8D%E7%94%A8.md)

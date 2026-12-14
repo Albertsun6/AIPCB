@@ -9,7 +9,7 @@ if not __debug__:
     raise SystemExit('Enable assertions')
 board=read_board((root/'看板.md').read_text())
 assert board==json.loads((root/'state.json').read_text())
-assert board['title'].startswith('RK3588 ')
+assert board['title'].startswith('ESP32-C3-MINI-1 ')
 for p in root.rglob('*.md'):
     if '.git' in p.parts: continue
     for link in re.findall(r'\]\(([^)]+)\)',p.read_text()):
