@@ -1,0 +1,128 @@
+Joint 0x5 SPI 0xd old
+QEMU emulator version 9.2.2
+READY, no PONG, first frame rejected [0, 23077565, 115200, 11111, 0, 0, 0] [[3701000, 40000000]]
+Joint 0x5 SPI 0xd direct
+QEMU emulator version 9.2.2
+N sensitivity requests 2 count 347 div16 5568
+Joint 0x5 SPI 0xd pilot
+QEMU emulator version 9.2.2
+1 requests 2 ACKs 8 rev 1.1 poll 159 346 346 693 693 off 24 159 div16 5552 pop 100
+E2 model 115200 40000000
+E2 clock 0 03400000
+E2 clock 0 03700000
+E2 divisor 0 5555
+E2 flush 0 0
+E2 flush 0 0
+E2 ep1-status 2
+E2 ep1-flush 31
+E2 filter 260
+E2 detect 1 0 0
+E2 poll 0 4095 4095 4095 4095
+E2 edge 14736904 0 1
+E2 edge 14797667 1 2
+E2 sampling 03700000 40000000
+E2 frame 0 14823709 115200 5555 1 1 2
+E2 edge 14823709 0 3
+E2 pop 1 1
+E2 poll 3 2429 1041 4095 3471
+E2 edge 14901834 1 4
+E2 frame 1 14910514 115200 5555 1 1 4
+E2 edge 14910514 0 5
+E2 edge 14945236 1 6
+E2 edge 14953916 0 7
+E2 edge 14988639 1 8
+E2 edge 14997319 0 9
+E2 edge 15023360 1 10
+E2 edge 15032041 0 11
+E2 edge 15049402 1 12
+E2 edge 15058082 0 13
+E2 edge 15075444 1 14
+E2 edge 15084124 0 15
+E2 edge 15162249 1 16
+E2 poll 21 693 346 1040 1040
+E2 poll 42 346 346 694 1040
+E2 poll 100 346 346 693 693
+E2 frame 23 16820224 115200 5555 1 6 152
+E2 pop 24 6
+E2 pop 24 5
+E2 pop 24 4
+E2 pop 24 3
+E2 pop 24 2
+E2 pop 24 1
+E2 poll 159 346 346 693 693
+E2 pulse 40 346
+E2 pulse 44 346
+E2 detect 0 24 159
+E2 divisor 24 5552
+E2 flush 24 0
+E2 frame 24 16907029 115200 5552 1 1 159
+E2 pop 45 1
+E2 frame 45 18729934 115200 5552 1 1 159
+E2 pop 46 1
+E2 frame 46 139863085 115200 5552 1 1 159
+E2 pop 91 1
+E2 frame 91 143769310 115200 5552 1 1 159
+sessions 1 / 1 first 0 / 1
+Joint 0x5 SPI 0xd sessions
+QEMU emulator version 9.2.2
+1 requests 2 ACKs 8 rev 1.1 poll 176 346 346 693 693 off 26 176 div16 5552 pop 100
+2 requests 2 ACKs 8 rev 1.1 poll 140 346 346 693 693 off 22 140 div16 5552 pop 100
+3 requests 2 ACKs 8 rev 1.1 poll 136 346 346 693 693 off 22 136 div16 5552 pop 100
+4 requests 2 ACKs 8 rev 1.1 poll 163 346 346 693 693 off 25 163 div16 5552 pop 100
+5 requests 2 ACKs 8 rev 1.1 poll 157 346 346 693 693 off 24 157 div16 5552 pop 100
+6 requests 2 ACKs 8 rev 1.1 poll 129 346 346 693 693 off 21 129 div16 5552 pop 100
+7 requests 2 ACKs 8 rev 1.1 poll 167 346 346 693 693 off 25 167 div16 5552 pop 100
+8 requests 2 ACKs 8 rev 1.1 poll 148 346 346 693 693 off 23 148 div16 5552 pop 100
+9 requests 2 ACKs 8 rev 1.1 poll 152 346 346 693 693 off 23 152 div16 5552 pop 100
+10 requests 2 ACKs 8 rev 1.1 poll 157 346 346 693 693 off 24 157 div16 5552 pop 100
+11 requests 2 ACKs 8 rev 1.1 poll 183 346 346 693 693 off 27 183 div16 5552 pop 100
+12 requests 2 ACKs 8 rev 1.1 poll 129 346 346 693 693 off 21 129 div16 5552 pop 100
+13 requests 2 ACKs 8 rev 1.1 poll 153 346 346 693 693 off 24 153 div16 5552 pop 100
+14 requests 2 ACKs 8 rev 1.1 poll 172 346 346 693 693 off 25 172 div16 5552 pop 100
+15 requests 2 ACKs 8 rev 1.1 poll 131 346 346 693 693 off 21 131 div16 5552 pop 100
+16 requests 2 ACKs 8 rev 1.1 poll 140 346 346 693 693 off 22 140 div16 5552 pop 100
+17 requests 2 ACKs 8 rev 1.1 poll 176 346 346 693 693 off 26 176 div16 5552 pop 100
+18 requests 2 ACKs 8 rev 1.1 poll 147 346 346 693 693 off 23 147 div16 5552 pop 100
+19 requests 2 ACKs 8 rev 1.1 poll 159 346 346 693 693 off 24 159 div16 5552 pop 100
+20 requests 2 ACKs 8 rev 1.1 poll 184 346 346 693 693 off 27 184 div16 5552 pop 100
+sessions 20 / 20 first 0 / 20
+Joint 0x5 SPI 0xd restore
+QEMU emulator version 9.2.2
+boot 0xd SPI_FAST_FLASH_BOOT, DIO, READY
+PING => PONG R1
+LED ON => OK ON
+ECHO 735b194 => 735b194
+LED OFF => OK OFF
+ECHO xxxxxxxxxxxxxxxxxxxxxxxxxxx => ERR
+PING => PONG R1
+REJECT corrupted app, at least two RTC_SW_SYS_RST and no READY
+Took 0.00s to erase flash block
+PASS ROM sync, erase and write 265 blocks, ROM MD5 matches
+requests 2 ACKs 8 rev 1.1 poll 129 346 346 693 693 off 21 129 div16 5552 pop 100
+PASS entire emulated flash matches pre-corruption copy
+boot 0xd SPI_FAST_FLASH_BOOT, DIO, READY
+PING => PONG R1
+LED ON => OK ON
+ECHO 735b194 => 735b194
+LED OFF => OK OFF
+ECHO xxxxxxxxxxxxxxxxxxxxxxxxxxx => ERR
+PING => PONG R1
+RESTORED 8ca2364ddf92fc783be973d4aa30315c59c3ce73afff48bf091208d281e50712 requests 2
+Joint 0x5 SPI 0xd negative
+QEMU emulator version 9.2.2
+truncated delimiter no response, intact retry ACKs 8
+{'E2_AFTER': '46', 'E2_NEW': '57600'} no ACK, drops 90 pulses [[40, 346], [44, 346]] div16 [26, 5552]
+{'E2_80MHZ': '1'} no ACK, drops 116 pulses [[40, 693], [44, 693]] div16 [22, 11104]
+EP1 fixture serial result [False, False]
+EP1 status [[6]] pops 46 flushes [[31], [19], [50], [22], [14], [14], [14], [14], [14], [14], [14], [14]]
+Joint 0x5 SPI 0xd challenge
+QEMU emulator version 9.2.2
+baud 115200 requests 2 pulse 346 div16 5552 first TX at byte 92
+baud 110592 requests 2 pulse 360 div16 5776 first TX at byte 92
+baud 112896 requests 2 pulse 353 div16 5664 first TX at byte 92
+baud 117504 requests 2 pulse 339 div16 5440 first TX at byte 92
+baud 119808 requests 2 pulse 332 div16 5328 first TX at byte 92
+continuous prefix 1 RX frames 47 off [0, 22, 142] first TX - bytes 0
+continuous prefix 32 RX frames 78 off [0, 13, 137] first TX 78 bytes 112
+continuous prefix 46 RX frames 92 off [0, 25, 172] first TX 92 bytes 112
+EP1 early packet consumed 46, EP1 TX last 112 bytes verified, UART TX 0 during probes

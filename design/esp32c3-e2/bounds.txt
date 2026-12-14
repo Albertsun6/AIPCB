@@ -1,0 +1,40 @@
+CONDITIONAL. No substitution or R1 signoff.
+fall trip 3.11190V, 5pct point 2.95630V, 3V overdrive 3.596%
+3V floor, 550mA, extra 20mOhm step, hypothetical 30us needs 163.53uF effective
+C 9.4187uF time 1.728us, at 30us 1.3491V
+C 110.0000uF time 20.180us, at 30us 2.9509V
+C 165.0000uF time 30.270us, at 30us 3.0009V
+C 220.0000uF time 40.360us, at 30us 3.0259V
+REJECT adding 220uF nominal on R1 output. Limit 220uF includes existing 20.2uF.
+20mOhm dynamic step leaves 5.94mV against maximum rising threshold, 20mV extra path loss would fail
+R1 500mA unsupported step 1us needs 2.627uF effective
+R1 500mA unsupported step 3us needs 7.882uF effective
+R1 500mA unsupported step 6us needs 15.764uF effective
+R1 1.0601W theta 60.1K/W ambient limit 61.29C Tj@40 103.71C Imax@40 736.4mA
+R1 1.0601W theta 85.0K/W ambient limit 34.89C Tj@40 130.11C Imax@40 518.3mA
+DYD trial 1.0669W theta 60.3K/W ambient limit 60.67C Tj@40 104.33C Imax@40 726.7mA
+DYD trial 1.0669W theta 92.5K/W ambient limit 26.31C Tj@40 138.69C Imax@40 473.7mA
+5V watch trip 4.715V; downstream 4.6066V; DYD trial floor 3.8894V, original DGN needs 4.8497V
+input 22uF 27.73us to floor, extra loss budget after 30us -1.27uC; 1ms 5.1V ramp adds 112.2mA
+input 47uF 59.25us to floor, extra loss budget after 30us 16.38uC; 1ms 5.1V ramp adds 239.7mA
+input 100uF 126.06us to floor, extra loss budget after 30us 53.80uC; 1ms 5.1V ramp adds 510.0mA
+REJECT 1A source trial, 100uF with coincident 560mA. 1ms outage exceeds all three reservoirs.
+R9-only ideal 9.419uF: to 0.30V 61.97ms, to 30mV 121.11ms
+R9-only ideal 25.553uF: to 0.30V 168.13ms, to 30mV 328.59ms
+R1 absent local VBR, forced TX high: at 3.465V exceeds U3 limit by 2.965V
+100us equal falls skew 1us TX-VBR 0.0347V
+100us equal falls skew 10us TX-VBR 0.3465V
+100us equal falls skew 20us TX-VBR 0.6930V
+100us equal falls skew 100us TX-VBR 3.4650V
+no extra error: max skew 14.43us, 50mV error 12.99us
+bridge -> AXC -> ISO and reverse H/L raw mV 435.0 200.0 840.5 840.5 935.0 600.0 500.0 500.0
+trial remaining 150.0mV; R6 plus ISO 84.47uA, <=100uA requires added load <=15.53uA
+2 x AXC exact zero Ioff port sum (four ports) <=30uA. Not an off-rail current bound.
+VBR=0 fixed, 7.5uA into R6 0.3560V; plus hypothetical 10uA 0.8307V
+VBR capacitor count 1 minimum rise 39.08us, 100us trial 13.167mA before new IC load
+VBR capacitor count 3 minimum rise 117.24us, 100us trial 21.934mA before new IC load
+UNKNOWN rail current while floating, skew/clamps, dynamic loads, ESR, thermal path, startup and assertion time.
+60us late assertion fails; 33uF trial at 30us tolerates 6.50uC total extra loss
+60us late assertion fails; 47uF trial at 30us tolerates 16.38uC total extra loss
+Two parallel leaking ports would reach 0.712V (hypothetical, not the single driven node).
+20us skew, linear TX-VBR exceeds .5V for 91.14us. Floating rail and clamp currents UNKNOWN.

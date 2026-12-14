@@ -1,0 +1,10 @@
+name,version,url,sha256
+q.tar.gz,Espressif QEMU source,https://codeload.github.com/espressif/qemu/tar.gz/refs/tags/esp-develop-9.2.2-20261109,939874d6509a0a2a5ce0c93d98533777ff54b1b4297e90e242c4318ac21f884f
+dtc.tar.gz,b6910bec11614980a21e46fbccc35934b671bd81,https://codeload.github.com/qemu/dtc/tar.gz/b6910bec11614980a21e46fbccc35934b671bd81,e115f987eec23a1ba25150a46ced1675de3716072d3b4905afb3a9cda0f007c7
+keycodemapdb.tar.gz,f5772a62ec52591ff6870b7e8ef32482371f22c6,https://codeload.github.com/qemu/keycodemapdb/tar.gz/f5772a62ec52591ff6870b7e8ef32482371f22c6,d014b53382dbb17b8196ad12f50de7f20d0ef1b9f7d54b0be51a6cbb14209195
+berkeley-softfloat-3.tar.gz,b64af41c3276f97f0e181920400ee056b9c88037,https://codeload.github.com/qemu/berkeley-softfloat-3/tar.gz/b64af41c3276f97f0e181920400ee056b9c88037,faae889814ea6a292f7ca03d9b36e6c7e95bab2a64777804883cc822b8d48757
+berkeley-testfloat-3.tar.gz,e7af9751d9f9fd3b47911f51a5cfd08af256a9ab,https://codeload.github.com/qemu/berkeley-testfloat-3/tar.gz/e7af9751d9f9fd3b47911f51a5cfd08af256a9ab,e7a09d51dc7e96cb8422c919c85fc3833d4f788567638c9162ef5cd7db59b1df
+slirp.tar.gz,dd76415fce457e319d665eb8210d05c5731360ba,https://gitlab.freedesktop.org/slirp/libslirp/-/archive/dd76415fce457e319d665eb8210d05c5731360ba/libslirp-dd76415fce457e319d665eb8210d05c5731360ba.tar.gz,f7cd34bdbcbae921867a84d7b9c59bb8a8f893e3f7156cb30a6e8dfe2d037db0
+tlv757p.pdf,SBVS322C 5.3-5.5,https://www.ti.com/lit/ds/symlink/tlv757p.pdf,fdbe6910bd18cade7163343995beae40029172c2ec531a940271f8e40eac24f0
+lm66100-full.pdf,SLVSEZ8A 6.5-6.6,https://www.ti.com/lit/ds/symlink/lm66100.pdf,83c17370a97b85ecebe20605da0b955d4ff6f9a474e9692b611a6685d7ad0f00
+sn74axc1t45.pdf,SCES882E 6-8,https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf,41e03bd8f0740ae8bbdf92309e7c82bac1359a768556cbe68de41b0273e49f12

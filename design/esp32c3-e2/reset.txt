@@ -1,0 +1,15 @@
+ramp 30ms rail 3.3V delay 7ms leaves low 35.375ms margin 5.325ms
+ramp 300ms rail 3.3V delay 7ms leaves low 290.749ms margin -9.301ms
+ramp 1000ms rail 3.3V delay 7ms leaves low 952.829ms margin -47.221ms
+dip 1us to 2V delay 7ms before low 29.925us low 7970.7us
+AssertionError: premature release on slow supply
+ramp 30ms rail 3.3V delay 140ms leaves low 168.375ms margin 138.325ms
+ramp 300ms rail 3.3V delay 140ms leaves low 423.749ms margin 123.699ms
+ramp 1000ms rail 3.3V delay 140ms leaves low 1085.829ms margin 85.779ms
+dip 1us to 2V delay 140ms before low 29.925us low 140970.8us
+ramp 1000ms rail 3.3497V delay 140ms leaves low 1071.796ms margin 71.746ms
+ramp 1000ms rail 3.2003V delay 260ms leaves low 1254.708ms margin 254.658ms
+linear ramp limit at 3.3497V 2051.920ms
+ramp 2100ms rail 3.3497V delay 140ms leaves low 2096.771ms margin -3.279ms
+REJECT 200ms plateau at 3.19V before final ramp, 140ms setting can expire during plateau
+Powered direct key low 50.0000ms hold margin 96.9999ms. MR or concurrent cold reset can miss 100ms hold.
