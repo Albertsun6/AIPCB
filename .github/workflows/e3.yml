@@ -1,0 +1,40 @@
+name: E3 offline regression
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  schematic-and-limits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check the published board, local links and file digests
+        run: python3 -IB publication/check.py
+      - name: Verify the two archived E2 recovery paths and negative controls
+        run: python3 -IB design/esp32c3-e2/check.py
+      - name: Recompute E3 load, thermal and timing budgets and verify saved measurements
+        run: python3 -IB design/esp32c3-e3/validate.py
+      - name: Reject a disconnected adapter pull-up and a push-pull output in actual XML copies
+        working-directory: design/esp32c3-e3
+        run: |
+          python3 -IB - <<'PY'
+          import subprocess, sys, tempfile, xml.etree.ElementTree as ET
+          from pathlib import Path
+          with tempfile.TemporaryDirectory() as tmp:
+              path = Path(tmp) / "mutant.xml"
+              for ref, key, value, why in [
+                  ("RA1", "pin", "3", "actual==expected"),
+                  ("U9", "pintype", "output", "open_collector"),
+              ]:
+                  tree = ET.parse("cad/control.xml")
+                  pin = "2" if ref == "RA1" else "4"
+                  node = tree.find(f'.//net/node[@ref="{ref}"][@pin="{pin}"]')
+                  assert node is not None and node.get(key) != value
+                  node.set(key, value)
+                  tree.write(path, encoding="utf-8")
+                  p = subprocess.run([sys.executable, "-IB", "verify_sheet.py", str(path)], text=True, capture_output=True)
+                  assert p.returncode == 1 and "AssertionError" in p.stderr and why in p.stderr, p.stderr
+                  print("Rejected", ref, key, value)
+          PY
