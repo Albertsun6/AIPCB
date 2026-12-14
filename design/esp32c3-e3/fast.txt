@@ -1,0 +1,13 @@
+fall 1000ns low 2.00V dwell 999000ns EN 10pF detector 4.5ns margin +41.254ns peak EN-rail 0.060V steady hold active
+fall 100ns low 2.00V dwell 999900ns EN 10pF detector 4.5ns margin -5.679ns peak EN-rail 0.274V steady hold active
+fall 1000ns low 2.00V dwell 999000ns EN 100pF detector 4.5ns margin +34.613ns peak EN-rail 0.202V steady hold active
+fall 1000ns low 2.00V dwell 999000ns EN 10pF detector 60ns margin -14.207ns peak EN-rail 0.061V steady hold active
+fall 1000ns low 2.99V dwell 999000ns EN 10pF detector 4.5ns margin +208.236ns peak EN-rail 0.015V steady hold active
+fall 100ns low 2.00V dwell 999900ns EN 100pF detector 4.5ns margin -12.688ns peak EN-rail 0.352V steady hold active
+fall 1000ns low 2.00V dwell 999000ns EN 10pF detector 4.5ns margin +2.854ns peak EN-rail 0.061V steady hold active
+sense point +50mV
+fall 1000ns low 2.00V dwell 999000ns EN 100pF detector 4.5ns margin -3.842ns peak EN-rail 0.234V steady hold active
+sense point +50mV
+fall 100ns low 2.90V dwell 500ns EN 10pF detector 4.5ns margin +6.069ns peak EN-rail 0.144V MR 584.0ns
+fall 100ns low 2.90V dwell 500ns EN 10pF detector 4.5ns margin +6.069ns peak EN-rail 0.144V MR 2245.2ns overlap 277.0ns
+50ns fast pulse, 220pF through 673.2ohm, best-case residual 3.639V. No crossing at 0.89V.

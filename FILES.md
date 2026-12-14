@@ -1,6 +1,6 @@
 # 各版制品与记录
 
-[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [E2 联合下载](design/esp32c3-e2/README.md) · [电气边界](design/esp32c3-e2/power.md) · [E2 复跑](design/esp32c3-e2/replay.md) · [E1 电气](design/esp32c3-e1/README.md) · [UART 诊断](design/esp32c3-e1/uart.md) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [协议 PR](https://github.com/Albertsun6/AIPCB/pull/1) · [电气 CI](https://github.com/Albertsun6/AIPCB/pull/2) · [R1 整板评审](https://github.com/Albertsun6/AIPCB/pull/3) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/4)
+[双环任务](看板.md) · [阶段判据](GOAL-ESP32-C3.md) · [R1 工程](design/esp32c3-r1/README.md) · [装配预览](design/esp32c3-r1/assembly/assembly.pdf) · [原理图](design/esp32c3-r1/assembly/schematic.pdf) · [R1 物料](design/esp32c3-r1/bom.csv) · [E3 联合复验](design/esp32c3-e3/README.md) · [E3 局部图](design/esp32c3-e3/cad/control.pdf) · [E3 工程](design/esp32c3-e3/cad/control.kicad_sch) · [E3 预算](design/esp32c3-e3/power.md) · [E3 独立意见](design/esp32c3-e3/review.md) · [E3 重跑](design/esp32c3-e3/validate.py) · [E2 联合下载](design/esp32c3-e2/README.md) · [电气边界](design/esp32c3-e2/power.md) · [E2 复跑](design/esp32c3-e2/replay.md) · [E1 电气](design/esp32c3-e1/README.md) · [UART 诊断](design/esp32c3-e1/uart.md) · [R1 验证](design/esp32c3-r1/evidence.md) · [装配说明](design/esp32c3-r1/assembly/README.md) · [重跑](design/esp32c3-r1/replay.md) · [旧板暂停](RK3588-总纲.md) · [验证记录](docs/验证记录.md) · [设计决策](docs/adr/README.md) · [规范与反例](docs/规则与反例.md) · [方法论](docs/行业与复用.md) · [经验待审](docs/讨论记录.md) · [各版文件](FILES.md) · [公开范围](publication/README.md) · [变更与 PR](https://github.com/Albertsun6/AIPCB/pulls) · [自动检查](https://github.com/Albertsun6/AIPCB/actions) · [协议 PR](https://github.com/Albertsun6/AIPCB/pull/1) · [电气 CI](https://github.com/Albertsun6/AIPCB/pull/2) · [R1 整板评审](https://github.com/Albertsun6/AIPCB/pull/3) · [最新 PR](https://github.com/Albertsun6/AIPCB/pull/4)
 
 C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于目标板。版本以 Git 提交与 [SHA-256 清单](SHA256SUMS) 为准。
 
@@ -82,6 +82,38 @@ C3 R1 已输出整板评审文件，尚未放行。试验板文件不适用于�
 - [design/esp32c3-e2/sources.csv](design/esp32c3-e2/sources.csv)
 - [design/esp32c3-e2/stock.txt](design/esp32c3-e2/stock.txt)
 - [design/esp32c3-e2/wave.inc](design/esp32c3-e2/wave.inc)
+
+## design/esp32c3-e3
+
+- [design/esp32c3-e3/README.md](design/esp32c3-e3/README.md)
+- [design/esp32c3-e3/before.txt](design/esp32c3-e3/before.txt)
+- [design/esp32c3-e3/budget.py](design/esp32c3-e3/budget.py)
+- [design/esp32c3-e3/budget.txt](design/esp32c3-e3/budget.txt)
+- [design/esp32c3-e3/cad/Control.kicad_sym](design/esp32c3-e3/cad/Control.kicad_sym)
+- [design/esp32c3-e3/cad/control.kicad_pro](design/esp32c3-e3/cad/control.kicad_pro)
+- [design/esp32c3-e3/cad/control.kicad_sch](design/esp32c3-e3/cad/control.kicad_sch)
+- [design/esp32c3-e3/cad/control.pdf](design/esp32c3-e3/cad/control.pdf)
+- [design/esp32c3-e3/cad/control.xml](design/esp32c3-e3/cad/control.xml)
+- [design/esp32c3-e3/cad/erc.rpt](design/esp32c3-e3/cad/erc.rpt)
+- [design/esp32c3-e3/cad/sym-lib-table](design/esp32c3-e3/cad/sym-lib-table)
+- [design/esp32c3-e3/fast.py](design/esp32c3-e3/fast.py)
+- [design/esp32c3-e3/fast.txt](design/esp32c3-e3/fast.txt)
+- [design/esp32c3-e3/inputs.sha256](design/esp32c3-e3/inputs.sha256)
+- [design/esp32c3-e3/old.py](design/esp32c3-e3/old.py)
+- [design/esp32c3-e3/pins.txt](design/esp32c3-e3/pins.txt)
+- [design/esp32c3-e3/plan.md](design/esp32c3-e3/plan.md)
+- [design/esp32c3-e3/port.py](design/esp32c3-e3/port.py)
+- [design/esp32c3-e3/port.txt](design/esp32c3-e3/port.txt)
+- [design/esp32c3-e3/ports3.txt](design/esp32c3-e3/ports3.txt)
+- [design/esp32c3-e3/power.md](design/esp32c3-e3/power.md)
+- [design/esp32c3-e3/rail.py](design/esp32c3-e3/rail.py)
+- [design/esp32c3-e3/rail.txt](design/esp32c3-e3/rail.txt)
+- [design/esp32c3-e3/review.md](design/esp32c3-e3/review.md)
+- [design/esp32c3-e3/review3.txt](design/esp32c3-e3/review3.txt)
+- [design/esp32c3-e3/sheet.py](design/esp32c3-e3/sheet.py)
+- [design/esp32c3-e3/sources.csv](design/esp32c3-e3/sources.csv)
+- [design/esp32c3-e3/validate.py](design/esp32c3-e3/validate.py)
+- [design/esp32c3-e3/verify_sheet.py](design/esp32c3-e3/verify_sheet.py)
 
 ## design/esp32c3-r1
 

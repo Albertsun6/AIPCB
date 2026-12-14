@@ -1,0 +1,11 @@
+item,version,URL,SHA256
+tps7a83a,SBVS304B,https://www.ti.com/lit/ds/symlink/tps7a83a.pdf,f6e7bca117ea1905d0ec2ea71def999059248fd3b4539cbf3c0f47cafb17365f
+STPS,DS1245-rev7,https://www.st.com/resource/en/datasheet/stps2l25.pdf,cfae465cdbbb22ac5124545725afa9447023cd30a026bc07655e7978280ef646
+ref34,SBAS804G,https://www.ti.com/lit/ds/symlink/ref34.pdf,8dd9d3877f96e4522daf2debbbe55644e3185d33f0d24b0c5cbf40b0ea377df3
+tlv3601,SNOSDB1E,https://www.ti.com/lit/ds/symlink/tlv3601.pdf,4cc4248683737d1a6539a01ef67db29b8300dcf7806f7b14b3f49cdbb294ca2d
+sn74lvc1g07,SCES296AG,https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf,771bc49a138ebfe0adbb87aeffbfab1112cb74a742da38323331dd085cdbc4b1
+sn74lvc1g17,SCES351Y,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,008258178704e94bd61b81ca2bf082cc16c0ba765e1afaab6a1019812e1b27b9
+sn74lvc1g97,SCES416O,https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf,e329ed48af78c08ebbb3be8954a1a44fc44741718c26281891e5ed0e5a17a943
+tps25947,SLVSFC9C,https://www.ti.com/lit/ds/symlink/tps25947.pdf,8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4
+6SVPC330M,2026-12-14,https://na.industrial.panasonic.com/products/capacitors/polymer-capacitors/os-con-aluminum-polymer/series/91097/model/91241,HTML only
+ESP32-C3-MINI-1,v2.3,https://documentation.espressif.com/esp32-c3-mini-1_datasheet_en.pdf,bf5e94014aaf13d09be3e03dac458c1406a8d79810730bf90c70755960f958c6

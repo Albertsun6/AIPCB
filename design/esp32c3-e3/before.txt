@@ -1,0 +1,7 @@
+E2 forced V33: 1us to 2V, 1ms dip. REJECT low margin -29.925us.
+E2 200ms plateau can outlast minimum 140ms timer. REJECT.
+R1 1.0601W theta 85.0K/W ambient limit 34.89C Tj@40 130.11C Imax@40 518.3mA
+100us equal falls skew 20us TX-VBR 0.6930V
+VBR capacitor count 3 minimum rise 117.24us, 100us trial 21.934mA before new IC load
+input 47uF 59.25us to floor, extra loss budget after 30us 16.38uC; 1ms 5.1V ramp adds 239.7mA
+E2 ideal 3.465V TX delayed 20us exceeds VBR+0.5. Added bypass exceeds 20mA. 85K/W exceeds 125C.

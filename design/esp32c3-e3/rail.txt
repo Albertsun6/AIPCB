@@ -1,0 +1,24 @@
+start 4.42000V C 264.0uF ESR 0.017ohm I 0.610A floor 292.837us spare after 80us +129.830uC
+start 3.99925V C 264.0uF ESR 0.017ohm I 0.610A floor 110.742us spare after 80us +18.752uC
+start 3.99925V C 180.0uF ESR 0.017ohm I 0.610A floor 75.506us spare after 80us -2.742uC
+start 3.99925V C 264.0uF ESR 0.090ohm I 0.800A floor 64.102us spare after 80us -12.718uC
+start 3.99925V C 47.0uF ESR 0.017ohm I 0.610A floor 19.715us spare after 80us -36.774uC
+C needed for 80us 190.71uF, for 1ms 901.5uF. At 25uF V33 forced 1us edge needs 32.5A net.
+open cable 0.1uF OD by 10.04us, no-feed margin +202.79us (tracking feed excluded)
+open cable 1.0uF OD by 100.45us, no-feed margin +112.39us (tracking feed excluded)
+open cable 10.0uF OD by 1004.45us, no-feed margin -791.61us (tracking feed excluded)
+open cable 100.0uF OD by 10044.52us, no-feed margin -9831.68us (tracking feed excluded)
+35mA -> 4.596V: open-cable OD no longer follows from R10 alone
+100us off / 50us on, 0.2A net refill: minima V 4.179 3.985 3.792 3.599
+100us off / 50us on, 1.3A net refill: minima V 4.179 4.179 4.179 4.179 4.179 4.179 4.179 4.179
+trip 3.13099..3.17404V; headroom at low line 42.96mV, CT zero-start 411.376..876.991ms
+rise 30ms 3.3000V plateau 0ms CT delay 411.3759ms settle margin +409.7894ms
+rise 300ms 3.3000V plateau 0ms CT delay 411.3759ms settle margin +395.9609ms
+rise 1000ms 3.3000V plateau 0ms CT delay 411.3759ms settle margin +360.1093ms
+rise 2100ms 3.3000V plateau 0ms CT delay 411.3759ms settle margin +303.7712ms
+rise 1000ms 3.3497V plateau 200ms CT delay 411.3759ms settle margin +146.0321ms
+rise 1000ms 3.3497V plateau 600ms CT delay 411.3759ms settle margin -253.9679ms
+rise 1000ms 3.2003V plateau 0ms CT delay 876.9908ms settle margin +868.7339ms
+rise 300ms 3.3330V plateau 0ms CT delay 12.2759ms settle margin -5.9572ms
+conditional handoff: EN peak relative to V33/4 -0.397V, duration 412.377ms, high 412.387ms
+powered direct RESET 50.0001ms and BOOT margin 96.9993ms, concurrent timer margin -779.99ms
