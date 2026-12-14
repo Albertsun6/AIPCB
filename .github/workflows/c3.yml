@@ -1,0 +1,27 @@
+name: C3 UART protocol
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  command-response:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run the firmware line parser and challenge a corrupted reply
+        working-directory: design/esp32c3-r1/firmware
+        shell: bash
+        run: |
+          set -eu
+          ulimit -c 0
+          g++ -std=c++11 -Wall -Wextra -Werror test.cpp -o "$RUNNER_TEMP/check"
+          "$RUNNER_TEMP/check"
+          mkdir -p "$RUNNER_TEMP/mutant/src"
+          cp test.cpp "$RUNNER_TEMP/mutant/"
+          sed 's/PONG R1/PONG X1/' src/protocol.h > "$RUNNER_TEMP/mutant/src/protocol.h"
+          g++ -std=c++11 -Wall -Wextra -Werror "$RUNNER_TEMP/mutant/test.cpp" -o "$RUNNER_TEMP/bad"
+          if "$RUNNER_TEMP/bad" 2>"$RUNNER_TEMP/log"; then exit 1; fi
+          grep -Fq 'strcmp' "$RUNNER_TEMP/log"
+          echo 'Expected corrupted PONG rejected. Host parser only.'
