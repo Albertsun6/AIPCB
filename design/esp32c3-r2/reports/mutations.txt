@@ -1,0 +1,5 @@
+PASS clean test
+PASS clean boundary
+REFUTED initial test detects the capacity error
+index 32 out of bounds
+PASS both injected errors detected

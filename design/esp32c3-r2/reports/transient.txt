@@ -1,0 +1,34 @@
+dip 1us to 2V delay 7ms before low 29.925us low 7970.7us
+REJECT V33 to 2V in 1us at 3.11190V lag 29.9250us
+REJECT V33 to 2V in 1us at 2.95630V lag 30.0447us
+REJECT V33 to 2V in 0.1us at 3.11190V lag 30.0022us
+REJECT V33 to 2V in 0.1us at 2.95630V lag 30.0145us
+ramp 1ms, plateau 0ms, CT init 0.00V, EN-rail-50us +411.2470ms
+ramp 30ms, plateau 0ms, CT init 0.00V, EN-rail-50us +408.9520ms
+ramp 300ms, plateau 0ms, CT init 0.00V, EN-rail-50us +387.5860ms
+ramp 1000ms, plateau 0ms, CT init 0.00V, EN-rail-50us +332.1900ms
+ramp 2100ms, plateau 0ms, CT init 0.00V, EN-rail-50us +245.1500ms
+ramp 1000ms, plateau 200ms, CT init 0.00V, EN-rail-50us +132.1900ms
+ramp 1000ms, plateau 600ms, CT init 0.00V, EN-rail-50us -267.8100ms
+ramp 300ms, plateau 0ms, CT init 1.10V, EN-rail-50us -11.5140ms
+HOLD 4.29925V 376.0uF 0.008ohm 0.61A 20.0uC time 216.803us spare after 30+50 +136.803us
+REJECT no stored margin after 200.0uC at 4.299V
+HOLD 4.29925V 160.0uF 0.050ohm 0.80A 20.0uC time 48.960us spare after 30+50 -31.040us
+reverse 20A 1us end HOLD 4.0812V, headroom +0.1917V
+reverse 20A 10us end HOLD 3.6025V, headroom -0.2870V
+input C 0uF reverse 30mA OD 0.09us EN 30.14us floor 476.15us 50us spare +396.01us
+input C 12.65uF reverse 0mA OD 154.85us EN 184.89us floor 500.94us 50us spare +266.05us
+input C 12.65uF reverse 30mA OD 1265.13us EN 1295.19us floor 476.15us 50us spare -869.04us
+input C 100uF reverse 0mA OD 1224.14us EN 1254.19us floor 500.94us 50us spare -803.26us
+35mA sustained reverse gives raw asymptote 4.7723V, OD not assured
+100us off / 50us refill 0.20A cycle 5 Vmin(last) 3.7444V
+100us off / 50us refill 1.30A cycle 8 Vmin(last) 4.2018V
+1us off + 50us assumed no refill: above floor
+1us off + 800us assumed no refill: REJECT drops below regulation floor
+1us off + 110000us assumed no refill: REJECT drops below regulation floor
+SW1 50.000000ms, BOOT 100ms hold slack 97ms stable, -779.991ms if timer restarts
+Independent CT/bridge/EN prebias, reverse diode and actual switch operation unproven.
+coincident capacitor stress 3300pF 500us peak 1.8400A
+coincident capacitor stress 4700pF 500us peak 1.6189A
+coincident capacitor stress 4700pF 250us peak 2.1369A
+forced HOLD=2V at 1ms, isolated R9 V33-minus-HOLD 1.312V vs .3V. Protection required if feasible.

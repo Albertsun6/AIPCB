@@ -1,0 +1,12 @@
+Joint 0x5 SPI 0xd challenge
+QEMU emulator version 9.2.2
+R2 SHA256 aff6c568b2f735b7faaf8566c2684ecfbb6395ef19796ea972e34ff331ac1815 normalized 8cc812cb3da1943c93f54a0b5c7683e0e710d109475cf90af84c3e3bd34af2b8
+baud 115200 requests 2 pulse 346 div16 5552 first TX at byte 92
+baud 110592 requests 2 pulse 360 div16 5776 first TX at byte 92
+baud 112896 requests 2 pulse 353 div16 5664 first TX at byte 92
+baud 117504 requests 2 pulse 339 div16 5440 first TX at byte 92
+baud 119808 requests 2 pulse 332 div16 5328 first TX at byte 92
+continuous prefix 1 RX frames 47 off [0, 24, 162] first TX - bytes 0
+continuous prefix 32 RX frames 78 off [0, 15, 155] first TX 78 bytes 112
+continuous prefix 46 RX frames 92 off [0, 25, 169] first TX 92 bytes 112
+EP1 early packet consumed 46, EP1 TX last 112 bytes verified, UART TX 0 during probes

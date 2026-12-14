@@ -1,0 +1,4 @@
+Joint 0x5 SPI 0xd boot
+QEMU emulator version 9.2.2 (esp_develop_9.2.2_20261109)
+R2 SHA256 aff6c568b2f735b7faaf8566c2684ecfbb6395ef19796ea972e34ff331ac1815 normalized 8cc812cb3da1943c93f54a0b5c7683e0e710d109475cf90af84c3e3bd34af2b8
+boot 0xd SPI_FAST_FLASH_BOOT, DIO, R2 READY

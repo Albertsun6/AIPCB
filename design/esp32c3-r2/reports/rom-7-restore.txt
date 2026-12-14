@@ -1,0 +1,23 @@
+Joint 0x7 SPI 0xf restore
+QEMU emulator version 9.2.2
+R2 SHA256 aff6c568b2f735b7faaf8566c2684ecfbb6395ef19796ea972e34ff331ac1815 normalized 8cc812cb3da1943c93f54a0b5c7683e0e710d109475cf90af84c3e3bd34af2b8
+boot 0xf SPI_FAST_FLASH_BOOT, DIO, READY
+PING => PONG R2
+LED ON => OK ON
+ECHO 735b194 => 735b194
+LED OFF => OK OFF
+ECHO xxxxxxxxxxxxxxxxxxxxxxxxxxx => ERR
+PING => PONG R2
+REJECT corrupted app, at least two RTC_SW_SYS_RST and no READY
+Took 0.00s to erase flash block
+PASS ROM sync, erase and write 265 blocks, ROM MD5 matches
+requests 2 ACKs 8 rev 1.1 poll 140 346 346 693 693 off 22 140 div16 5552 pop 100
+PASS entire emulated flash matches pre-corruption copy
+boot 0xf SPI_FAST_FLASH_BOOT, DIO, READY
+PING => PONG R2
+LED ON => OK ON
+ECHO 735b194 => 735b194
+LED OFF => OK OFF
+ECHO xxxxxxxxxxxxxxxxxxxxxxxxxxx => ERR
+PING => PONG R2
+RESTORED aff6c568b2f735b7faaf8566c2684ecfbb6395ef19796ea972e34ff331ac1815 requests 2

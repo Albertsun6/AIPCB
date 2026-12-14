@@ -1,0 +1,1904 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>c3.kicad_sch</source>
+    <date>2026-12-14T15:04:25</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>AiPCB   /   C3 MINI   ·   UART recovery</title>
+        <company/>
+        <rev>R2</rev>
+        <date/>
+        <source>c3.kicad_sch</source>
+        <comment number="1" value="Digital review   /   Common ground   /   No hot plug"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df16b6df-b690-58e3-890d-b8a29ecf4940</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10u</value>
+      <footprint>C3:C0805</footprint>
+      <fields>
+        <field name="Footprint">C3:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30d13bbe-709d-5d1b-aefb-036c0a2bd297</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10u</value>
+      <footprint>C3:C0805</footprint>
+      <fields>
+        <field name="Footprint">C3:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8aaf7f13-fb68-5a0d-a2de-83c3099d5898</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>470u 6V3</value>
+      <footprint>C3:RAD8</footprint>
+      <fields>
+        <field name="Footprint">C3:RAD8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="Polar" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>371c1950-c0a1-5fe7-aad0-058f52f79fd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10u</value>
+      <footprint>C3:C0805</footprint>
+      <fields>
+        <field name="Footprint">C3:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96ce6fc4-ab69-5fbd-b7a0-7a08a966d0d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04c0fb93-85e1-5c0c-ab3b-fdae4fc5a4ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9cc4ae7-4145-5dd8-88a7-5587035fec28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ac5e8074-e390-5f4c-8ea7-4ac5f784c0fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>4n7</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a124fd9-0720-5811-8a11-201ee4eec864</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6516b97-b976-5316-8a8f-94a121fef5a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c21fe117-f2fb-591a-b1be-7e2c238b01ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>10u</value>
+      <footprint>C3:C0805</footprint>
+      <fields>
+        <field name="Footprint">C3:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2dbdb99-c011-5da3-9234-0b402106974e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc81a8a4-9626-5d59-aca1-af0481404bbe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6996c576-a307-5bac-bfff-564fbb711f8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>491daf7f-4e52-5b2c-b9c4-7c4c49f8c445</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>100n</value>
+      <footprint>C3:C0603</footprint>
+      <fields>
+        <field name="Footprint">C3:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35be487b-5bde-5e63-999e-e956e8a52bbd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>10u</value>
+      <footprint>C3:C0805</footprint>
+      <fields>
+        <field name="Footprint">C3:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>38f19fea-4fcc-508e-90de-5f402d7094a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>10u</value>
+      <footprint>C3:C0805</footprint>
+      <fields>
+        <field name="Footprint">C3:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71261040-aba7-5896-a681-fc5a704718cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>10u</value>
+      <footprint>C3:C0805</footprint>
+      <fields>
+        <field name="Footprint">C3:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>039ce73b-8457-50fa-96e6-6cb96f6aac00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>10u</value>
+      <footprint>C3:C0805</footprint>
+      <fields>
+        <field name="Footprint">C3:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="C" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>194f67d9-e816-52ac-93b1-3aa0b3f4498a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>RED</value>
+      <footprint>C3:LED0603</footprint>
+      <fields>
+        <field name="Footprint">C3:LED0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="D" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>088b2272-cd8c-5fdf-ac87-829a055b8c49</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>5V IN</value>
+      <footprint>C3:H2</footprint>
+      <fields>
+        <field name="Footprint">C3:H2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="Supply" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>697d8b0e-4f3e-588a-8438-21aa121b3957</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>3V3 UART</value>
+      <footprint>C3:H4</footprint>
+      <fields>
+        <field name="Footprint">C3:H4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="Bridge" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08f0eb17-dd79-51cc-959b-f9581061da57</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>GPIO</value>
+      <footprint>C3:H8</footprint>
+      <fields>
+        <field name="Footprint">C3:H8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="Expand" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>956c8e45-c1dc-5247-80c1-030b0f44616a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="M1">
+      <value>ESP32-C3-MINI-1-N4X</value>
+      <footprint>C3:MINI1</footprint>
+      <fields>
+        <field name="Footprint">C3:MINI1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="ESP32-C3-MINI-1-N4X" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da98c1d5-4315-585e-96e7-f90e8cec9937</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="8"/>
+            <pin num="5"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="6"/>
+            <pin num="31"/>
+            <pin num="30"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="16"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="4"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="11"/>
+            <pin num="14"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+            <pin num="49"/>
+            <pin num="50"/>
+            <pin num="51"/>
+            <pin num="52"/>
+            <pin num="53"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ef760f87-0d6c-52cc-ae35-437475dea071</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4eea806-3eb2-5dcb-be78-a5f66b48a959</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a48139dd-381f-5e96-ade7-97b33b21f7d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>100</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>692dadbf-ed21-57fe-be19-97f58a49fc8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>499</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8dd02f1-7e83-5925-ad10-42e127be42a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>47k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ccb1566-a1d9-5523-99a7-af8343507c0a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>10k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28337569-ccbb-5ea3-928d-793ffc7fbb67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f29c5ea1-8e9b-5257-9c67-c385a571d5aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>560</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2360b79-b3d7-57ed-b2d0-e0d9026e3e76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>270</value>
+      <footprint>C3:R1206</footprint>
+      <fields>
+        <field name="Footprint">C3:R1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>812292f3-1d6c-5501-b52c-5ed9f8b01d3c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>26k1</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8d58ce85-8cbe-559a-b965-ae78d1319d18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b1a985a-1e4c-576b-9d03-a7751a0643c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>39k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7c0b756e-50ed-5cb1-8aac-05c74a40bbb0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>10k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>749024f3-eb24-59e1-9ab6-42164e8890a1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>33k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee48b445-071b-5426-b74c-2568d0151e38</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>33k</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>944e0acc-f77b-5c23-a45a-3fbb460e34d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>2k2</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3c4b64be-1fe7-5a45-ad27-923cd4d73dff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>270</value>
+      <footprint>C3:R1206</footprint>
+      <fields>
+        <field name="Footprint">C3:R1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9af61fd4-84eb-582c-be80-45a7d59593d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>1k65</value>
+      <footprint>C3:R0603</footprint>
+      <fields>
+        <field name="Footprint">C3:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="R" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f5bed50a-963b-57f8-9a3d-daca1b2a0662</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>RESET</value>
+      <footprint>C3:B3F</footprint>
+      <fields>
+        <field name="Footprint">C3:B3F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="B3F" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0fa3226-904a-5948-aac0-974499babd68</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>BOOT</value>
+      <footprint>C3:B3F</footprint>
+      <fields>
+        <field name="Footprint">C3:B3F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="B3F" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2710328a-49fd-5a5c-b115-2863da1468b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>TPS259470ARPWR</value>
+      <footprint>C3:RPW10</footprint>
+      <fields>
+        <field name="Footprint">C3:RPW10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="TPS259470ARPWR" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f14037bd-f594-55ad-9774-e4b1c59f5aa9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="10"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TLV75733PDYDR</value>
+      <footprint>C3:DYD5</footprint>
+      <fields>
+        <field name="Footprint">C3:DYD5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="TLV75733PDYDR" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edfe86e2-5a71-5e9e-b8de-89bf5683d2bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>SN74LVC1G17DBVR</value>
+      <footprint>C3:DBV5</footprint>
+      <fields>
+        <field name="Footprint">C3:DBV5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="SN74LVC1G17DBVR" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f67bf5a-8d71-5bd5-ae48-c709db4d0be6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS3703A5500DSER</value>
+      <footprint>C3:DSE6</footprint>
+      <fields>
+        <field name="Footprint">C3:DSE6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="TPS3703A5500DSER" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c443fbd0-afdd-557b-9876-291c4d4d2a39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TPS3703A5330DSER</value>
+      <footprint>C3:DSE6</footprint>
+      <fields>
+        <field name="Footprint">C3:DSE6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="TPS3703A5330DSER" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>536354b6-f055-5931-8727-a0215b30259b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>SN74LVC1G07DBVR</value>
+      <footprint>C3:DBV5</footprint>
+      <fields>
+        <field name="Footprint">C3:DBV5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="SN74LVC1G07DBVR" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7fbbee9f-75b2-56d1-8ed7-0d7ef037cf72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>SN74LVC1G97DBVR</value>
+      <footprint>C3:DBV6</footprint>
+      <fields>
+        <field name="Footprint">C3:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C3" part="SN74LVC1G97DBVR" description=""/>
+      <property name="Sheetname" value="c3"/>
+      <property name="Sheetfile" value="c3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f07dba9-24f6-5911-b3ad-b8bee56f6add</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="C3" part="B3F">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">B3F</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+        <pin num="4" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="Bridge">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Bridge</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="power_out"/>
+        <pin num="2" name="RX" type="input"/>
+        <pin num="3" name="TX" type="output"/>
+        <pin num="4" name="0V" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="D">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="ESP32-C3-MINI-1-N4X">
+      <fields>
+        <field name="Reference">M</field>
+        <field name="Value">ESP32-C3-MINI-1-N4X</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="3V3" type="power_in"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="IO2" type="bidirectional"/>
+        <pin num="6" name="IO3" type="output"/>
+        <pin num="7" name="NC" type="passive"/>
+        <pin num="8" name="EN" type="input"/>
+        <pin num="9" name="NC" type="passive"/>
+        <pin num="10" name="NC" type="passive"/>
+        <pin num="11" name="GND" type="power_in"/>
+        <pin num="12" name="IO0" type="bidirectional"/>
+        <pin num="13" name="IO1" type="bidirectional"/>
+        <pin num="14" name="GND" type="power_in"/>
+        <pin num="15" name="NC" type="passive"/>
+        <pin num="16" name="IO10" type="bidirectional"/>
+        <pin num="17" name="NC" type="passive"/>
+        <pin num="18" name="IO4" type="bidirectional"/>
+        <pin num="19" name="IO5" type="bidirectional"/>
+        <pin num="20" name="IO6" type="bidirectional"/>
+        <pin num="21" name="IO7" type="bidirectional"/>
+        <pin num="22" name="IO8" type="bidirectional"/>
+        <pin num="23" name="IO9" type="bidirectional"/>
+        <pin num="24" name="NC" type="passive"/>
+        <pin num="25" name="NC" type="passive"/>
+        <pin num="26" name="IO18" type="bidirectional"/>
+        <pin num="27" name="IO19" type="bidirectional"/>
+        <pin num="28" name="NC" type="passive"/>
+        <pin num="29" name="NC" type="passive"/>
+        <pin num="30" name="RXD0" type="input"/>
+        <pin num="31" name="TXD0" type="output"/>
+        <pin num="32" name="NC" type="passive"/>
+        <pin num="33" name="NC" type="passive"/>
+        <pin num="34" name="NC" type="passive"/>
+        <pin num="35" name="NC" type="passive"/>
+        <pin num="36" name="GND" type="power_in"/>
+        <pin num="37" name="GND" type="power_in"/>
+        <pin num="38" name="GND" type="power_in"/>
+        <pin num="39" name="GND" type="power_in"/>
+        <pin num="40" name="GND" type="power_in"/>
+        <pin num="41" name="GND" type="power_in"/>
+        <pin num="42" name="GND" type="power_in"/>
+        <pin num="43" name="GND" type="power_in"/>
+        <pin num="44" name="GND" type="power_in"/>
+        <pin num="45" name="GND" type="power_in"/>
+        <pin num="46" name="GND" type="power_in"/>
+        <pin num="47" name="GND" type="power_in"/>
+        <pin num="48" name="GND" type="power_in"/>
+        <pin num="49" name="GND" type="power_in"/>
+        <pin num="50" name="GND" type="power_in"/>
+        <pin num="51" name="GND" type="power_in"/>
+        <pin num="52" name="GND" type="power_in"/>
+        <pin num="53" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="Expand">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Expand</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="0" type="passive"/>
+        <pin num="2" name="1" type="passive"/>
+        <pin num="3" name="10" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="0V" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="Polar">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Polar</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="SN74LVC1G07DBVR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G07DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="passive"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="open_collector"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="SN74LVC1G17DBVR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G17DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="passive"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="SN74LVC1G97DBVR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G97DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="A" type="input"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+        <pin num="6" name="C" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="Supply">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Supply</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="5V" type="power_out"/>
+        <pin num="2" name="0V" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="TLV75733PDYDR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV75733PDYDR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="OUT" type="power_out"/>
+        <pin num="6" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="TPS259470ARPWR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS259470ARPWR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="EN/UVLO" type="input"/>
+        <pin num="2" name="OVLO" type="input"/>
+        <pin num="3" name="AUXOFF" type="open_collector"/>
+        <pin num="4" name="FLT" type="open_collector"/>
+        <pin num="5" name="IN" type="power_in"/>
+        <pin num="6" name="OUT" type="power_out"/>
+        <pin num="7" name="dVdt" type="passive"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="ILM" type="passive"/>
+        <pin num="10" name="ITIMER" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="TPS3703A5330DSER">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS3703A5330DSER</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SENSE" type="input"/>
+        <pin num="2" name="VDD" type="power_in"/>
+        <pin num="3" name="CT" type="passive"/>
+        <pin num="4" name="RESET~" type="open_collector"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="MR~" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="C3" part="TPS3703A5500DSER">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS3703A5500DSER</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SENSE" type="input"/>
+        <pin num="2" name="VDD" type="power_in"/>
+        <pin num="3" name="CT" type="passive"/>
+        <pin num="4" name="RESET~" type="open_collector"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="MR~" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="C3">
+      <uri>${KIPRJMOD}/C3.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/AN" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/BR_RX" class="Default">
+      <node ref="J2" pin="2" pinfunction="RX_2" pintype="input"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="Y_4" pintype="open_collector"/>
+    </net>
+    <net code="3" name="/BR_TX" class="Default">
+      <node ref="J2" pin="3" pinfunction="TX_3" pintype="output"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="A_3" pintype="input"/>
+    </net>
+    <net code="4" name="/BR_VIO" class="Default">
+      <node ref="J2" pin="1" pinfunction="3V3_1" pintype="power_out"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="C_6" pintype="input"/>
+    </net>
+    <net code="5" name="/CT3" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="CT_3" pintype="passive"/>
+    </net>
+    <net code="6" name="/CT5" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="CT_3" pintype="passive"/>
+    </net>
+    <net code="7" name="/EN" class="Default">
+      <node ref="M1" pin="8" pinfunction="EN_8" pintype="input"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="RESET~_4" pintype="open_collector"/>
+      <node ref="U5" pin="4" pinfunction="RESET~_4" pintype="open_collector"/>
+    </net>
+    <net code="8" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="0V_2" pintype="power_out"/>
+      <node ref="J2" pin="4" pinfunction="0V_4" pintype="passive"/>
+      <node ref="J3" pin="8" pinfunction="0V_8" pintype="passive"/>
+      <node ref="M1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="M1" pin="11" pinfunction="GND_11" pintype="power_in"/>
+      <node ref="M1" pin="14" pinfunction="GND_14" pintype="power_in"/>
+      <node ref="M1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="M1" pin="36" pinfunction="GND_36" pintype="power_in"/>
+      <node ref="M1" pin="37" pinfunction="GND_37" pintype="power_in"/>
+      <node ref="M1" pin="38" pinfunction="GND_38" pintype="power_in"/>
+      <node ref="M1" pin="39" pinfunction="GND_39" pintype="power_in"/>
+      <node ref="M1" pin="40" pinfunction="GND_40" pintype="power_in"/>
+      <node ref="M1" pin="41" pinfunction="GND_41" pintype="power_in"/>
+      <node ref="M1" pin="42" pinfunction="GND_42" pintype="power_in"/>
+      <node ref="M1" pin="43" pinfunction="GND_43" pintype="power_in"/>
+      <node ref="M1" pin="44" pinfunction="GND_44" pintype="power_in"/>
+      <node ref="M1" pin="45" pinfunction="GND_45" pintype="power_in"/>
+      <node ref="M1" pin="46" pinfunction="GND_46" pintype="power_in"/>
+      <node ref="M1" pin="47" pinfunction="GND_47" pintype="power_in"/>
+      <node ref="M1" pin="48" pinfunction="GND_48" pintype="power_in"/>
+      <node ref="M1" pin="49" pinfunction="GND_49" pintype="power_in"/>
+      <node ref="M1" pin="50" pinfunction="GND_50" pintype="power_in"/>
+      <node ref="M1" pin="51" pinfunction="GND_51" pintype="power_in"/>
+      <node ref="M1" pin="52" pinfunction="GND_52" pintype="power_in"/>
+      <node ref="M1" pin="53" pinfunction="GND_53" pintype="power_in"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="B_1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="B_1" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U2" pin="6" pinfunction="EP_6" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U4" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U7" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="9" name="/HOLD" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+      <node ref="U2" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U4" pin="2" pinfunction="VDD_2" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="VDD_2" pintype="power_in"/>
+    </net>
+    <net code="10" name="/ILIM" class="Default">
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="ILM_9" pintype="passive"/>
+    </net>
+    <net code="11" name="/IO0" class="Default">
+      <node ref="J3" pin="1" pinfunction="0_1" pintype="passive"/>
+      <node ref="M1" pin="12" pinfunction="IO0_12" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/IO1" class="Default">
+      <node ref="J3" pin="2" pinfunction="1_2" pintype="passive"/>
+      <node ref="M1" pin="13" pinfunction="IO1_13" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/IO2" class="Default">
+      <node ref="M1" pin="5" pinfunction="IO2_5" pintype="bidirectional"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="14" name="/IO4" class="Default">
+      <node ref="J3" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="M1" pin="18" pinfunction="IO4_18" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/IO5" class="Default">
+      <node ref="J3" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="M1" pin="19" pinfunction="IO5_19" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/IO6" class="Default">
+      <node ref="J3" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="M1" pin="20" pinfunction="IO6_20" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/IO7" class="Default">
+      <node ref="J3" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="M1" pin="21" pinfunction="IO7_21" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/IO8" class="Default">
+      <node ref="M1" pin="22" pinfunction="IO8_22" pintype="bidirectional"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="/IO9" class="Default">
+      <node ref="M1" pin="23" pinfunction="IO9_23" pintype="bidirectional"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="3" pinfunction="A_3" pintype="passive"/>
+      <node ref="SW2" pin="4" pinfunction="A_4" pintype="passive"/>
+    </net>
+    <net code="20" name="/IO10" class="Default">
+      <node ref="J3" pin="3" pinfunction="10_3" pintype="passive"/>
+      <node ref="M1" pin="16" pinfunction="IO10_16" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/LED" class="Default">
+      <node ref="M1" pin="6" pinfunction="IO3_6" pintype="output"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+    </net>
+    <net code="22" name="/OV" class="Default">
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="OVLO_2" pintype="input"/>
+    </net>
+    <net code="23" name="/RST_N" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="3" pinfunction="A_3" pintype="passive"/>
+      <node ref="SW1" pin="4" pinfunction="A_4" pintype="passive"/>
+    </net>
+    <net code="24" name="/SLEW" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="dVdt_7" pintype="passive"/>
+    </net>
+    <net code="25" name="/TX_BUF" class="Default">
+      <node ref="U3" pin="4" pinfunction="Y_4" pintype="output"/>
+      <node ref="U6" pin="2" pinfunction="A_2" pintype="input"/>
+    </net>
+    <net code="26" name="/TX_F" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="A_2" pintype="input"/>
+    </net>
+    <net code="27" name="/UV" class="Default">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="EN/UVLO_1" pintype="input"/>
+    </net>
+    <net code="28" name="/U_RX" class="Default">
+      <node ref="M1" pin="30" pinfunction="RXD0_30" pintype="input"/>
+      <node ref="U7" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="29" name="/U_TX" class="Default">
+      <node ref="M1" pin="31" pinfunction="TXD0_31" pintype="output"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="30" name="/V33" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="M1" pin="3" pinfunction="3V3_3" pintype="power_in"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+      <node ref="U3" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="SENSE_1" pintype="input"/>
+      <node ref="U6" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="U7" pin="1" pinfunction="B_1" pintype="input"/>
+      <node ref="U7" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="31" name="/VIN5" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="5V_1" pintype="power_out"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="IN_5" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="SENSE_1" pintype="input"/>
+    </net>
+    <net code="32" name="unconnected-(M1-IO18-Pad26)" class="Default">
+      <node ref="M1" pin="26" pinfunction="IO18_26" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(M1-IO19-Pad27)" class="Default">
+      <node ref="M1" pin="27" pinfunction="IO19_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(M1-NC-Pad4)" class="Default">
+      <node ref="M1" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(M1-NC-Pad7)" class="Default">
+      <node ref="M1" pin="7" pinfunction="NC_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(M1-NC-Pad9)" class="Default">
+      <node ref="M1" pin="9" pinfunction="NC_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(M1-NC-Pad10)" class="Default">
+      <node ref="M1" pin="10" pinfunction="NC_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(M1-NC-Pad15)" class="Default">
+      <node ref="M1" pin="15" pinfunction="NC_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(M1-NC-Pad17)" class="Default">
+      <node ref="M1" pin="17" pinfunction="NC_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(M1-NC-Pad24)" class="Default">
+      <node ref="M1" pin="24" pinfunction="NC_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(M1-NC-Pad25)" class="Default">
+      <node ref="M1" pin="25" pinfunction="NC_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(M1-NC-Pad28)" class="Default">
+      <node ref="M1" pin="28" pinfunction="NC_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(M1-NC-Pad29)" class="Default">
+      <node ref="M1" pin="29" pinfunction="NC_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(M1-NC-Pad32)" class="Default">
+      <node ref="M1" pin="32" pinfunction="NC_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(M1-NC-Pad33)" class="Default">
+      <node ref="M1" pin="33" pinfunction="NC_33" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(M1-NC-Pad34)" class="Default">
+      <node ref="M1" pin="34" pinfunction="NC_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(M1-NC-Pad35)" class="Default">
+      <node ref="M1" pin="35" pinfunction="NC_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1-AUXOFF-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="AUXOFF_3" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U1-FLT-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="FLT_4" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U1-ITIMER-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="ITIMER_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U2-NC-Pad4)" class="Default">
+      <node ref="U2" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U3-NC-Pad1)" class="Default">
+      <node ref="U3" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U4-MR~-Pad6)" class="Default">
+      <node ref="U4" pin="6" pinfunction="MR~_6" pintype="input+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U5-MR~-Pad6)" class="Default">
+      <node ref="U5" pin="6" pinfunction="MR~_6" pintype="input+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U6-NC-Pad1)" class="Default">
+      <node ref="U6" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>
