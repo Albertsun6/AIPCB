@@ -1,0 +1,31 @@
+name: Check C3 E1 electrical calculations and UART evidence
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  e1-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Recompute the conditional budgets and check stored observations
+        run: python3 -IB design/esp32c3-e1/validate.py
+      - name: Require rejection of a fabricated 0x5 reply in a disposable copy
+        shell: bash
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/design"
+          cp -R design/esp32c3-{e1,r1} "$RUNNER_TEMP/design/"
+          cd "$RUNNER_TEMP/design/esp32c3-e1"
+          python3 -IB validate.py
+          sed -i 's/^0x5 SYNC+50ms bytes 0 acks 0 /0x5 SYNC+50ms bytes 112 acks 8 /' joint.txt
+          grep -q '^0x5 SYNC+50ms bytes 112 acks 8 ' joint.txt
+          if python3 -IB validate.py >failure.log 2>&1; then
+            echo 'Fabricated reply accepted'
+            exit 1
+          fi
+          grep -Fq 'assert snapshots(joint)' failure.log
+          grep -q '^AssertionError' failure.log
+          echo 'Fabricated reply rejected by the snapshot assertion'
